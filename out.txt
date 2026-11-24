@@ -1,0 +1,10017 @@
+Made a neuron!
+Made a neuron!
+Made a neuron!
+Made a neuron!
+Made a neuron!
+Made a neuron!
+Made a neuron!
+Made a neuron!
+Made a neuron!
+Made a neuron!
+
+Pass 1: Inputs: 1 0 
+Outputs: 0.994386 
+Targets: 10 
+Net recent average error: 0.0891645
+
+Pass 2: Inputs: 1 1 
+Outputs: 0.996948 
+Targets: 0 
+Net recent average error: 0.0981525
+
+Pass 3: Inputs: 1 0 
+Outputs: 0.995295 
+Targets: 10 
+Net recent average error: 0.186336
+
+Pass 4: Inputs: 0 1 
+Outputs: 0.993421 
+Targets: 10 
+Net recent average error: 0.273665
+
+Pass 5: Inputs: 0 1 
+Outputs: 0.994668 
+Targets: 10 
+Net recent average error: 0.360117
+
+Pass 6: Inputs: 0 1 
+Outputs: 0.995755 
+Targets: 10 
+Net recent average error: 0.445703
+
+Pass 7: Inputs: 0 1 
+Outputs: 0.996568 
+Targets: 10 
+Net recent average error: 0.530433
+
+Pass 8: Inputs: 1 1 
+Outputs: 0.998898 
+Targets: 0 
+Net recent average error: 0.535071
+
+Pass 9: Inputs: 1 1 
+Outputs: 0.998991 
+Targets: 0 
+Net recent average error: 0.539664
+
+Pass 10: Inputs: 0 1 
+Outputs: 0.997507 
+Targets: 10 
+Net recent average error: 0.623455
+
+Pass 11: Inputs: 0 0 
+Outputs: 0.984603 
+Targets: 0 
+Net recent average error: 0.62703
+
+Pass 12: Inputs: 0 1 
+Outputs: 0.997722 
+Targets: 10 
+Net recent average error: 0.709954
+
+Pass 13: Inputs: 0 0 
+Outputs: 0.985165 
+Targets: 0 
+Net recent average error: 0.712679
+
+Pass 14: Inputs: 0 0 
+Outputs: 0.984999 
+Targets: 0 
+Net recent average error: 0.715375
+
+Pass 15: Inputs: 1 0 
+Outputs: 0.998473 
+Targets: 10 
+Net recent average error: 0.797416
+
+Pass 16: Inputs: 1 1 
+Outputs: 0.999164 
+Targets: 0 
+Net recent average error: 0.799413
+
+Pass 17: Inputs: 1 0 
+Outputs: 0.998516 
+Targets: 10 
+Net recent average error: 0.880622
+
+Pass 18: Inputs: 1 1 
+Outputs: 0.999204 
+Targets: 0 
+Net recent average error: 0.881796
+
+Pass 19: Inputs: 0 1 
+Outputs: 0.997955 
+Targets: 10 
+Net recent average error: 0.962195
+
+Pass 20: Inputs: 0 1 
+Outputs: 0.998066 
+Targets: 10 
+Net recent average error: 1.0418
+
+Pass 21: Inputs: 1 1 
+Outputs: 0.999311 
+Targets: 0 
+Net recent average error: 1.04138
+
+Pass 22: Inputs: 0 1 
+Outputs: 0.998266 
+Targets: 10 
+Net recent average error: 1.12019
+
+Pass 23: Inputs: 0 0 
+Outputs: 0.987444 
+Targets: 0 
+Net recent average error: 1.11888
+
+Pass 24: Inputs: 1 1 
+Outputs: 0.999375 
+Targets: 0 
+Net recent average error: 1.11769
+
+Pass 25: Inputs: 0 1 
+Outputs: 0.998374 
+Targets: 10 
+Net recent average error: 1.19575
+
+Pass 26: Inputs: 1 0 
+Outputs: 0.998897 
+Targets: 10 
+Net recent average error: 1.27303
+
+Pass 27: Inputs: 0 1 
+Outputs: 0.998502 
+Targets: 10 
+Net recent average error: 1.34955
+
+Pass 28: Inputs: 1 0 
+Outputs: 0.998998 
+Targets: 10 
+Net recent average error: 1.42531
+
+Pass 29: Inputs: 0 0 
+Outputs: 0.989008 
+Targets: 0 
+Net recent average error: 1.42099
+
+Pass 30: Inputs: 0 0 
+Outputs: 0.988958 
+Targets: 0 
+Net recent average error: 1.41671
+
+Pass 31: Inputs: 0 1 
+Outputs: 0.998633 
+Targets: 10 
+Net recent average error: 1.49181
+
+Pass 32: Inputs: 1 1 
+Outputs: 0.999491 
+Targets: 0 
+Net recent average error: 1.48693
+
+Pass 33: Inputs: 0 1 
+Outputs: 0.998676 
+Targets: 10 
+Net recent average error: 1.56133
+
+Pass 34: Inputs: 0 1 
+Outputs: 0.998724 
+Targets: 10 
+Net recent average error: 1.635
+
+Pass 35: Inputs: 1 1 
+Outputs: 0.999537 
+Targets: 0 
+Net recent average error: 1.6287
+
+Pass 36: Inputs: 1 0 
+Outputs: 0.999147 
+Targets: 10 
+Net recent average error: 1.7017
+
+Pass 37: Inputs: 0 1 
+Outputs: 0.998848 
+Targets: 10 
+Net recent average error: 1.77397
+
+Pass 38: Inputs: 1 1 
+Outputs: 0.999579 
+Targets: 0 
+Net recent average error: 1.7663
+
+Pass 39: Inputs: 0 1 
+Outputs: 0.998918 
+Targets: 10 
+Net recent average error: 1.83793
+
+Pass 40: Inputs: 1 0 
+Outputs: 0.999245 
+Targets: 10 
+Net recent average error: 1.90885
+
+Pass 41: Inputs: 1 0 
+Outputs: 0.999271 
+Targets: 10 
+Net recent average error: 1.97907
+
+Pass 42: Inputs: 0 1 
+Outputs: 0.999025 
+Targets: 10 
+Net recent average error: 2.04859
+
+Pass 43: Inputs: 1 0 
+Outputs: 0.999321 
+Targets: 10 
+Net recent average error: 2.11742
+
+Pass 44: Inputs: 0 1 
+Outputs: 0.999095 
+Targets: 10 
+Net recent average error: 2.18558
+
+Pass 45: Inputs: 0 1 
+Outputs: 0.99913 
+Targets: 10 
+Net recent average error: 2.25306
+
+Pass 46: Inputs: 1 1 
+Outputs: 0.999682 
+Targets: 0 
+Net recent average error: 2.24065
+
+Pass 47: Inputs: 1 1 
+Outputs: 0.999688 
+Targets: 0 
+Net recent average error: 2.22836
+
+Pass 48: Inputs: 0 1 
+Outputs: 0.999188 
+Targets: 10 
+Net recent average error: 2.29541
+
+Pass 49: Inputs: 0 1 
+Outputs: 0.999207 
+Targets: 10 
+Net recent average error: 2.3618
+
+Pass 50: Inputs: 1 1 
+Outputs: 0.999707 
+Targets: 0 
+Net recent average error: 2.34832
+
+Pass 51: Inputs: 0 0 
+Outputs: 0.992717 
+Targets: 0 
+Net recent average error: 2.33489
+
+Pass 52: Inputs: 1 1 
+Outputs: 0.999709 
+Targets: 0 
+Net recent average error: 2.32168
+
+Pass 53: Inputs: 0 1 
+Outputs: 0.999234 
+Targets: 10 
+Net recent average error: 2.3878
+
+Pass 54: Inputs: 1 0 
+Outputs: 0.999445 
+Targets: 10 
+Net recent average error: 2.45328
+
+Pass 55: Inputs: 1 0 
+Outputs: 0.999457 
+Targets: 10 
+Net recent average error: 2.5181
+
+Pass 56: Inputs: 1 0 
+Outputs: 0.999469 
+Targets: 10 
+Net recent average error: 2.58228
+
+Pass 57: Inputs: 0 0 
+Outputs: 0.993035 
+Targets: 0 
+Net recent average error: 2.56655
+
+Pass 58: Inputs: 0 0 
+Outputs: 0.992985 
+Targets: 0 
+Net recent average error: 2.55097
+
+Pass 59: Inputs: 1 0 
+Outputs: 0.999473 
+Targets: 10 
+Net recent average error: 2.61483
+
+Pass 60: Inputs: 0 1 
+Outputs: 0.999283 
+Targets: 10 
+Net recent average error: 2.67805
+
+Pass 61: Inputs: 0 0 
+Outputs: 0.992931 
+Targets: 0 
+Net recent average error: 2.66137
+
+Pass 62: Inputs: 0 1 
+Outputs: 0.999294 
+Targets: 10 
+Net recent average error: 2.72413
+
+Pass 63: Inputs: 1 1 
+Outputs: 0.999738 
+Targets: 0 
+Net recent average error: 2.70706
+
+Pass 64: Inputs: 1 0 
+Outputs: 0.999492 
+Targets: 10 
+Net recent average error: 2.76937
+
+Pass 65: Inputs: 1 0 
+Outputs: 0.9995 
+Targets: 10 
+Net recent average error: 2.83107
+
+Pass 66: Inputs: 0 0 
+Outputs: 0.993117 
+Targets: 0 
+Net recent average error: 2.81287
+
+Pass 67: Inputs: 1 0 
+Outputs: 0.999507 
+Targets: 10 
+Net recent average error: 2.87413
+
+Pass 68: Inputs: 0 1 
+Outputs: 0.999333 
+Targets: 10 
+Net recent average error: 2.93479
+
+Pass 69: Inputs: 0 1 
+Outputs: 0.999347 
+Targets: 10 
+Net recent average error: 2.99485
+
+Pass 70: Inputs: 0 1 
+Outputs: 0.999364 
+Targets: 10 
+Net recent average error: 3.05431
+
+Pass 71: Inputs: 0 1 
+Outputs: 0.999381 
+Targets: 10 
+Net recent average error: 3.11319
+
+Pass 72: Inputs: 0 1 
+Outputs: 0.999399 
+Targets: 10 
+Net recent average error: 3.17148
+
+Pass 73: Inputs: 0 0 
+Outputs: 0.993743 
+Targets: 0 
+Net recent average error: 3.14992
+
+Pass 74: Inputs: 1 1 
+Outputs: 0.999782 
+Targets: 0 
+Net recent average error: 3.12863
+
+Pass 75: Inputs: 1 1 
+Outputs: 0.999782 
+Targets: 0 
+Net recent average error: 3.10755
+
+Pass 76: Inputs: 1 1 
+Outputs: 0.999782 
+Targets: 0 
+Net recent average error: 3.08668
+
+Pass 77: Inputs: 0 0 
+Outputs: 0.993688 
+Targets: 0 
+Net recent average error: 3.06596
+
+Pass 78: Inputs: 1 0 
+Outputs: 0.999562 
+Targets: 10 
+Net recent average error: 3.12472
+
+Pass 79: Inputs: 0 0 
+Outputs: 0.993588 
+Targets: 0 
+Net recent average error: 3.10362
+
+Pass 80: Inputs: 0 1 
+Outputs: 0.999404 
+Targets: 10 
+Net recent average error: 3.162
+
+Pass 81: Inputs: 1 1 
+Outputs: 0.99978 
+Targets: 0 
+Net recent average error: 3.14059
+
+Pass 82: Inputs: 0 0 
+Outputs: 0.993519 
+Targets: 0 
+Net recent average error: 3.11934
+
+Pass 83: Inputs: 1 0 
+Outputs: 0.999559 
+Targets: 10 
+Net recent average error: 3.17756
+
+Pass 84: Inputs: 1 0 
+Outputs: 0.999561 
+Targets: 10 
+Net recent average error: 3.23522
+
+Pass 85: Inputs: 1 0 
+Outputs: 0.999567 
+Targets: 10 
+Net recent average error: 3.2923
+
+Pass 86: Inputs: 1 0 
+Outputs: 0.999574 
+Targets: 10 
+Net recent average error: 3.34881
+
+Pass 87: Inputs: 0 1 
+Outputs: 0.999433 
+Targets: 10 
+Net recent average error: 3.40477
+
+Pass 88: Inputs: 1 0 
+Outputs: 0.999591 
+Targets: 10 
+Net recent average error: 3.46017
+
+Pass 89: Inputs: 0 0 
+Outputs: 0.993852 
+Targets: 0 
+Net recent average error: 3.43576
+
+Pass 90: Inputs: 1 1 
+Outputs: 0.999799 
+Targets: 0 
+Net recent average error: 3.41164
+
+Pass 91: Inputs: 0 1 
+Outputs: 0.999454 
+Targets: 10 
+Net recent average error: 3.46697
+
+Pass 92: Inputs: 1 0 
+Outputs: 0.999602 
+Targets: 10 
+Net recent average error: 3.52176
+
+Pass 93: Inputs: 1 0 
+Outputs: 0.999608 
+Targets: 10 
+Net recent average error: 3.576
+
+Pass 94: Inputs: 1 1 
+Outputs: 0.999808 
+Targets: 0 
+Net recent average error: 3.5505
+
+Pass 95: Inputs: 0 1 
+Outputs: 0.999481 
+Targets: 10 
+Net recent average error: 3.60446
+
+Pass 96: Inputs: 1 1 
+Outputs: 0.999813 
+Targets: 0 
+Net recent average error: 3.57867
+
+Pass 97: Inputs: 1 1 
+Outputs: 0.999814 
+Targets: 0 
+Net recent average error: 3.55313
+
+Pass 98: Inputs: 0 1 
+Outputs: 0.999496 
+Targets: 10 
+Net recent average error: 3.60707
+
+Pass 99: Inputs: 1 1 
+Outputs: 0.999817 
+Targets: 0 
+Net recent average error: 3.58125
+
+Pass 100: Inputs: 1 1 
+Outputs: 0.999818 
+Targets: 0 
+Net recent average error: 3.5557
+
+Pass 101: Inputs: 1 1 
+Outputs: 0.999819 
+Targets: 0 
+Net recent average error: 3.53039
+
+Pass 102: Inputs: 1 1 
+Outputs: 0.999819 
+Targets: 0 
+Net recent average error: 3.50534
+
+Pass 103: Inputs: 1 0 
+Outputs: 0.999635 
+Targets: 10 
+Net recent average error: 3.55974
+
+Pass 104: Inputs: 0 1 
+Outputs: 0.999512 
+Targets: 10 
+Net recent average error: 3.61361
+
+Pass 105: Inputs: 1 0 
+Outputs: 0.999644 
+Targets: 10 
+Net recent average error: 3.66694
+
+Pass 106: Inputs: 1 0 
+Outputs: 0.99965 
+Targets: 10 
+Net recent average error: 3.71975
+
+Pass 107: Inputs: 1 0 
+Outputs: 0.999655 
+Targets: 10 
+Net recent average error: 3.77203
+
+Pass 108: Inputs: 1 0 
+Outputs: 0.999661 
+Targets: 10 
+Net recent average error: 3.8238
+
+Pass 109: Inputs: 0 0 
+Outputs: 0.994645 
+Targets: 0 
+Net recent average error: 3.79579
+
+Pass 110: Inputs: 0 1 
+Outputs: 0.999547 
+Targets: 10 
+Net recent average error: 3.84732
+
+Pass 111: Inputs: 0 1 
+Outputs: 0.999551 
+Targets: 10 
+Net recent average error: 3.89834
+
+Pass 112: Inputs: 1 1 
+Outputs: 0.999838 
+Targets: 0 
+Net recent average error: 3.86964
+
+Pass 113: Inputs: 0 1 
+Outputs: 0.999561 
+Targets: 10 
+Net recent average error: 3.92044
+
+Pass 114: Inputs: 1 0 
+Outputs: 0.999679 
+Targets: 10 
+Net recent average error: 3.97074
+
+Pass 115: Inputs: 0 1 
+Outputs: 0.999574 
+Targets: 10 
+Net recent average error: 4.02054
+
+Pass 116: Inputs: 1 0 
+Outputs: 0.999689 
+Targets: 10 
+Net recent average error: 4.06984
+
+Pass 117: Inputs: 0 1 
+Outputs: 0.999588 
+Targets: 10 
+Net recent average error: 4.11866
+
+Pass 118: Inputs: 0 0 
+Outputs: 0.995042 
+Targets: 0 
+Net recent average error: 4.08773
+
+Pass 119: Inputs: 0 1 
+Outputs: 0.999595 
+Targets: 10 
+Net recent average error: 4.13637
+
+Pass 120: Inputs: 1 0 
+Outputs: 0.999701 
+Targets: 10 
+Net recent average error: 4.18453
+
+Pass 121: Inputs: 1 0 
+Outputs: 0.999704 
+Targets: 10 
+Net recent average error: 4.23221
+
+Pass 122: Inputs: 0 0 
+Outputs: 0.995126 
+Targets: 0 
+Net recent average error: 4.20016
+
+Pass 123: Inputs: 1 0 
+Outputs: 0.999707 
+Targets: 10 
+Net recent average error: 4.24769
+
+Pass 124: Inputs: 1 0 
+Outputs: 0.999709 
+Targets: 10 
+Net recent average error: 4.29474
+
+Pass 125: Inputs: 0 1 
+Outputs: 0.999611 
+Targets: 10 
+Net recent average error: 4.34133
+
+Pass 126: Inputs: 1 1 
+Outputs: 0.999861 
+Targets: 0 
+Net recent average error: 4.30825
+
+Pass 127: Inputs: 0 0 
+Outputs: 0.995202 
+Targets: 0 
+Net recent average error: 4.27545
+
+Pass 128: Inputs: 1 1 
+Outputs: 0.999861 
+Targets: 0 
+Net recent average error: 4.24301
+
+Pass 129: Inputs: 1 0 
+Outputs: 0.999714 
+Targets: 10 
+Net recent average error: 4.29012
+
+Pass 130: Inputs: 1 0 
+Outputs: 0.999716 
+Targets: 10 
+Net recent average error: 4.33675
+
+Pass 131: Inputs: 1 1 
+Outputs: 0.999862 
+Targets: 0 
+Net recent average error: 4.30371
+
+Pass 132: Inputs: 1 0 
+Outputs: 0.999719 
+Targets: 10 
+Net recent average error: 4.35021
+
+Pass 133: Inputs: 1 0 
+Outputs: 0.999722 
+Targets: 10 
+Net recent average error: 4.39625
+
+Pass 134: Inputs: 0 1 
+Outputs: 0.999629 
+Targets: 10 
+Net recent average error: 4.44184
+
+Pass 135: Inputs: 1 0 
+Outputs: 0.999729 
+Targets: 10 
+Net recent average error: 4.48697
+
+Pass 136: Inputs: 0 0 
+Outputs: 0.995366 
+Targets: 0 
+Net recent average error: 4.4524
+
+Pass 137: Inputs: 1 1 
+Outputs: 0.999869 
+Targets: 0 
+Net recent average error: 4.41822
+
+Pass 138: Inputs: 1 0 
+Outputs: 0.999731 
+Targets: 10 
+Net recent average error: 4.46359
+
+Pass 139: Inputs: 1 0 
+Outputs: 0.999733 
+Targets: 10 
+Net recent average error: 4.5085
+
+Pass 140: Inputs: 0 0 
+Outputs: 0.995365 
+Targets: 0 
+Net recent average error: 4.47372
+
+Pass 141: Inputs: 1 0 
+Outputs: 0.999734 
+Targets: 10 
+Net recent average error: 4.51854
+
+Pass 142: Inputs: 1 0 
+Outputs: 0.999735 
+Targets: 10 
+Net recent average error: 4.56291
+
+Pass 143: Inputs: 0 0 
+Outputs: 0.995352 
+Targets: 0 
+Net recent average error: 4.52759
+
+Pass 144: Inputs: 1 1 
+Outputs: 0.999872 
+Targets: 0 
+Net recent average error: 4.49266
+
+Pass 145: Inputs: 1 1 
+Outputs: 0.999871 
+Targets: 0 
+Net recent average error: 4.45808
+
+Pass 146: Inputs: 0 1 
+Outputs: 0.99964 
+Targets: 10 
+Net recent average error: 4.50305
+
+Pass 147: Inputs: 0 1 
+Outputs: 0.999642 
+Targets: 10 
+Net recent average error: 4.54758
+
+Pass 148: Inputs: 1 1 
+Outputs: 0.999874 
+Targets: 0 
+Net recent average error: 4.51245
+
+Pass 149: Inputs: 1 0 
+Outputs: 0.999741 
+Targets: 10 
+Net recent average error: 4.55689
+
+Pass 150: Inputs: 1 1 
+Outputs: 0.999875 
+Targets: 0 
+Net recent average error: 4.52167
+
+Pass 151: Inputs: 0 1 
+Outputs: 0.999654 
+Targets: 10 
+Net recent average error: 4.56601
+
+Pass 152: Inputs: 1 1 
+Outputs: 0.999877 
+Targets: 0 
+Net recent average error: 4.5307
+
+Pass 153: Inputs: 0 1 
+Outputs: 0.999659 
+Targets: 10 
+Net recent average error: 4.57496
+
+Pass 154: Inputs: 0 0 
+Outputs: 0.995508 
+Targets: 0 
+Net recent average error: 4.53952
+
+Pass 155: Inputs: 1 0 
+Outputs: 0.999749 
+Targets: 10 
+Net recent average error: 4.58368
+
+Pass 156: Inputs: 0 1 
+Outputs: 0.999663 
+Targets: 10 
+Net recent average error: 4.62741
+
+Pass 157: Inputs: 0 0 
+Outputs: 0.995511 
+Targets: 0 
+Net recent average error: 4.59145
+
+Pass 158: Inputs: 0 1 
+Outputs: 0.999665 
+Targets: 10 
+Net recent average error: 4.63511
+
+Pass 159: Inputs: 1 0 
+Outputs: 0.999753 
+Targets: 10 
+Net recent average error: 4.67832
+
+Pass 160: Inputs: 1 0 
+Outputs: 0.999755 
+Targets: 10 
+Net recent average error: 4.72112
+
+Pass 161: Inputs: 1 1 
+Outputs: 0.999883 
+Targets: 0 
+Net recent average error: 4.68427
+
+Pass 162: Inputs: 0 0 
+Outputs: 0.995561 
+Targets: 0 
+Net recent average error: 4.64775
+
+Pass 163: Inputs: 0 0 
+Outputs: 0.995518 
+Targets: 0 
+Net recent average error: 4.61159
+
+Pass 164: Inputs: 0 0 
+Outputs: 0.995443 
+Targets: 0 
+Net recent average error: 4.57579
+
+Pass 165: Inputs: 0 1 
+Outputs: 0.999662 
+Targets: 10 
+Net recent average error: 4.61959
+
+Pass 166: Inputs: 1 1 
+Outputs: 0.99988 
+Targets: 0 
+Net recent average error: 4.58375
+
+Pass 167: Inputs: 1 1 
+Outputs: 0.99988 
+Targets: 0 
+Net recent average error: 4.54827
+
+Pass 168: Inputs: 0 0 
+Outputs: 0.995321 
+Targets: 0 
+Net recent average error: 4.51309
+
+Pass 169: Inputs: 0 1 
+Outputs: 0.999659 
+Targets: 10 
+Net recent average error: 4.55752
+
+Pass 170: Inputs: 1 0 
+Outputs: 0.999748 
+Targets: 10 
+Net recent average error: 4.60151
+
+Pass 171: Inputs: 0 0 
+Outputs: 0.995284 
+Targets: 0 
+Net recent average error: 4.5658
+
+Pass 172: Inputs: 0 1 
+Outputs: 0.99966 
+Targets: 10 
+Net recent average error: 4.60971
+
+Pass 173: Inputs: 0 0 
+Outputs: 0.995246 
+Targets: 0 
+Net recent average error: 4.57392
+
+Pass 174: Inputs: 0 0 
+Outputs: 0.995191 
+Targets: 0 
+Net recent average error: 4.53849
+
+Pass 175: Inputs: 0 1 
+Outputs: 0.999655 
+Targets: 10 
+Net recent average error: 4.58267
+
+Pass 176: Inputs: 1 0 
+Outputs: 0.999744 
+Targets: 10 
+Net recent average error: 4.62641
+
+Pass 177: Inputs: 1 1 
+Outputs: 0.99988 
+Targets: 0 
+Net recent average error: 4.5905
+
+Pass 178: Inputs: 0 0 
+Outputs: 0.995115 
+Targets: 0 
+Net recent average error: 4.5549
+
+Pass 179: Inputs: 1 1 
+Outputs: 0.999879 
+Targets: 0 
+Net recent average error: 4.5197
+
+Pass 180: Inputs: 1 0 
+Outputs: 0.999743 
+Targets: 10 
+Net recent average error: 4.56406
+
+Pass 181: Inputs: 1 0 
+Outputs: 0.999744 
+Targets: 10 
+Net recent average error: 4.60799
+
+Pass 182: Inputs: 1 0 
+Outputs: 0.999746 
+Targets: 10 
+Net recent average error: 4.65148
+
+Pass 183: Inputs: 0 0 
+Outputs: 0.995098 
+Targets: 0 
+Net recent average error: 4.61527
+
+Pass 184: Inputs: 1 1 
+Outputs: 0.999881 
+Targets: 0 
+Net recent average error: 4.57948
+
+Pass 185: Inputs: 1 0 
+Outputs: 0.999747 
+Targets: 10 
+Net recent average error: 4.62325
+
+Pass 186: Inputs: 1 0 
+Outputs: 0.999748 
+Targets: 10 
+Net recent average error: 4.66658
+
+Pass 187: Inputs: 0 0 
+Outputs: 0.99507 
+Targets: 0 
+Net recent average error: 4.63023
+
+Pass 188: Inputs: 1 1 
+Outputs: 0.999882 
+Targets: 0 
+Net recent average error: 4.59429
+
+Pass 189: Inputs: 0 0 
+Outputs: 0.994995 
+Targets: 0 
+Net recent average error: 4.55865
+
+Pass 190: Inputs: 1 1 
+Outputs: 0.99988 
+Targets: 0 
+Net recent average error: 4.52342
+
+Pass 191: Inputs: 0 0 
+Outputs: 0.994876 
+Targets: 0 
+Net recent average error: 4.48848
+
+Pass 192: Inputs: 1 1 
+Outputs: 0.999878 
+Targets: 0 
+Net recent average error: 4.45394
+
+Pass 193: Inputs: 0 0 
+Outputs: 0.994739 
+Targets: 0 
+Net recent average error: 4.41969
+
+Pass 194: Inputs: 1 0 
+Outputs: 0.999734 
+Targets: 10 
+Net recent average error: 4.46504
+
+Pass 195: Inputs: 0 0 
+Outputs: 0.994621 
+Targets: 0 
+Net recent average error: 4.43068
+
+Pass 196: Inputs: 0 1 
+Outputs: 0.999634 
+Targets: 10 
+Net recent average error: 4.47593
+
+Pass 197: Inputs: 1 0 
+Outputs: 0.999732 
+Targets: 10 
+Net recent average error: 4.52072
+
+Pass 198: Inputs: 0 0 
+Outputs: 0.994552 
+Targets: 0 
+Net recent average error: 4.48581
+
+Pass 199: Inputs: 0 1 
+Outputs: 0.999635 
+Targets: 10 
+Net recent average error: 4.53051
+
+Pass 200: Inputs: 1 0 
+Outputs: 0.999733 
+Targets: 10 
+Net recent average error: 4.57476
+
+Pass 201: Inputs: 0 1 
+Outputs: 0.99964 
+Targets: 10 
+Net recent average error: 4.61858
+
+Pass 202: Inputs: 1 1 
+Outputs: 0.999879 
+Targets: 0 
+Net recent average error: 4.58275
+
+Pass 203: Inputs: 1 0 
+Outputs: 0.99974 
+Targets: 10 
+Net recent average error: 4.62649
+
+Pass 204: Inputs: 0 1 
+Outputs: 0.99965 
+Targets: 10 
+Net recent average error: 4.6698
+
+Pass 205: Inputs: 0 0 
+Outputs: 0.994691 
+Targets: 0 
+Net recent average error: 4.63341
+
+Pass 206: Inputs: 1 1 
+Outputs: 0.999882 
+Targets: 0 
+Net recent average error: 4.59743
+
+Pass 207: Inputs: 1 1 
+Outputs: 0.999881 
+Targets: 0 
+Net recent average error: 4.56181
+
+Pass 208: Inputs: 0 1 
+Outputs: 0.999651 
+Targets: 10 
+Net recent average error: 4.60576
+
+Pass 209: Inputs: 0 0 
+Outputs: 0.994635 
+Targets: 0 
+Net recent average error: 4.57001
+
+Pass 210: Inputs: 1 0 
+Outputs: 0.999743 
+Targets: 10 
+Net recent average error: 4.61387
+
+Pass 211: Inputs: 0 0 
+Outputs: 0.994569 
+Targets: 0 
+Net recent average error: 4.57803
+
+Pass 212: Inputs: 1 0 
+Outputs: 0.999742 
+Targets: 10 
+Net recent average error: 4.62182
+
+Pass 213: Inputs: 0 1 
+Outputs: 0.999649 
+Targets: 10 
+Net recent average error: 4.66517
+
+Pass 214: Inputs: 0 1 
+Outputs: 0.999652 
+Targets: 10 
+Net recent average error: 4.70809
+
+Pass 215: Inputs: 1 0 
+Outputs: 0.999747 
+Targets: 10 
+Net recent average error: 4.75059
+
+Pass 216: Inputs: 0 1 
+Outputs: 0.999661 
+Targets: 10 
+Net recent average error: 4.79267
+
+Pass 217: Inputs: 1 1 
+Outputs: 0.999887 
+Targets: 0 
+Net recent average error: 4.75511
+
+Pass 218: Inputs: 0 0 
+Outputs: 0.994694 
+Targets: 0 
+Net recent average error: 4.71788
+
+Pass 219: Inputs: 0 1 
+Outputs: 0.999665 
+Targets: 10 
+Net recent average error: 4.76028
+
+Pass 220: Inputs: 0 1 
+Outputs: 0.999667 
+Targets: 10 
+Net recent average error: 4.80226
+
+Pass 221: Inputs: 1 1 
+Outputs: 0.999889 
+Targets: 0 
+Net recent average error: 4.76462
+
+Pass 222: Inputs: 0 0 
+Outputs: 0.994691 
+Targets: 0 
+Net recent average error: 4.72729
+
+Pass 223: Inputs: 0 0 
+Outputs: 0.994625 
+Targets: 0 
+Net recent average error: 4.69033
+
+Pass 224: Inputs: 0 0 
+Outputs: 0.994514 
+Targets: 0 
+Net recent average error: 4.65374
+
+Pass 225: Inputs: 1 0 
+Outputs: 0.999747 
+Targets: 10 
+Net recent average error: 4.69678
+
+Pass 226: Inputs: 1 0 
+Outputs: 0.999746 
+Targets: 10 
+Net recent average error: 4.73938
+
+Pass 227: Inputs: 0 0 
+Outputs: 0.994337 
+Targets: 0 
+Net recent average error: 4.70231
+
+Pass 228: Inputs: 0 1 
+Outputs: 0.999654 
+Targets: 10 
+Net recent average error: 4.74486
+
+Pass 229: Inputs: 0 1 
+Outputs: 0.999655 
+Targets: 10 
+Net recent average error: 4.78699
+
+Pass 230: Inputs: 1 1 
+Outputs: 0.999886 
+Targets: 0 
+Net recent average error: 4.7495
+
+Pass 231: Inputs: 1 1 
+Outputs: 0.999887 
+Targets: 0 
+Net recent average error: 4.71237
+
+Pass 232: Inputs: 1 0 
+Outputs: 0.99975 
+Targets: 10 
+Net recent average error: 4.75483
+
+Pass 233: Inputs: 1 0 
+Outputs: 0.999751 
+Targets: 10 
+Net recent average error: 4.79686
+
+Pass 234: Inputs: 1 1 
+Outputs: 0.999889 
+Targets: 0 
+Net recent average error: 4.75927
+
+Pass 235: Inputs: 1 1 
+Outputs: 0.999889 
+Targets: 0 
+Net recent average error: 4.72205
+
+Pass 236: Inputs: 1 0 
+Outputs: 0.999755 
+Targets: 10 
+Net recent average error: 4.7644
+
+Pass 237: Inputs: 0 1 
+Outputs: 0.99967 
+Targets: 10 
+Net recent average error: 4.80634
+
+Pass 238: Inputs: 1 1 
+Outputs: 0.999891 
+Targets: 0 
+Net recent average error: 4.76866
+
+Pass 239: Inputs: 0 0 
+Outputs: 0.99451 
+Targets: 0 
+Net recent average error: 4.73129
+
+Pass 240: Inputs: 0 1 
+Outputs: 0.999673 
+Targets: 10 
+Net recent average error: 4.77356
+
+Pass 241: Inputs: 0 1 
+Outputs: 0.999674 
+Targets: 10 
+Net recent average error: 4.81541
+
+Pass 242: Inputs: 1 1 
+Outputs: 0.999893 
+Targets: 0 
+Net recent average error: 4.77763
+
+Pass 243: Inputs: 0 0 
+Outputs: 0.994493 
+Targets: 0 
+Net recent average error: 4.74017
+
+Pass 244: Inputs: 0 0 
+Outputs: 0.994419 
+Targets: 0 
+Net recent average error: 4.70308
+
+Pass 245: Inputs: 1 1 
+Outputs: 0.999891 
+Targets: 0 
+Net recent average error: 4.66642
+
+Pass 246: Inputs: 0 0 
+Outputs: 0.994235 
+Targets: 0 
+Net recent average error: 4.63006
+
+Pass 247: Inputs: 1 1 
+Outputs: 0.999888 
+Targets: 0 
+Net recent average error: 4.59412
+
+Pass 248: Inputs: 1 0 
+Outputs: 0.999748 
+Targets: 10 
+Net recent average error: 4.63774
+
+Pass 249: Inputs: 1 0 
+Outputs: 0.999749 
+Targets: 10 
+Net recent average error: 4.68094
+
+Pass 250: Inputs: 0 1 
+Outputs: 0.999662 
+Targets: 10 
+Net recent average error: 4.7237
+
+Pass 251: Inputs: 1 1 
+Outputs: 0.99989 
+Targets: 0 
+Net recent average error: 4.68683
+
+Pass 252: Inputs: 1 0 
+Outputs: 0.999755 
+Targets: 10 
+Net recent average error: 4.72954
+
+Pass 253: Inputs: 0 1 
+Outputs: 0.99967 
+Targets: 10 
+Net recent average error: 4.77183
+
+Pass 254: Inputs: 1 1 
+Outputs: 0.999893 
+Targets: 0 
+Net recent average error: 4.73448
+
+Pass 255: Inputs: 1 1 
+Outputs: 0.999893 
+Targets: 0 
+Net recent average error: 4.6975
+
+Pass 256: Inputs: 0 1 
+Outputs: 0.999677 
+Targets: 10 
+Net recent average error: 4.74011
+
+Pass 257: Inputs: 1 1 
+Outputs: 0.999895 
+Targets: 0 
+Net recent average error: 4.70307
+
+Pass 258: Inputs: 0 1 
+Outputs: 0.999682 
+Targets: 10 
+Net recent average error: 4.74562
+
+Pass 259: Inputs: 1 1 
+Outputs: 0.999896 
+Targets: 0 
+Net recent average error: 4.70853
+
+Pass 260: Inputs: 1 1 
+Outputs: 0.999897 
+Targets: 0 
+Net recent average error: 4.67182
+
+Pass 261: Inputs: 1 1 
+Outputs: 0.999897 
+Targets: 0 
+Net recent average error: 4.63546
+
+Pass 262: Inputs: 1 0 
+Outputs: 0.999768 
+Targets: 10 
+Net recent average error: 4.67868
+
+Pass 263: Inputs: 1 1 
+Outputs: 0.999897 
+Targets: 0 
+Net recent average error: 4.64225
+
+Pass 264: Inputs: 1 1 
+Outputs: 0.999898 
+Targets: 0 
+Net recent average error: 4.60619
+
+Pass 265: Inputs: 1 1 
+Outputs: 0.999898 
+Targets: 0 
+Net recent average error: 4.57048
+
+Pass 266: Inputs: 0 1 
+Outputs: 0.99969 
+Targets: 10 
+Net recent average error: 4.61434
+
+Pass 267: Inputs: 0 0 
+Outputs: 0.994496 
+Targets: 0 
+Net recent average error: 4.5785
+
+Pass 268: Inputs: 1 1 
+Outputs: 0.999898 
+Targets: 0 
+Net recent average error: 4.54307
+
+Pass 269: Inputs: 1 1 
+Outputs: 0.999898 
+Targets: 0 
+Net recent average error: 4.50799
+
+Pass 270: Inputs: 0 1 
+Outputs: 0.999688 
+Targets: 10 
+Net recent average error: 4.55247
+
+Pass 271: Inputs: 1 1 
+Outputs: 0.999898 
+Targets: 0 
+Net recent average error: 4.51729
+
+Pass 272: Inputs: 1 0 
+Outputs: 0.999771 
+Targets: 10 
+Net recent average error: 4.56168
+
+Pass 273: Inputs: 1 0 
+Outputs: 0.999772 
+Targets: 10 
+Net recent average error: 4.60563
+
+Pass 274: Inputs: 1 1 
+Outputs: 0.9999 
+Targets: 0 
+Net recent average error: 4.56993
+
+Pass 275: Inputs: 1 1 
+Outputs: 0.9999 
+Targets: 0 
+Net recent average error: 4.53458
+
+Pass 276: Inputs: 0 0 
+Outputs: 0.994507 
+Targets: 0 
+Net recent average error: 4.49953
+
+Pass 277: Inputs: 1 0 
+Outputs: 0.999773 
+Targets: 10 
+Net recent average error: 4.54409
+
+Pass 278: Inputs: 1 0 
+Outputs: 0.999773 
+Targets: 10 
+Net recent average error: 4.58821
+
+Pass 279: Inputs: 1 0 
+Outputs: 0.999775 
+Targets: 10 
+Net recent average error: 4.63189
+
+Pass 280: Inputs: 0 0 
+Outputs: 0.994459 
+Targets: 0 
+Net recent average error: 4.59588
+
+Pass 281: Inputs: 0 0 
+Outputs: 0.99439 
+Targets: 0 
+Net recent average error: 4.56022
+
+Pass 282: Inputs: 0 1 
+Outputs: 0.999691 
+Targets: 10 
+Net recent average error: 4.60418
+
+Pass 283: Inputs: 1 1 
+Outputs: 0.999899 
+Targets: 0 
+Net recent average error: 4.5685
+
+Pass 284: Inputs: 1 0 
+Outputs: 0.999771 
+Targets: 10 
+Net recent average error: 4.61237
+
+Pass 285: Inputs: 0 1 
+Outputs: 0.999692 
+Targets: 10 
+Net recent average error: 4.65582
+
+Pass 286: Inputs: 0 0 
+Outputs: 0.994287 
+Targets: 0 
+Net recent average error: 4.61957
+
+Pass 287: Inputs: 1 1 
+Outputs: 0.9999 
+Targets: 0 
+Net recent average error: 4.58373
+
+Pass 288: Inputs: 0 0 
+Outputs: 0.994184 
+Targets: 0 
+Net recent average error: 4.54819
+
+Pass 289: Inputs: 1 1 
+Outputs: 0.999899 
+Targets: 0 
+Net recent average error: 4.51306
+
+Pass 290: Inputs: 1 0 
+Outputs: 0.999767 
+Targets: 10 
+Net recent average error: 4.55748
+
+Pass 291: Inputs: 0 1 
+Outputs: 0.999685 
+Targets: 10 
+Net recent average error: 4.60147
+
+Pass 292: Inputs: 1 1 
+Outputs: 0.999899 
+Targets: 0 
+Net recent average error: 4.56581
+
+Pass 293: Inputs: 1 1 
+Outputs: 0.9999 
+Targets: 0 
+Net recent average error: 4.53051
+
+Pass 294: Inputs: 0 1 
+Outputs: 0.99969 
+Targets: 10 
+Net recent average error: 4.57476
+
+Pass 295: Inputs: 0 0 
+Outputs: 0.994109 
+Targets: 0 
+Net recent average error: 4.53931
+
+Pass 296: Inputs: 1 0 
+Outputs: 0.999771 
+Targets: 10 
+Net recent average error: 4.58348
+
+Pass 297: Inputs: 1 1 
+Outputs: 0.9999 
+Targets: 0 
+Net recent average error: 4.548
+
+Pass 298: Inputs: 0 0 
+Outputs: 0.994013 
+Targets: 0 
+Net recent average error: 4.51281
+
+Pass 299: Inputs: 1 1 
+Outputs: 0.9999 
+Targets: 0 
+Net recent average error: 4.47803
+
+Pass 300: Inputs: 1 0 
+Outputs: 0.999767 
+Targets: 10 
+Net recent average error: 4.5228
+
+Pass 301: Inputs: 1 1 
+Outputs: 0.999899 
+Targets: 0 
+Net recent average error: 4.48792
+
+Pass 302: Inputs: 0 0 
+Outputs: 0.993856 
+Targets: 0 
+Net recent average error: 4.45333
+
+Pass 303: Inputs: 1 1 
+Outputs: 0.999898 
+Targets: 0 
+Net recent average error: 4.41914
+
+Pass 304: Inputs: 1 0 
+Outputs: 0.999764 
+Targets: 10 
+Net recent average error: 4.46449
+
+Pass 305: Inputs: 0 0 
+Outputs: 0.993697 
+Targets: 0 
+Net recent average error: 4.43013
+
+Pass 306: Inputs: 1 1 
+Outputs: 0.999897 
+Targets: 0 
+Net recent average error: 4.39617
+
+Pass 307: Inputs: 0 1 
+Outputs: 0.999674 
+Targets: 10 
+Net recent average error: 4.44175
+
+Pass 308: Inputs: 1 0 
+Outputs: 0.999761 
+Targets: 10 
+Net recent average error: 4.48689
+
+Pass 309: Inputs: 0 0 
+Outputs: 0.993578 
+Targets: 0 
+Net recent average error: 4.4523
+
+Pass 310: Inputs: 1 1 
+Outputs: 0.999897 
+Targets: 0 
+Net recent average error: 4.41812
+
+Pass 311: Inputs: 1 1 
+Outputs: 0.999897 
+Targets: 0 
+Net recent average error: 4.38427
+
+Pass 312: Inputs: 0 1 
+Outputs: 0.999672 
+Targets: 10 
+Net recent average error: 4.42998
+
+Pass 313: Inputs: 1 0 
+Outputs: 0.99976 
+Targets: 10 
+Net recent average error: 4.47523
+
+Pass 314: Inputs: 0 0 
+Outputs: 0.993476 
+Targets: 0 
+Net recent average error: 4.44075
+
+Pass 315: Inputs: 0 1 
+Outputs: 0.999674 
+Targets: 10 
+Net recent average error: 4.4859
+
+Pass 316: Inputs: 1 1 
+Outputs: 0.999898 
+Targets: 0 
+Net recent average error: 4.45138
+
+Pass 317: Inputs: 1 1 
+Outputs: 0.999898 
+Targets: 0 
+Net recent average error: 4.41721
+
+Pass 318: Inputs: 0 0 
+Outputs: 0.993365 
+Targets: 0 
+Net recent average error: 4.38331
+
+Pass 319: Inputs: 0 1 
+Outputs: 0.999671 
+Targets: 10 
+Net recent average error: 4.42902
+
+Pass 320: Inputs: 1 1 
+Outputs: 0.999897 
+Targets: 0 
+Net recent average error: 4.39507
+
+Pass 321: Inputs: 0 0 
+Outputs: 0.99321 
+Targets: 0 
+Net recent average error: 4.36139
+
+Pass 322: Inputs: 1 0 
+Outputs: 0.999755 
+Targets: 10 
+Net recent average error: 4.40732
+
+Pass 323: Inputs: 1 1 
+Outputs: 0.999896 
+Targets: 0 
+Net recent average error: 4.37358
+
+Pass 324: Inputs: 0 0 
+Outputs: 0.99302 
+Targets: 0 
+Net recent average error: 4.34011
+
+Pass 325: Inputs: 1 0 
+Outputs: 0.999751 
+Targets: 10 
+Net recent average error: 4.38625
+
+Pass 326: Inputs: 1 1 
+Outputs: 0.999895 
+Targets: 0 
+Net recent average error: 4.35272
+
+Pass 327: Inputs: 1 1 
+Outputs: 0.999895 
+Targets: 0 
+Net recent average error: 4.31953
+
+Pass 328: Inputs: 0 0 
+Outputs: 0.9928 
+Targets: 0 
+Net recent average error: 4.28659
+
+Pass 329: Inputs: 0 0 
+Outputs: 0.992649 
+Targets: 0 
+Net recent average error: 4.25398
+
+Pass 330: Inputs: 1 0 
+Outputs: 0.999741 
+Targets: 10 
+Net recent average error: 4.30097
+
+Pass 331: Inputs: 0 0 
+Outputs: 0.99234 
+Targets: 0 
+Net recent average error: 4.26821
+
+Pass 332: Inputs: 1 0 
+Outputs: 0.999735 
+Targets: 10 
+Net recent average error: 4.31506
+
+Pass 333: Inputs: 0 0 
+Outputs: 0.992069 
+Targets: 0 
+Net recent average error: 4.28216
+
+Pass 334: Inputs: 0 1 
+Outputs: 0.999629 
+Targets: 10 
+Net recent average error: 4.32888
+
+Pass 335: Inputs: 1 0 
+Outputs: 0.999729 
+Targets: 10 
+Net recent average error: 4.37513
+
+Pass 336: Inputs: 1 0 
+Outputs: 0.999731 
+Targets: 10 
+Net recent average error: 4.42092
+
+Pass 337: Inputs: 0 0 
+Outputs: 0.991876 
+Targets: 0 
+Net recent average error: 4.38697
+
+Pass 338: Inputs: 0 0 
+Outputs: 0.991716 
+Targets: 0 
+Net recent average error: 4.35335
+
+Pass 339: Inputs: 0 1 
+Outputs: 0.999621 
+Targets: 10 
+Net recent average error: 4.39936
+
+Pass 340: Inputs: 1 0 
+Outputs: 0.999724 
+Targets: 10 
+Net recent average error: 4.44492
+
+Pass 341: Inputs: 0 0 
+Outputs: 0.991367 
+Targets: 0 
+Net recent average error: 4.41072
+
+Pass 342: Inputs: 1 1 
+Outputs: 0.999886 
+Targets: 0 
+Net recent average error: 4.37695
+
+Pass 343: Inputs: 0 1 
+Outputs: 0.999613 
+Targets: 10 
+Net recent average error: 4.42273
+
+Pass 344: Inputs: 0 1 
+Outputs: 0.999615 
+Targets: 10 
+Net recent average error: 4.46805
+
+Pass 345: Inputs: 0 1 
+Outputs: 0.99962 
+Targets: 10 
+Net recent average error: 4.51293
+
+Pass 346: Inputs: 1 0 
+Outputs: 0.999727 
+Targets: 10 
+Net recent average error: 4.55736
+
+Pass 347: Inputs: 1 1 
+Outputs: 0.99989 
+Targets: 0 
+Net recent average error: 4.52213
+
+Pass 348: Inputs: 0 0 
+Outputs: 0.991375 
+Targets: 0 
+Net recent average error: 4.48718
+
+Pass 349: Inputs: 1 1 
+Outputs: 0.99989 
+Targets: 0 
+Net recent average error: 4.45265
+
+Pass 350: Inputs: 1 1 
+Outputs: 0.999889 
+Targets: 0 
+Net recent average error: 4.41846
+
+Pass 351: Inputs: 1 0 
+Outputs: 0.999726 
+Targets: 10 
+Net recent average error: 4.46383
+
+Pass 352: Inputs: 1 0 
+Outputs: 0.999727 
+Targets: 10 
+Net recent average error: 4.50874
+
+Pass 353: Inputs: 1 0 
+Outputs: 0.999729 
+Targets: 10 
+Net recent average error: 4.55321
+
+Pass 354: Inputs: 1 0 
+Outputs: 0.999732 
+Targets: 10 
+Net recent average error: 4.59724
+
+Pass 355: Inputs: 0 0 
+Outputs: 0.991262 
+Targets: 0 
+Net recent average error: 4.56154
+
+Pass 356: Inputs: 0 0 
+Outputs: 0.991086 
+Targets: 0 
+Net recent average error: 4.52619
+
+Pass 357: Inputs: 1 0 
+Outputs: 0.999726 
+Targets: 10 
+Net recent average error: 4.57049
+
+Pass 358: Inputs: 1 1 
+Outputs: 0.999889 
+Targets: 0 
+Net recent average error: 4.53513
+
+Pass 359: Inputs: 0 1 
+Outputs: 0.999618 
+Targets: 10 
+Net recent average error: 4.57934
+
+Pass 360: Inputs: 0 0 
+Outputs: 0.99063 
+Targets: 0 
+Net recent average error: 4.54381
+
+Pass 361: Inputs: 1 0 
+Outputs: 0.999721 
+Targets: 10 
+Net recent average error: 4.58794
+
+Pass 362: Inputs: 1 0 
+Outputs: 0.999721 
+Targets: 10 
+Net recent average error: 4.63162
+
+Pass 363: Inputs: 1 1 
+Outputs: 0.99989 
+Targets: 0 
+Net recent average error: 4.59567
+
+Pass 364: Inputs: 1 1 
+Outputs: 0.99989 
+Targets: 0 
+Net recent average error: 4.56006
+
+Pass 365: Inputs: 1 0 
+Outputs: 0.999724 
+Targets: 10 
+Net recent average error: 4.60403
+
+Pass 366: Inputs: 0 1 
+Outputs: 0.99962 
+Targets: 10 
+Net recent average error: 4.64755
+
+Pass 367: Inputs: 1 0 
+Outputs: 0.999729 
+Targets: 10 
+Net recent average error: 4.69065
+
+Pass 368: Inputs: 1 0 
+Outputs: 0.999733 
+Targets: 10 
+Net recent average error: 4.73332
+
+Pass 369: Inputs: 0 1 
+Outputs: 0.999634 
+Targets: 10 
+Net recent average error: 4.77557
+
+Pass 370: Inputs: 0 0 
+Outputs: 0.990794 
+Targets: 0 
+Net recent average error: 4.7381
+
+Pass 371: Inputs: 1 1 
+Outputs: 0.999896 
+Targets: 0 
+Net recent average error: 4.70108
+
+Pass 372: Inputs: 0 0 
+Outputs: 0.99051 
+Targets: 0 
+Net recent average error: 4.66434
+
+Pass 373: Inputs: 1 0 
+Outputs: 0.99973 
+Targets: 10 
+Net recent average error: 4.70727
+
+Pass 374: Inputs: 0 1 
+Outputs: 0.999622 
+Targets: 10 
+Net recent average error: 4.74978
+
+Pass 375: Inputs: 0 1 
+Outputs: 0.999625 
+Targets: 10 
+Net recent average error: 4.79187
+
+Pass 376: Inputs: 0 1 
+Outputs: 0.99963 
+Targets: 10 
+Net recent average error: 4.83353
+
+Pass 377: Inputs: 1 1 
+Outputs: 0.999897 
+Targets: 0 
+Net recent average error: 4.79558
+
+Pass 378: Inputs: 0 1 
+Outputs: 0.999638 
+Targets: 10 
+Net recent average error: 4.83721
+
+Pass 379: Inputs: 1 1 
+Outputs: 0.999899 
+Targets: 0 
+Net recent average error: 4.79922
+
+Pass 380: Inputs: 0 0 
+Outputs: 0.990489 
+Targets: 0 
+Net recent average error: 4.76151
+
+Pass 381: Inputs: 0 1 
+Outputs: 0.999639 
+Targets: 10 
+Net recent average error: 4.80347
+
+Pass 382: Inputs: 1 1 
+Outputs: 0.999898 
+Targets: 0 
+Net recent average error: 4.76582
+
+Pass 383: Inputs: 1 1 
+Outputs: 0.999898 
+Targets: 0 
+Net recent average error: 4.72853
+
+Pass 384: Inputs: 1 1 
+Outputs: 0.999898 
+Targets: 0 
+Net recent average error: 4.69161
+
+Pass 385: Inputs: 0 0 
+Outputs: 0.990142 
+Targets: 0 
+Net recent average error: 4.65496
+
+Pass 386: Inputs: 0 0 
+Outputs: 0.989855 
+Targets: 0 
+Net recent average error: 4.61868
+
+Pass 387: Inputs: 0 0 
+Outputs: 0.989406 
+Targets: 0 
+Net recent average error: 4.58274
+
+Pass 388: Inputs: 0 1 
+Outputs: 0.999605 
+Targets: 10 
+Net recent average error: 4.62648
+
+Pass 389: Inputs: 1 1 
+Outputs: 0.99989 
+Targets: 0 
+Net recent average error: 4.59057
+
+Pass 390: Inputs: 0 0 
+Outputs: 0.988527 
+Targets: 0 
+Net recent average error: 4.55491
+
+Pass 391: Inputs: 0 0 
+Outputs: 0.988089 
+Targets: 0 
+Net recent average error: 4.5196
+
+Pass 392: Inputs: 1 0 
+Outputs: 0.999692 
+Targets: 10 
+Net recent average error: 4.56396
+
+Pass 393: Inputs: 0 0 
+Outputs: 0.98718 
+Targets: 0 
+Net recent average error: 4.52855
+
+Pass 394: Inputs: 1 1 
+Outputs: 0.99988 
+Targets: 0 
+Net recent average error: 4.49361
+
+Pass 395: Inputs: 0 1 
+Outputs: 0.999545 
+Targets: 10 
+Net recent average error: 4.53823
+
+Pass 396: Inputs: 1 0 
+Outputs: 0.999674 
+Targets: 10 
+Net recent average error: 4.58241
+
+Pass 397: Inputs: 0 1 
+Outputs: 0.99955 
+Targets: 10 
+Net recent average error: 4.62615
+
+Pass 398: Inputs: 1 0 
+Outputs: 0.999682 
+Targets: 10 
+Net recent average error: 4.66946
+
+Pass 399: Inputs: 1 1 
+Outputs: 0.999884 
+Targets: 0 
+Net recent average error: 4.63313
+
+Pass 400: Inputs: 1 1 
+Outputs: 0.999885 
+Targets: 0 
+Net recent average error: 4.59716
+
+Pass 401: Inputs: 0 1 
+Outputs: 0.999569 
+Targets: 10 
+Net recent average error: 4.64075
+
+Pass 402: Inputs: 1 0 
+Outputs: 0.999693 
+Targets: 10 
+Net recent average error: 4.68392
+
+Pass 403: Inputs: 0 0 
+Outputs: 0.986925 
+Targets: 0 
+Net recent average error: 4.64731
+
+Pass 404: Inputs: 1 0 
+Outputs: 0.999691 
+Targets: 10 
+Net recent average error: 4.69041
+
+Pass 405: Inputs: 1 0 
+Outputs: 0.99969 
+Targets: 10 
+Net recent average error: 4.73308
+
+Pass 406: Inputs: 0 1 
+Outputs: 0.999571 
+Targets: 10 
+Net recent average error: 4.77533
+
+Pass 407: Inputs: 1 0 
+Outputs: 0.999696 
+Targets: 10 
+Net recent average error: 4.81717
+
+Pass 408: Inputs: 1 1 
+Outputs: 0.99989 
+Targets: 0 
+Net recent average error: 4.77937
+
+Pass 409: Inputs: 0 1 
+Outputs: 0.999586 
+Targets: 10 
+Net recent average error: 4.82116
+
+Pass 410: Inputs: 0 0 
+Outputs: 0.986797 
+Targets: 0 
+Net recent average error: 4.7832
+
+Pass 411: Inputs: 1 0 
+Outputs: 0.9997 
+Targets: 10 
+Net recent average error: 4.82495
+
+Pass 412: Inputs: 1 0 
+Outputs: 0.999699 
+Targets: 10 
+Net recent average error: 4.86629
+
+Pass 413: Inputs: 0 0 
+Outputs: 0.986197 
+Targets: 0 
+Net recent average error: 4.82788
+
+Pass 414: Inputs: 0 1 
+Outputs: 0.999572 
+Targets: 10 
+Net recent average error: 4.86919
+
+Pass 415: Inputs: 0 1 
+Outputs: 0.999571 
+Targets: 10 
+Net recent average error: 4.91009
+
+Pass 416: Inputs: 1 0 
+Outputs: 0.999695 
+Targets: 10 
+Net recent average error: 4.95059
+
+Pass 417: Inputs: 1 1 
+Outputs: 0.999892 
+Targets: 0 
+Net recent average error: 4.91147
+
+Pass 418: Inputs: 0 1 
+Outputs: 0.999583 
+Targets: 10 
+Net recent average error: 4.95196
+
+Pass 419: Inputs: 1 0 
+Outputs: 0.999704 
+Targets: 10 
+Net recent average error: 4.99204
+
+Pass 420: Inputs: 0 1 
+Outputs: 0.999594 
+Targets: 10 
+Net recent average error: 5.03173
+
+Pass 421: Inputs: 0 0 
+Outputs: 0.986099 
+Targets: 0 
+Net recent average error: 4.99167
+
+Pass 422: Inputs: 0 0 
+Outputs: 0.985612 
+Targets: 0 
+Net recent average error: 4.95201
+
+Pass 423: Inputs: 0 0 
+Outputs: 0.984729 
+Targets: 0 
+Net recent average error: 4.91273
+
+Pass 424: Inputs: 0 1 
+Outputs: 0.999552 
+Targets: 10 
+Net recent average error: 4.9532
+
+Pass 425: Inputs: 0 0 
+Outputs: 0.983064 
+Targets: 0 
+Net recent average error: 4.91389
+
+Pass 426: Inputs: 0 1 
+Outputs: 0.999526 
+Targets: 10 
+Net recent average error: 4.95435
+
+Pass 427: Inputs: 1 1 
+Outputs: 0.999883 
+Targets: 0 
+Net recent average error: 4.9152
+
+Pass 428: Inputs: 1 1 
+Outputs: 0.999883 
+Targets: 0 
+Net recent average error: 4.87643
+
+Pass 429: Inputs: 0 0 
+Outputs: 0.981193 
+Targets: 0 
+Net recent average error: 4.83787
+
+Pass 430: Inputs: 1 0 
+Outputs: 0.999641 
+Targets: 10 
+Net recent average error: 4.87908
+
+Pass 431: Inputs: 1 0 
+Outputs: 0.999637 
+Targets: 10 
+Net recent average error: 4.91989
+
+Pass 432: Inputs: 0 1 
+Outputs: 0.999492 
+Targets: 10 
+Net recent average error: 4.96029
+
+Pass 433: Inputs: 1 1 
+Outputs: 0.99988 
+Targets: 0 
+Net recent average error: 4.92108
+
+Pass 434: Inputs: 1 0 
+Outputs: 0.999645 
+Targets: 10 
+Net recent average error: 4.96146
+
+Pass 435: Inputs: 1 1 
+Outputs: 0.999883 
+Targets: 0 
+Net recent average error: 4.92224
+
+Pass 436: Inputs: 1 0 
+Outputs: 0.999651 
+Targets: 10 
+Net recent average error: 4.96262
+
+Pass 437: Inputs: 1 0 
+Outputs: 0.999655 
+Targets: 10 
+Net recent average error: 5.0026
+
+Pass 438: Inputs: 0 0 
+Outputs: 0.980346 
+Targets: 0 
+Net recent average error: 4.96277
+
+Pass 439: Inputs: 1 0 
+Outputs: 0.999649 
+Targets: 10 
+Net recent average error: 5.00275
+
+Pass 440: Inputs: 1 1 
+Outputs: 0.999883 
+Targets: 0 
+Net recent average error: 4.96312
+
+Pass 441: Inputs: 1 1 
+Outputs: 0.999883 
+Targets: 0 
+Net recent average error: 4.92388
+
+Pass 442: Inputs: 1 1 
+Outputs: 0.999883 
+Targets: 0 
+Net recent average error: 4.88502
+
+Pass 443: Inputs: 1 1 
+Outputs: 0.999883 
+Targets: 0 
+Net recent average error: 4.84656
+
+Pass 444: Inputs: 1 1 
+Outputs: 0.999882 
+Targets: 0 
+Net recent average error: 4.80847
+
+Pass 445: Inputs: 1 0 
+Outputs: 0.999643 
+Targets: 10 
+Net recent average error: 4.84998
+
+Pass 446: Inputs: 1 1 
+Outputs: 0.999883 
+Targets: 0 
+Net recent average error: 4.81186
+
+Pass 447: Inputs: 0 0 
+Outputs: 0.97859 
+Targets: 0 
+Net recent average error: 4.7739
+
+Pass 448: Inputs: 0 1 
+Outputs: 0.999477 
+Targets: 10 
+Net recent average error: 4.81575
+
+Pass 449: Inputs: 1 1 
+Outputs: 0.99988 
+Targets: 0 
+Net recent average error: 4.77797
+
+Pass 450: Inputs: 0 1 
+Outputs: 0.999471 
+Targets: 10 
+Net recent average error: 4.81978
+
+Pass 451: Inputs: 0 0 
+Outputs: 0.976594 
+Targets: 0 
+Net recent average error: 4.78173
+
+Pass 452: Inputs: 1 0 
+Outputs: 0.999616 
+Targets: 10 
+Net recent average error: 4.82349
+
+Pass 453: Inputs: 0 0 
+Outputs: 0.97429 
+Targets: 0 
+Net recent average error: 4.78538
+
+Pass 454: Inputs: 0 0 
+Outputs: 0.971877 
+Targets: 0 
+Net recent average error: 4.74763
+
+Pass 455: Inputs: 1 1 
+Outputs: 0.999863 
+Targets: 0 
+Net recent average error: 4.71052
+
+Pass 456: Inputs: 0 1 
+Outputs: 0.999328 
+Targets: 10 
+Net recent average error: 4.753
+
+Pass 457: Inputs: 1 1 
+Outputs: 0.999859 
+Targets: 0 
+Net recent average error: 4.71584
+
+Pass 458: Inputs: 0 0 
+Outputs: 0.964907 
+Targets: 0 
+Net recent average error: 4.6787
+
+Pass 459: Inputs: 1 1 
+Outputs: 0.999852 
+Targets: 0 
+Net recent average error: 4.64227
+
+Pass 460: Inputs: 1 0 
+Outputs: 0.999478 
+Targets: 10 
+Net recent average error: 4.68543
+
+Pass 461: Inputs: 1 1 
+Outputs: 0.999848 
+Targets: 0 
+Net recent average error: 4.64893
+
+Pass 462: Inputs: 1 1 
+Outputs: 0.999848 
+Targets: 0 
+Net recent average error: 4.6128
+
+Pass 463: Inputs: 1 0 
+Outputs: 0.999474 
+Targets: 10 
+Net recent average error: 4.65625
+
+Pass 464: Inputs: 1 1 
+Outputs: 0.999849 
+Targets: 0 
+Net recent average error: 4.62005
+
+Pass 465: Inputs: 1 1 
+Outputs: 0.99985 
+Targets: 0 
+Net recent average error: 4.5842
+
+Pass 466: Inputs: 0 0 
+Outputs: 0.957902 
+Targets: 0 
+Net recent average error: 4.5483
+
+Pass 467: Inputs: 1 0 
+Outputs: 0.999442 
+Targets: 10 
+Net recent average error: 4.59238
+
+Pass 468: Inputs: 0 0 
+Outputs: 0.94995 
+Targets: 0 
+Net recent average error: 4.55632
+
+Pass 469: Inputs: 0 0 
+Outputs: 0.940706 
+Targets: 0 
+Net recent average error: 4.52052
+
+Pass 470: Inputs: 1 0 
+Outputs: 0.999249 
+Targets: 10 
+Net recent average error: 4.56488
+
+Pass 471: Inputs: 0 1 
+Outputs: 0.998777 
+Targets: 10 
+Net recent average error: 4.6088
+
+Pass 472: Inputs: 1 0 
+Outputs: 0.999196 
+Targets: 10 
+Net recent average error: 4.65229
+
+Pass 473: Inputs: 1 1 
+Outputs: 0.999804 
+Targets: 0 
+Net recent average error: 4.61612
+
+Pass 474: Inputs: 0 0 
+Outputs: 0.911456 
+Targets: 0 
+Net recent average error: 4.57944
+
+Pass 475: Inputs: 0 0 
+Outputs: 0.887545 
+Targets: 0 
+Net recent average error: 4.54289
+
+Pass 476: Inputs: 1 0 
+Outputs: 0.998802 
+Targets: 10 
+Net recent average error: 4.58703
+
+Pass 477: Inputs: 1 0 
+Outputs: 0.998667 
+Targets: 10 
+Net recent average error: 4.63074
+
+Pass 478: Inputs: 1 1 
+Outputs: 0.999729 
+Targets: 0 
+Net recent average error: 4.59479
+
+Pass 479: Inputs: 0 0 
+Outputs: 0.778331 
+Targets: 0 
+Net recent average error: 4.557
+
+Pass 480: Inputs: 0 0 
+Outputs: 0.652354 
+Targets: 0 
+Net recent average error: 4.51834
+
+Pass 481: Inputs: 0 1 
+Outputs: 0.993896 
+Targets: 10 
+Net recent average error: 4.56277
+
+Pass 482: Inputs: 0 0 
+Outputs: 0.185939 
+Targets: 0 
+Net recent average error: 4.51944
+
+Pass 483: Inputs: 1 0 
+Outputs: 0.994771 
+Targets: 10 
+Net recent average error: 4.56385
+
+Pass 484: Inputs: 0 0 
+Outputs: -0.0958907 
+Targets: 0 
+Net recent average error: 4.51961
+
+Pass 485: Inputs: 1 0 
+Outputs: 0.995484 
+Targets: 10 
+Net recent average error: 4.56402
+
+Pass 486: Inputs: 0 0 
+Outputs: 0.0189855 
+Targets: 0 
+Net recent average error: 4.51902
+
+Pass 487: Inputs: 0 1 
+Outputs: 0.993364 
+Targets: 10 
+Net recent average error: 4.56345
+
+Pass 488: Inputs: 0 1 
+Outputs: 0.994976 
+Targets: 10 
+Net recent average error: 4.60743
+
+Pass 489: Inputs: 1 1 
+Outputs: 0.999758 
+Targets: 0 
+Net recent average error: 4.57171
+
+Pass 490: Inputs: 0 0 
+Outputs: 0.260518 
+Targets: 0 
+Net recent average error: 4.52902
+
+Pass 491: Inputs: 1 1 
+Outputs: 0.999765 
+Targets: 0 
+Net recent average error: 4.49408
+
+Pass 492: Inputs: 0 1 
+Outputs: 0.995688 
+Targets: 10 
+Net recent average error: 4.53874
+
+Pass 493: Inputs: 0 1 
+Outputs: 0.996126 
+Targets: 10 
+Net recent average error: 4.58294
+
+Pass 494: Inputs: 1 1 
+Outputs: 0.999803 
+Targets: 0 
+Net recent average error: 4.54747
+
+Pass 495: Inputs: 0 1 
+Outputs: 0.997126 
+Targets: 10 
+Net recent average error: 4.59158
+
+Pass 496: Inputs: 1 1 
+Outputs: 0.999833 
+Targets: 0 
+Net recent average error: 4.55602
+
+Pass 497: Inputs: 0 0 
+Outputs: 0.103692 
+Targets: 0 
+Net recent average error: 4.51194
+
+Pass 498: Inputs: 1 0 
+Outputs: 0.997884 
+Targets: 10 
+Net recent average error: 4.55639
+
+Pass 499: Inputs: 1 0 
+Outputs: 0.997938 
+Targets: 10 
+Net recent average error: 4.60041
+
+Pass 500: Inputs: 0 1 
+Outputs: 0.997668 
+Targets: 10 
+Net recent average error: 4.64399
+
+Pass 501: Inputs: 0 1 
+Outputs: 0.997922 
+Targets: 10 
+Net recent average error: 4.68714
+
+Pass 502: Inputs: 1 0 
+Outputs: 0.998457 
+Targets: 10 
+Net recent average error: 4.72986
+
+Pass 503: Inputs: 1 0 
+Outputs: 0.998612 
+Targets: 10 
+Net recent average error: 4.77215
+
+Pass 504: Inputs: 0 0 
+Outputs: 0.151872 
+Targets: 0 
+Net recent average error: 4.72641
+
+Pass 505: Inputs: 1 0 
+Outputs: 0.998569 
+Targets: 10 
+Net recent average error: 4.76873
+
+Pass 506: Inputs: 0 1 
+Outputs: 0.998204 
+Targets: 10 
+Net recent average error: 4.81065
+
+Pass 507: Inputs: 0 0 
+Outputs: -0.0319285 
+Targets: 0 
+Net recent average error: 4.76333
+
+Pass 508: Inputs: 1 0 
+Outputs: 0.99868 
+Targets: 10 
+Net recent average error: 4.80529
+
+Pass 509: Inputs: 0 0 
+Outputs: 0.0277837 
+Targets: 0 
+Net recent average error: 4.75799
+
+Pass 510: Inputs: 0 1 
+Outputs: 0.998499 
+Targets: 10 
+Net recent average error: 4.8
+
+Pass 511: Inputs: 1 1 
+Outputs: 0.999912 
+Targets: 0 
+Net recent average error: 4.76238
+
+Pass 512: Inputs: 1 0 
+Outputs: 0.998854 
+Targets: 10 
+Net recent average error: 4.80435
+
+Pass 513: Inputs: 0 0 
+Outputs: 0.046229 
+Targets: 0 
+Net recent average error: 4.75724
+
+Pass 514: Inputs: 0 1 
+Outputs: 0.998627 
+Targets: 10 
+Net recent average error: 4.79926
+
+Pass 515: Inputs: 1 1 
+Outputs: 0.99992 
+Targets: 0 
+Net recent average error: 4.76164
+
+Pass 516: Inputs: 0 0 
+Outputs: 0.000656985 
+Targets: 0 
+Net recent average error: 4.7145
+
+Pass 517: Inputs: 0 0 
+Outputs: -0.00101863 
+Targets: 0 
+Net recent average error: 4.66784
+
+Pass 518: Inputs: 1 1 
+Outputs: 0.999922 
+Targets: 0 
+Net recent average error: 4.63152
+
+Pass 519: Inputs: 0 1 
+Outputs: 0.998713 
+Targets: 10 
+Net recent average error: 4.67478
+
+Pass 520: Inputs: 0 1 
+Outputs: 0.998776 
+Targets: 10 
+Net recent average error: 4.71762
+
+Pass 521: Inputs: 0 0 
+Outputs: 0.0362377 
+Targets: 0 
+Net recent average error: 4.67127
+
+Pass 522: Inputs: 0 1 
+Outputs: 0.998848 
+Targets: 10 
+Net recent average error: 4.71414
+
+Pass 523: Inputs: 1 1 
+Outputs: 0.99993 
+Targets: 0 
+Net recent average error: 4.67737
+
+Pass 524: Inputs: 1 0 
+Outputs: 0.999008 
+Targets: 10 
+Net recent average error: 4.72017
+
+Pass 525: Inputs: 0 0 
+Outputs: 0.0205431 
+Targets: 0 
+Net recent average error: 4.67364
+
+Pass 526: Inputs: 1 1 
+Outputs: 0.999934 
+Targets: 0 
+Net recent average error: 4.63727
+
+Pass 527: Inputs: 0 0 
+Outputs: -0.00356259 
+Targets: 0 
+Net recent average error: 4.59139
+
+Pass 528: Inputs: 0 0 
+Outputs: -0.00381385 
+Targets: 0 
+Net recent average error: 4.54597
+
+Pass 529: Inputs: 1 1 
+Outputs: 0.999934 
+Targets: 0 
+Net recent average error: 4.51086
+
+Pass 530: Inputs: 0 0 
+Outputs: 0.00204295 
+Targets: 0 
+Net recent average error: 4.46622
+
+Pass 531: Inputs: 0 0 
+Outputs: 0.000839687 
+Targets: 0 
+Net recent average error: 4.42201
+
+Pass 532: Inputs: 1 1 
+Outputs: 0.999934 
+Targets: 0 
+Net recent average error: 4.38813
+
+Pass 533: Inputs: 1 0 
+Outputs: 0.999048 
+Targets: 10 
+Net recent average error: 4.4338
+
+Pass 534: Inputs: 1 1 
+Outputs: 0.999936 
+Targets: 0 
+Net recent average error: 4.3998
+
+Pass 535: Inputs: 0 1 
+Outputs: 0.99898 
+Targets: 10 
+Net recent average error: 4.44535
+
+Pass 536: Inputs: 0 0 
+Outputs: 0.0291746 
+Targets: 0 
+Net recent average error: 4.40163
+
+Pass 537: Inputs: 0 1 
+Outputs: 0.999009 
+Targets: 10 
+Net recent average error: 4.44717
+
+Pass 538: Inputs: 1 0 
+Outputs: 0.999123 
+Targets: 10 
+Net recent average error: 4.49225
+
+Pass 539: Inputs: 1 1 
+Outputs: 0.999942 
+Targets: 0 
+Net recent average error: 4.45768
+
+Pass 540: Inputs: 0 1 
+Outputs: 0.999092 
+Targets: 10 
+Net recent average error: 4.50266
+
+Pass 541: Inputs: 1 0 
+Outputs: 0.999202 
+Targets: 10 
+Net recent average error: 4.5472
+
+Pass 542: Inputs: 1 1 
+Outputs: 0.999946 
+Targets: 0 
+Net recent average error: 4.51207
+
+Pass 543: Inputs: 1 0 
+Outputs: 0.999256 
+Targets: 10 
+Net recent average error: 4.55652
+
+Pass 544: Inputs: 0 0 
+Outputs: 0.0699869 
+Targets: 0 
+Net recent average error: 4.5121
+
+Pass 545: Inputs: 1 0 
+Outputs: 0.999231 
+Targets: 10 
+Net recent average error: 4.55654
+
+Pass 546: Inputs: 1 0 
+Outputs: 0.999225 
+Targets: 10 
+Net recent average error: 4.60054
+
+Pass 547: Inputs: 1 0 
+Outputs: 0.999245 
+Targets: 10 
+Net recent average error: 4.64411
+
+Pass 548: Inputs: 1 0 
+Outputs: 0.999275 
+Targets: 10 
+Net recent average error: 4.68724
+
+Pass 549: Inputs: 1 1 
+Outputs: 0.999952 
+Targets: 0 
+Net recent average error: 4.65073
+
+Pass 550: Inputs: 1 1 
+Outputs: 0.999953 
+Targets: 0 
+Net recent average error: 4.61459
+
+Pass 551: Inputs: 1 0 
+Outputs: 0.999333 
+Targets: 10 
+Net recent average error: 4.65801
+
+Pass 552: Inputs: 0 1 
+Outputs: 0.999221 
+Targets: 10 
+Net recent average error: 4.70101
+
+Pass 553: Inputs: 0 1 
+Outputs: 0.999252 
+Targets: 10 
+Net recent average error: 4.74358
+
+Pass 554: Inputs: 0 0 
+Outputs: 0.0378623 
+Targets: 0 
+Net recent average error: 4.69699
+
+Pass 555: Inputs: 1 0 
+Outputs: 0.99938 
+Targets: 10 
+Net recent average error: 4.7396
+
+Pass 556: Inputs: 0 1 
+Outputs: 0.999272 
+Targets: 10 
+Net recent average error: 4.78179
+
+Pass 557: Inputs: 0 0 
+Outputs: -0.00237285 
+Targets: 0 
+Net recent average error: 4.73447
+
+Pass 558: Inputs: 1 1 
+Outputs: 0.999959 
+Targets: 0 
+Net recent average error: 4.6975
+
+Pass 559: Inputs: 0 1 
+Outputs: 0.999312 
+Targets: 10 
+Net recent average error: 4.7401
+
+Pass 560: Inputs: 0 1 
+Outputs: 0.999333 
+Targets: 10 
+Net recent average error: 4.78228
+
+Pass 561: Inputs: 0 1 
+Outputs: 0.999361 
+Targets: 10 
+Net recent average error: 4.82405
+
+Pass 562: Inputs: 1 1 
+Outputs: 0.999962 
+Targets: 0 
+Net recent average error: 4.78619
+
+Pass 563: Inputs: 0 1 
+Outputs: 0.999403 
+Targets: 10 
+Net recent average error: 4.82792
+
+Pass 564: Inputs: 0 1 
+Outputs: 0.999423 
+Targets: 10 
+Net recent average error: 4.86923
+
+Pass 565: Inputs: 0 0 
+Outputs: 0.0715297 
+Targets: 0 
+Net recent average error: 4.82173
+
+Pass 566: Inputs: 0 1 
+Outputs: 0.999401 
+Targets: 10 
+Net recent average error: 4.8631
+
+Pass 567: Inputs: 1 0 
+Outputs: 0.999434 
+Targets: 10 
+Net recent average error: 4.90407
+
+Pass 568: Inputs: 1 1 
+Outputs: 0.999964 
+Targets: 0 
+Net recent average error: 4.86541
+
+Pass 569: Inputs: 0 1 
+Outputs: 0.999398 
+Targets: 10 
+Net recent average error: 4.90635
+
+Pass 570: Inputs: 0 0 
+Outputs: -0.0416902 
+Targets: 0 
+Net recent average error: 4.85819
+
+Pass 571: Inputs: 0 0 
+Outputs: 0.0089142 
+Targets: 0 
+Net recent average error: 4.81018
+
+Pass 572: Inputs: 1 1 
+Outputs: 0.999966 
+Targets: 0 
+Net recent average error: 4.77245
+
+Pass 573: Inputs: 0 1 
+Outputs: 0.99947 
+Targets: 10 
+Net recent average error: 4.81431
+
+Pass 574: Inputs: 1 0 
+Outputs: 0.999511 
+Targets: 10 
+Net recent average error: 4.85576
+
+Pass 575: Inputs: 1 1 
+Outputs: 0.999968 
+Targets: 0 
+Net recent average error: 4.81759
+
+Pass 576: Inputs: 0 1 
+Outputs: 0.999503 
+Targets: 10 
+Net recent average error: 4.859
+
+Pass 577: Inputs: 1 1 
+Outputs: 0.999969 
+Targets: 0 
+Net recent average error: 4.82079
+
+Pass 578: Inputs: 1 1 
+Outputs: 0.999969 
+Targets: 0 
+Net recent average error: 4.78296
+
+Pass 579: Inputs: 0 1 
+Outputs: 0.999524 
+Targets: 10 
+Net recent average error: 4.82472
+
+Pass 580: Inputs: 1 0 
+Outputs: 0.999554 
+Targets: 10 
+Net recent average error: 4.86606
+
+Pass 581: Inputs: 1 0 
+Outputs: 0.999565 
+Targets: 10 
+Net recent average error: 4.907
+
+Pass 582: Inputs: 0 0 
+Outputs: 0.0987598 
+Targets: 0 
+Net recent average error: 4.85939
+
+Pass 583: Inputs: 1 0 
+Outputs: 0.999523 
+Targets: 10 
+Net recent average error: 4.90039
+
+Pass 584: Inputs: 0 0 
+Outputs: -0.0601776 
+Targets: 0 
+Net recent average error: 4.85247
+
+Pass 585: Inputs: 0 0 
+Outputs: -0.0147158 
+Targets: 0 
+Net recent average error: 4.80457
+
+Pass 586: Inputs: 0 0 
+Outputs: 0.0253551 
+Targets: 0 
+Net recent average error: 4.75725
+
+Pass 587: Inputs: 1 0 
+Outputs: 0.99955 
+Targets: 10 
+Net recent average error: 4.79926
+
+Pass 588: Inputs: 0 0 
+Outputs: 0.016219 
+Targets: 0 
+Net recent average error: 4.75191
+
+Pass 589: Inputs: 1 1 
+Outputs: 0.999971 
+Targets: 0 
+Net recent average error: 4.71476
+
+Pass 590: Inputs: 1 0 
+Outputs: 0.999545 
+Targets: 10 
+Net recent average error: 4.75719
+
+Pass 591: Inputs: 0 1 
+Outputs: 0.999512 
+Targets: 10 
+Net recent average error: 4.7992
+
+Pass 592: Inputs: 1 1 
+Outputs: 0.999971 
+Targets: 0 
+Net recent average error: 4.76159
+
+Pass 593: Inputs: 0 0 
+Outputs: -0.00143158 
+Targets: 0 
+Net recent average error: 4.71446
+
+Pass 594: Inputs: 1 0 
+Outputs: 0.999567 
+Targets: 10 
+Net recent average error: 4.75689
+
+Pass 595: Inputs: 0 0 
+Outputs: 0.00881896 
+Targets: 0 
+Net recent average error: 4.70988
+
+Pass 596: Inputs: 1 1 
+Outputs: 0.999972 
+Targets: 0 
+Net recent average error: 4.67315
+
+Pass 597: Inputs: 1 0 
+Outputs: 0.999574 
+Targets: 10 
+Net recent average error: 4.716
+
+Pass 598: Inputs: 0 0 
+Outputs: 0.00181466 
+Targets: 0 
+Net recent average error: 4.66932
+
+Pass 599: Inputs: 0 0 
+Outputs: 0.00139264 
+Targets: 0 
+Net recent average error: 4.6231
+
+Pass 600: Inputs: 0 1 
+Outputs: 0.999542 
+Targets: 10 
+Net recent average error: 4.66644
+
+Pass 601: Inputs: 1 1 
+Outputs: 0.999973 
+Targets: 0 
+Net recent average error: 4.63014
+
+Pass 602: Inputs: 1 1 
+Outputs: 0.999973 
+Targets: 0 
+Net recent average error: 4.5942
+
+Pass 603: Inputs: 1 1 
+Outputs: 0.999973 
+Targets: 0 
+Net recent average error: 4.55861
+
+Pass 604: Inputs: 1 0 
+Outputs: 0.999593 
+Targets: 10 
+Net recent average error: 4.60259
+
+Pass 605: Inputs: 1 0 
+Outputs: 0.9996 
+Targets: 10 
+Net recent average error: 4.64613
+
+Pass 606: Inputs: 1 1 
+Outputs: 0.999974 
+Targets: 0 
+Net recent average error: 4.61003
+
+Pass 607: Inputs: 1 1 
+Outputs: 0.999974 
+Targets: 0 
+Net recent average error: 4.57429
+
+Pass 608: Inputs: 1 0 
+Outputs: 0.999616 
+Targets: 10 
+Net recent average error: 4.61811
+
+Pass 609: Inputs: 1 0 
+Outputs: 0.999622 
+Targets: 10 
+Net recent average error: 4.6615
+
+Pass 610: Inputs: 1 0 
+Outputs: 0.999631 
+Targets: 10 
+Net recent average error: 4.70446
+
+Pass 611: Inputs: 1 1 
+Outputs: 0.999975 
+Targets: 0 
+Net recent average error: 4.66778
+
+Pass 612: Inputs: 1 0 
+Outputs: 0.999645 
+Targets: 10 
+Net recent average error: 4.71068
+
+Pass 613: Inputs: 1 0 
+Outputs: 0.999652 
+Targets: 10 
+Net recent average error: 4.75315
+
+Pass 614: Inputs: 1 0 
+Outputs: 0.999659 
+Targets: 10 
+Net recent average error: 4.7952
+
+Pass 615: Inputs: 1 0 
+Outputs: 0.999668 
+Targets: 10 
+Net recent average error: 4.83684
+
+Pass 616: Inputs: 1 0 
+Outputs: 0.999676 
+Targets: 10 
+Net recent average error: 4.87806
+
+Pass 617: Inputs: 1 1 
+Outputs: 0.999977 
+Targets: 0 
+Net recent average error: 4.83966
+
+Pass 618: Inputs: 0 0 
+Outputs: 0.0936747 
+Targets: 0 
+Net recent average error: 4.79267
+
+Pass 619: Inputs: 1 1 
+Outputs: 0.999976 
+Targets: 0 
+Net recent average error: 4.75512
+
+Pass 620: Inputs: 1 0 
+Outputs: 0.999625 
+Targets: 10 
+Net recent average error: 4.79715
+
+Pass 621: Inputs: 0 0 
+Outputs: -0.0948843 
+Targets: 0 
+Net recent average error: 4.7506
+
+Pass 622: Inputs: 0 0 
+Outputs: 0.00671575 
+Targets: 0 
+Net recent average error: 4.70363
+
+Pass 623: Inputs: 1 1 
+Outputs: 0.999977 
+Targets: 0 
+Net recent average error: 4.66696
+
+Pass 624: Inputs: 0 1 
+Outputs: 0.999626 
+Targets: 10 
+Net recent average error: 4.70986
+
+Pass 625: Inputs: 1 1 
+Outputs: 0.999978 
+Targets: 0 
+Net recent average error: 4.67313
+
+Pass 626: Inputs: 1 1 
+Outputs: 0.999978 
+Targets: 0 
+Net recent average error: 4.63676
+
+Pass 627: Inputs: 0 1 
+Outputs: 0.999643 
+Targets: 10 
+Net recent average error: 4.67997
+
+Pass 628: Inputs: 0 0 
+Outputs: 0.104167 
+Targets: 0 
+Net recent average error: 4.63466
+
+Pass 629: Inputs: 1 1 
+Outputs: 0.999977 
+Targets: 0 
+Net recent average error: 4.59868
+
+Pass 630: Inputs: 0 0 
+Outputs: -0.0789524 
+Targets: 0 
+Net recent average error: 4.55393
+
+Pass 631: Inputs: 1 0 
+Outputs: 0.999659 
+Targets: 10 
+Net recent average error: 4.59795
+
+Pass 632: Inputs: 1 0 
+Outputs: 0.999676 
+Targets: 10 
+Net recent average error: 4.64154
+
+Pass 633: Inputs: 1 1 
+Outputs: 0.999978 
+Targets: 0 
+Net recent average error: 4.60548
+
+Pass 634: Inputs: 1 1 
+Outputs: 0.999978 
+Targets: 0 
+Net recent average error: 4.56978
+
+Pass 635: Inputs: 1 0 
+Outputs: 0.999696 
+Targets: 10 
+Net recent average error: 4.61365
+
+Pass 636: Inputs: 0 0 
+Outputs: 0.0670279 
+Targets: 0 
+Net recent average error: 4.56864
+
+Pass 637: Inputs: 0 0 
+Outputs: -0.0112393 
+Targets: 0 
+Net recent average error: 4.52351
+
+Pass 638: Inputs: 0 0 
+Outputs: -0.0366595 
+Targets: 0 
+Net recent average error: 4.47909
+
+Pass 639: Inputs: 1 0 
+Outputs: 0.999678 
+Targets: 10 
+Net recent average error: 4.52385
+
+Pass 640: Inputs: 1 1 
+Outputs: 0.999978 
+Targets: 0 
+Net recent average error: 4.48896
+
+Pass 641: Inputs: 0 0 
+Outputs: 0.0250462 
+Targets: 0 
+Net recent average error: 4.44477
+
+Pass 642: Inputs: 0 1 
+Outputs: 0.999618 
+Targets: 10 
+Net recent average error: 4.48987
+
+Pass 643: Inputs: 0 0 
+Outputs: -0.0085449 
+Targets: 0 
+Net recent average error: 4.4455
+
+Pass 644: Inputs: 1 1 
+Outputs: 0.999979 
+Targets: 0 
+Net recent average error: 4.41139
+
+Pass 645: Inputs: 0 1 
+Outputs: 0.999625 
+Targets: 10 
+Net recent average error: 4.45682
+
+Pass 646: Inputs: 0 0 
+Outputs: 0.00751227 
+Targets: 0 
+Net recent average error: 4.41277
+
+Pass 647: Inputs: 0 0 
+Outputs: 0.0014935 
+Targets: 0 
+Net recent average error: 4.36909
+
+Pass 648: Inputs: 1 0 
+Outputs: 0.999689 
+Targets: 10 
+Net recent average error: 4.41495
+
+Pass 649: Inputs: 0 0 
+Outputs: -0.00193512 
+Targets: 0 
+Net recent average error: 4.37125
+
+Pass 650: Inputs: 1 1 
+Outputs: 0.999979 
+Targets: 0 
+Net recent average error: 4.33788
+
+Pass 651: Inputs: 0 1 
+Outputs: 0.999636 
+Targets: 10 
+Net recent average error: 4.38404
+
+Pass 652: Inputs: 0 1 
+Outputs: 0.999642 
+Targets: 10 
+Net recent average error: 4.42975
+
+Pass 653: Inputs: 1 0 
+Outputs: 0.999703 
+Targets: 10 
+Net recent average error: 4.475
+
+Pass 654: Inputs: 1 0 
+Outputs: 0.999709 
+Targets: 10 
+Net recent average error: 4.5198
+
+Pass 655: Inputs: 1 0 
+Outputs: 0.999715 
+Targets: 10 
+Net recent average error: 4.56416
+
+Pass 656: Inputs: 0 0 
+Outputs: 0.0369718 
+Targets: 0 
+Net recent average error: 4.51934
+
+Pass 657: Inputs: 1 0 
+Outputs: 0.999709 
+Targets: 10 
+Net recent average error: 4.56371
+
+Pass 658: Inputs: 1 1 
+Outputs: 0.99998 
+Targets: 0 
+Net recent average error: 4.52842
+
+Pass 659: Inputs: 1 0 
+Outputs: 0.999705 
+Targets: 10 
+Net recent average error: 4.5727
+
+Pass 660: Inputs: 1 0 
+Outputs: 0.999708 
+Targets: 10 
+Net recent average error: 4.61654
+
+Pass 661: Inputs: 0 1 
+Outputs: 0.99965 
+Targets: 10 
+Net recent average error: 4.65994
+
+Pass 662: Inputs: 0 1 
+Outputs: 0.999657 
+Targets: 10 
+Net recent average error: 4.70291
+
+Pass 663: Inputs: 0 1 
+Outputs: 0.999665 
+Targets: 10 
+Net recent average error: 4.74546
+
+Pass 664: Inputs: 1 0 
+Outputs: 0.999727 
+Targets: 10 
+Net recent average error: 4.78759
+
+Pass 665: Inputs: 0 0 
+Outputs: 0.000206576 
+Targets: 0 
+Net recent average error: 4.74019
+
+Pass 666: Inputs: 0 0 
+Outputs: 0.00366027 
+Targets: 0 
+Net recent average error: 4.69329
+
+Pass 667: Inputs: 0 0 
+Outputs: 0.000813393 
+Targets: 0 
+Net recent average error: 4.64683
+
+Pass 668: Inputs: 1 1 
+Outputs: 0.999982 
+Targets: 0 
+Net recent average error: 4.61073
+
+Pass 669: Inputs: 1 0 
+Outputs: 0.999735 
+Targets: 10 
+Net recent average error: 4.65419
+
+Pass 670: Inputs: 0 1 
+Outputs: 0.999684 
+Targets: 10 
+Net recent average error: 4.69722
+
+Pass 671: Inputs: 1 0 
+Outputs: 0.999741 
+Targets: 10 
+Net recent average error: 4.73982
+
+Pass 672: Inputs: 1 1 
+Outputs: 0.999983 
+Targets: 0 
+Net recent average error: 4.70279
+
+Pass 673: Inputs: 1 0 
+Outputs: 0.999747 
+Targets: 10 
+Net recent average error: 4.74534
+
+Pass 674: Inputs: 0 1 
+Outputs: 0.999699 
+Targets: 10 
+Net recent average error: 4.78747
+
+Pass 675: Inputs: 1 0 
+Outputs: 0.999754 
+Targets: 10 
+Net recent average error: 4.82918
+
+Pass 676: Inputs: 1 0 
+Outputs: 0.999758 
+Targets: 10 
+Net recent average error: 4.87048
+
+Pass 677: Inputs: 0 0 
+Outputs: 0.0371276 
+Targets: 0 
+Net recent average error: 4.82262
+
+Pass 678: Inputs: 1 0 
+Outputs: 0.999752 
+Targets: 10 
+Net recent average error: 4.86399
+
+Pass 679: Inputs: 1 0 
+Outputs: 0.999749 
+Targets: 10 
+Net recent average error: 4.90494
+
+Pass 680: Inputs: 0 0 
+Outputs: -0.0316783 
+Targets: 0 
+Net recent average error: 4.85669
+
+Pass 681: Inputs: 1 0 
+Outputs: 0.999761 
+Targets: 10 
+Net recent average error: 4.89772
+
+Pass 682: Inputs: 0 1 
+Outputs: 0.999716 
+Targets: 10 
+Net recent average error: 4.93833
+
+Pass 683: Inputs: 1 0 
+Outputs: 0.999774 
+Targets: 10 
+Net recent average error: 4.97855
+
+Pass 684: Inputs: 1 0 
+Outputs: 0.999779 
+Targets: 10 
+Net recent average error: 5.01837
+
+Pass 685: Inputs: 1 0 
+Outputs: 0.999783 
+Targets: 10 
+Net recent average error: 5.05779
+
+Pass 686: Inputs: 1 1 
+Outputs: 0.999985 
+Targets: 0 
+Net recent average error: 5.01762
+
+Pass 687: Inputs: 0 0 
+Outputs: 0.0684123 
+Targets: 0 
+Net recent average error: 4.96862
+
+Pass 688: Inputs: 0 0 
+Outputs: -0.0166427 
+Targets: 0 
+Net recent average error: 4.91959
+
+Pass 689: Inputs: 1 0 
+Outputs: 0.999763 
+Targets: 10 
+Net recent average error: 4.95999
+
+Pass 690: Inputs: 1 1 
+Outputs: 0.999984 
+Targets: 0 
+Net recent average error: 4.92078
+
+Pass 691: Inputs: 1 0 
+Outputs: 0.999762 
+Targets: 10 
+Net recent average error: 4.96117
+
+Pass 692: Inputs: 1 1 
+Outputs: 0.999984 
+Targets: 0 
+Net recent average error: 4.92195
+
+Pass 693: Inputs: 0 1 
+Outputs: 0.999704 
+Targets: 10 
+Net recent average error: 4.96233
+
+Pass 694: Inputs: 1 0 
+Outputs: 0.999768 
+Targets: 10 
+Net recent average error: 5.00231
+
+Pass 695: Inputs: 0 1 
+Outputs: 0.999712 
+Targets: 10 
+Net recent average error: 5.04189
+
+Pass 696: Inputs: 0 1 
+Outputs: 0.999717 
+Targets: 10 
+Net recent average error: 5.08109
+
+Pass 697: Inputs: 0 1 
+Outputs: 0.999723 
+Targets: 10 
+Net recent average error: 5.11989
+
+Pass 698: Inputs: 0 1 
+Outputs: 0.999729 
+Targets: 10 
+Net recent average error: 5.15831
+
+Pass 699: Inputs: 0 0 
+Outputs: -0.0117644 
+Targets: 0 
+Net recent average error: 5.10735
+
+Pass 700: Inputs: 1 1 
+Outputs: 0.999986 
+Targets: 0 
+Net recent average error: 5.06669
+
+Pass 701: Inputs: 0 1 
+Outputs: 0.999745 
+Targets: 10 
+Net recent average error: 5.10563
+
+Pass 702: Inputs: 0 0 
+Outputs: 0.0241453 
+Targets: 0 
+Net recent average error: 5.05532
+
+Pass 703: Inputs: 0 0 
+Outputs: -0.00289916 
+Targets: 0 
+Net recent average error: 5.0053
+
+Pass 704: Inputs: 1 1 
+Outputs: 0.999986 
+Targets: 0 
+Net recent average error: 4.96564
+
+Pass 705: Inputs: 1 0 
+Outputs: 0.999786 
+Targets: 10 
+Net recent average error: 5.00559
+
+Pass 706: Inputs: 1 0 
+Outputs: 0.999787 
+Targets: 10 
+Net recent average error: 5.04514
+
+Pass 707: Inputs: 1 1 
+Outputs: 0.999986 
+Targets: 0 
+Net recent average error: 5.00509
+
+Pass 708: Inputs: 1 0 
+Outputs: 0.99979 
+Targets: 10 
+Net recent average error: 5.04464
+
+Pass 709: Inputs: 0 1 
+Outputs: 0.999745 
+Targets: 10 
+Net recent average error: 5.08381
+
+Pass 710: Inputs: 0 0 
+Outputs: -0.00482587 
+Targets: 0 
+Net recent average error: 5.03352
+
+Pass 711: Inputs: 0 1 
+Outputs: 0.999752 
+Targets: 10 
+Net recent average error: 5.07279
+
+Pass 712: Inputs: 0 0 
+Outputs: 0.0115039 
+Targets: 0 
+Net recent average error: 5.02268
+
+Pass 713: Inputs: 1 0 
+Outputs: 0.999799 
+Targets: 10 
+Net recent average error: 5.06206
+
+Pass 714: Inputs: 1 1 
+Outputs: 0.999986 
+Targets: 0 
+Net recent average error: 5.02185
+
+Pass 715: Inputs: 1 1 
+Outputs: 0.999986 
+Targets: 0 
+Net recent average error: 4.98203
+
+Pass 716: Inputs: 1 1 
+Outputs: 0.999986 
+Targets: 0 
+Net recent average error: 4.9426
+
+Pass 717: Inputs: 0 1 
+Outputs: 0.999755 
+Targets: 10 
+Net recent average error: 4.98277
+
+Pass 718: Inputs: 1 0 
+Outputs: 0.999801 
+Targets: 10 
+Net recent average error: 5.02255
+
+Pass 719: Inputs: 0 1 
+Outputs: 0.99976 
+Targets: 10 
+Net recent average error: 5.06193
+
+Pass 720: Inputs: 0 0 
+Outputs: 0.00697168 
+Targets: 0 
+Net recent average error: 5.01188
+
+Pass 721: Inputs: 1 1 
+Outputs: 0.999987 
+Targets: 0 
+Net recent average error: 4.97216
+
+Pass 722: Inputs: 1 0 
+Outputs: 0.999805 
+Targets: 10 
+Net recent average error: 5.01204
+
+Pass 723: Inputs: 1 1 
+Outputs: 0.999987 
+Targets: 0 
+Net recent average error: 4.97232
+
+Pass 724: Inputs: 1 1 
+Outputs: 0.999987 
+Targets: 0 
+Net recent average error: 4.93299
+
+Pass 725: Inputs: 0 0 
+Outputs: -0.00126928 
+Targets: 0 
+Net recent average error: 4.88416
+
+Pass 726: Inputs: 0 0 
+Outputs: 0.000480888 
+Targets: 0 
+Net recent average error: 4.83581
+
+Pass 727: Inputs: 1 1 
+Outputs: 0.999987 
+Targets: 0 
+Net recent average error: 4.79783
+
+Pass 728: Inputs: 1 1 
+Outputs: 0.999987 
+Targets: 0 
+Net recent average error: 4.76023
+
+Pass 729: Inputs: 1 0 
+Outputs: 0.999807 
+Targets: 10 
+Net recent average error: 4.80221
+
+Pass 730: Inputs: 1 1 
+Outputs: 0.999987 
+Targets: 0 
+Net recent average error: 4.76456
+
+Pass 731: Inputs: 0 0 
+Outputs: 0.00458474 
+Targets: 0 
+Net recent average error: 4.71743
+
+Pass 732: Inputs: 0 0 
+Outputs: -0.000764628 
+Targets: 0 
+Net recent average error: 4.67073
+
+Pass 733: Inputs: 0 0 
+Outputs: -0.00244527 
+Targets: 0 
+Net recent average error: 4.62451
+
+Pass 734: Inputs: 0 0 
+Outputs: -0.000106957 
+Targets: 0 
+Net recent average error: 4.57873
+
+Pass 735: Inputs: 1 1 
+Outputs: 0.999987 
+Targets: 0 
+Net recent average error: 4.54329
+
+Pass 736: Inputs: 1 0 
+Outputs: 0.999809 
+Targets: 10 
+Net recent average error: 4.58742
+
+Pass 737: Inputs: 0 0 
+Outputs: 0.00457792 
+Targets: 0 
+Net recent average error: 4.54205
+
+Pass 738: Inputs: 1 0 
+Outputs: 0.99981 
+Targets: 10 
+Net recent average error: 4.58619
+
+Pass 739: Inputs: 1 0 
+Outputs: 0.999811 
+Targets: 10 
+Net recent average error: 4.62989
+
+Pass 740: Inputs: 0 1 
+Outputs: 0.999769 
+Targets: 10 
+Net recent average error: 4.67316
+
+Pass 741: Inputs: 0 0 
+Outputs: 0.00674991 
+Targets: 0 
+Net recent average error: 4.62696
+
+Pass 742: Inputs: 0 0 
+Outputs: 6.7936e-05 
+Targets: 0 
+Net recent average error: 4.58115
+
+Pass 743: Inputs: 1 1 
+Outputs: 0.999987 
+Targets: 0 
+Net recent average error: 4.54569
+
+Pass 744: Inputs: 0 1 
+Outputs: 0.999771 
+Targets: 10 
+Net recent average error: 4.58979
+
+Pass 745: Inputs: 0 1 
+Outputs: 0.999773 
+Targets: 10 
+Net recent average error: 4.63346
+
+Pass 746: Inputs: 0 0 
+Outputs: 0.00113904 
+Targets: 0 
+Net recent average error: 4.5876
+
+Pass 747: Inputs: 1 1 
+Outputs: 0.999988 
+Targets: 0 
+Net recent average error: 4.55208
+
+Pass 748: Inputs: 1 1 
+Outputs: 0.999988 
+Targets: 0 
+Net recent average error: 4.51691
+
+Pass 749: Inputs: 1 0 
+Outputs: 0.999818 
+Targets: 10 
+Net recent average error: 4.5613
+
+Pass 750: Inputs: 0 0 
+Outputs: 0.00444868 
+Targets: 0 
+Net recent average error: 4.51618
+
+Pass 751: Inputs: 1 1 
+Outputs: 0.999988 
+Targets: 0 
+Net recent average error: 4.48137
+
+Pass 752: Inputs: 0 0 
+Outputs: -0.00251421 
+Targets: 0 
+Net recent average error: 4.43702
+
+Pass 753: Inputs: 1 0 
+Outputs: 0.999819 
+Targets: 10 
+Net recent average error: 4.4822
+
+Pass 754: Inputs: 0 1 
+Outputs: 0.99978 
+Targets: 10 
+Net recent average error: 4.52693
+
+Pass 755: Inputs: 1 0 
+Outputs: 0.999822 
+Targets: 10 
+Net recent average error: 4.57122
+
+Pass 756: Inputs: 1 1 
+Outputs: 0.999988 
+Targets: 0 
+Net recent average error: 4.53586
+
+Pass 757: Inputs: 1 1 
+Outputs: 0.999988 
+Targets: 0 
+Net recent average error: 4.50086
+
+Pass 758: Inputs: 0 1 
+Outputs: 0.999786 
+Targets: 10 
+Net recent average error: 4.5454
+
+Pass 759: Inputs: 0 0 
+Outputs: 0.0188422 
+Targets: 0 
+Net recent average error: 4.50059
+
+Pass 760: Inputs: 1 1 
+Outputs: 0.999988 
+Targets: 0 
+Net recent average error: 4.46593
+
+Pass 761: Inputs: 1 0 
+Outputs: 0.999821 
+Targets: 10 
+Net recent average error: 4.51082
+
+Pass 762: Inputs: 0 1 
+Outputs: 0.999781 
+Targets: 10 
+Net recent average error: 4.55527
+
+Pass 763: Inputs: 1 1 
+Outputs: 0.999988 
+Targets: 0 
+Net recent average error: 4.52007
+
+Pass 764: Inputs: 0 0 
+Outputs: -0.0175572 
+Targets: 0 
+Net recent average error: 4.47549
+
+Pass 765: Inputs: 1 1 
+Outputs: 0.999988 
+Targets: 0 
+Net recent average error: 4.44108
+
+Pass 766: Inputs: 1 0 
+Outputs: 0.99983 
+Targets: 10 
+Net recent average error: 4.48622
+
+Pass 767: Inputs: 0 1 
+Outputs: 0.999795 
+Targets: 10 
+Net recent average error: 4.53091
+
+Pass 768: Inputs: 1 0 
+Outputs: 0.999834 
+Targets: 10 
+Net recent average error: 4.57516
+
+Pass 769: Inputs: 0 1 
+Outputs: 0.9998 
+Targets: 10 
+Net recent average error: 4.61897
+
+Pass 770: Inputs: 1 1 
+Outputs: 0.999989 
+Targets: 0 
+Net recent average error: 4.58314
+
+Pass 771: Inputs: 0 0 
+Outputs: 0.0456339 
+Targets: 0 
+Net recent average error: 4.53822
+
+Pass 772: Inputs: 1 0 
+Outputs: 0.999829 
+Targets: 10 
+Net recent average error: 4.58239
+
+Pass 773: Inputs: 0 0 
+Outputs: -0.0404728 
+Targets: 0 
+Net recent average error: 4.53742
+
+Pass 774: Inputs: 1 1 
+Outputs: 0.999989 
+Targets: 0 
+Net recent average error: 4.5024
+
+Pass 775: Inputs: 0 1 
+Outputs: 0.9998 
+Targets: 10 
+Net recent average error: 4.54693
+
+Pass 776: Inputs: 0 0 
+Outputs: 0.0315495 
+Targets: 0 
+Net recent average error: 4.50223
+
+Pass 777: Inputs: 1 0 
+Outputs: 0.999833 
+Targets: 10 
+Net recent average error: 4.54676
+
+Pass 778: Inputs: 1 1 
+Outputs: 0.999989 
+Targets: 0 
+Net recent average error: 4.51164
+
+Pass 779: Inputs: 1 0 
+Outputs: 0.99983 
+Targets: 10 
+Net recent average error: 4.55608
+
+Pass 780: Inputs: 0 1 
+Outputs: 0.999792 
+Targets: 10 
+Net recent average error: 4.60009
+
+Pass 781: Inputs: 1 1 
+Outputs: 0.999989 
+Targets: 0 
+Net recent average error: 4.56444
+
+Pass 782: Inputs: 0 0 
+Outputs: -0.0261861 
+Targets: 0 
+Net recent average error: 4.51951
+
+Pass 783: Inputs: 1 1 
+Outputs: 0.999989 
+Targets: 0 
+Net recent average error: 4.48466
+
+Pass 784: Inputs: 0 1 
+Outputs: 0.999807 
+Targets: 10 
+Net recent average error: 4.52937
+
+Pass 785: Inputs: 1 0 
+Outputs: 0.999844 
+Targets: 10 
+Net recent average error: 4.57363
+
+Pass 786: Inputs: 1 0 
+Outputs: 0.999846 
+Targets: 10 
+Net recent average error: 4.61746
+
+Pass 787: Inputs: 1 0 
+Outputs: 0.999848 
+Targets: 10 
+Net recent average error: 4.66085
+
+Pass 788: Inputs: 0 1 
+Outputs: 0.999817 
+Targets: 10 
+Net recent average error: 4.70382
+
+Pass 789: Inputs: 0 1 
+Outputs: 0.999819 
+Targets: 10 
+Net recent average error: 4.74636
+
+Pass 790: Inputs: 0 1 
+Outputs: 0.999821 
+Targets: 10 
+Net recent average error: 4.78847
+
+Pass 791: Inputs: 1 1 
+Outputs: 0.99999 
+Targets: 0 
+Net recent average error: 4.75096
+
+Pass 792: Inputs: 0 0 
+Outputs: 0.0727297 
+Targets: 0 
+Net recent average error: 4.70464
+
+Pass 793: Inputs: 0 0 
+Outputs: -0.0226961 
+Targets: 0 
+Net recent average error: 4.65829
+
+Pass 794: Inputs: 0 0 
+Outputs: -0.0401843 
+Targets: 0 
+Net recent average error: 4.61256
+
+Pass 795: Inputs: 0 0 
+Outputs: 0.00441449 
+Targets: 0 
+Net recent average error: 4.56694
+
+Pass 796: Inputs: 1 0 
+Outputs: 0.999847 
+Targets: 10 
+Net recent average error: 4.61083
+
+Pass 797: Inputs: 1 1 
+Outputs: 0.99999 
+Targets: 0 
+Net recent average error: 4.57508
+
+Pass 798: Inputs: 0 1 
+Outputs: 0.999819 
+Targets: 10 
+Net recent average error: 4.61889
+
+Pass 799: Inputs: 1 0 
+Outputs: 0.999852 
+Targets: 10 
+Net recent average error: 4.66227
+
+Pass 800: Inputs: 0 1 
+Outputs: 0.999822 
+Targets: 10 
+Net recent average error: 4.70522
+
+Pass 801: Inputs: 0 1 
+Outputs: 0.999824 
+Targets: 10 
+Net recent average error: 4.74775
+
+Pass 802: Inputs: 1 0 
+Outputs: 0.999856 
+Targets: 10 
+Net recent average error: 4.78985
+
+Pass 803: Inputs: 0 1 
+Outputs: 0.999829 
+Targets: 10 
+Net recent average error: 4.83154
+
+Pass 804: Inputs: 1 1 
+Outputs: 0.99999 
+Targets: 0 
+Net recent average error: 4.7936
+
+Pass 805: Inputs: 1 0 
+Outputs: 0.99986 
+Targets: 10 
+Net recent average error: 4.83525
+
+Pass 806: Inputs: 1 0 
+Outputs: 0.999861 
+Targets: 10 
+Net recent average error: 4.87649
+
+Pass 807: Inputs: 0 1 
+Outputs: 0.999834 
+Targets: 10 
+Net recent average error: 4.91731
+
+Pass 808: Inputs: 1 0 
+Outputs: 0.999863 
+Targets: 10 
+Net recent average error: 4.95774
+
+Pass 809: Inputs: 1 1 
+Outputs: 0.99999 
+Targets: 0 
+Net recent average error: 4.91855
+
+Pass 810: Inputs: 0 0 
+Outputs: 0.0802882 
+Targets: 0 
+Net recent average error: 4.87065
+
+Pass 811: Inputs: 0 0 
+Outputs: -0.0261638 
+Targets: 0 
+Net recent average error: 4.82268
+
+Pass 812: Inputs: 0 0 
+Outputs: -0.0442935 
+Targets: 0 
+Net recent average error: 4.77537
+
+Pass 813: Inputs: 1 0 
+Outputs: 0.999854 
+Targets: 10 
+Net recent average error: 4.8172
+
+Pass 814: Inputs: 1 1 
+Outputs: 0.99999 
+Targets: 0 
+Net recent average error: 4.77941
+
+Pass 815: Inputs: 0 1 
+Outputs: 0.999832 
+Targets: 10 
+Net recent average error: 4.8212
+
+Pass 816: Inputs: 0 1 
+Outputs: 0.999835 
+Targets: 10 
+Net recent average error: 4.86257
+
+Pass 817: Inputs: 1 1 
+Outputs: 0.99999 
+Targets: 0 
+Net recent average error: 4.82433
+
+Pass 818: Inputs: 1 0 
+Outputs: 0.999865 
+Targets: 10 
+Net recent average error: 4.86568
+
+Pass 819: Inputs: 0 1 
+Outputs: 0.999839 
+Targets: 10 
+Net recent average error: 4.90661
+
+Pass 820: Inputs: 0 0 
+Outputs: 0.0724257 
+Targets: 0 
+Net recent average error: 4.85875
+
+Pass 821: Inputs: 0 1 
+Outputs: 0.999824 
+Targets: 10 
+Net recent average error: 4.89975
+
+Pass 822: Inputs: 0 0 
+Outputs: -0.0680937 
+Targets: 0 
+Net recent average error: 4.85191
+
+Pass 823: Inputs: 1 1 
+Outputs: 0.99999 
+Targets: 0 
+Net recent average error: 4.81378
+
+Pass 824: Inputs: 1 0 
+Outputs: 0.999863 
+Targets: 10 
+Net recent average error: 4.85522
+
+Pass 825: Inputs: 1 1 
+Outputs: 0.999991 
+Targets: 0 
+Net recent average error: 4.81705
+
+Pass 826: Inputs: 1 0 
+Outputs: 0.999867 
+Targets: 10 
+Net recent average error: 4.85847
+
+Pass 827: Inputs: 1 1 
+Outputs: 0.999991 
+Targets: 0 
+Net recent average error: 4.82027
+
+Pass 828: Inputs: 0 1 
+Outputs: 0.999844 
+Targets: 10 
+Net recent average error: 4.86165
+
+Pass 829: Inputs: 1 1 
+Outputs: 0.999991 
+Targets: 0 
+Net recent average error: 4.82342
+
+Pass 830: Inputs: 0 0 
+Outputs: 0.0777919 
+Targets: 0 
+Net recent average error: 4.77643
+
+Pass 831: Inputs: 1 1 
+Outputs: 0.999991 
+Targets: 0 
+Net recent average error: 4.73904
+
+Pass 832: Inputs: 0 1 
+Outputs: 0.999817 
+Targets: 10 
+Net recent average error: 4.78123
+
+Pass 833: Inputs: 0 0 
+Outputs: -0.100799 
+Targets: 0 
+Net recent average error: 4.73489
+
+Pass 834: Inputs: 0 1 
+Outputs: 0.999837 
+Targets: 10 
+Net recent average error: 4.77712
+
+Pass 835: Inputs: 1 0 
+Outputs: 0.999872 
+Targets: 10 
+Net recent average error: 4.81893
+
+Pass 836: Inputs: 1 0 
+Outputs: 0.999877 
+Targets: 10 
+Net recent average error: 4.86033
+
+Pass 837: Inputs: 0 0 
+Outputs: 0.135785 
+Targets: 0 
+Net recent average error: 4.81355
+
+Pass 838: Inputs: 1 1 
+Outputs: 0.999991 
+Targets: 0 
+Net recent average error: 4.7758
+
+Pass 839: Inputs: 0 0 
+Outputs: -0.1207 
+Targets: 0 
+Net recent average error: 4.72971
+
+Pass 840: Inputs: 0 1 
+Outputs: 0.999834 
+Targets: 10 
+Net recent average error: 4.77199
+
+Pass 841: Inputs: 0 1 
+Outputs: 0.999845 
+Targets: 10 
+Net recent average error: 4.81385
+
+Pass 842: Inputs: 1 0 
+Outputs: 0.999874 
+Targets: 10 
+Net recent average error: 4.8553
+
+Pass 843: Inputs: 1 0 
+Outputs: 0.999877 
+Targets: 10 
+Net recent average error: 4.89634
+
+Pass 844: Inputs: 1 0 
+Outputs: 0.999879 
+Targets: 10 
+Net recent average error: 4.93697
+
+Pass 845: Inputs: 0 0 
+Outputs: 0.123495 
+Targets: 0 
+Net recent average error: 4.88931
+
+Pass 846: Inputs: 1 1 
+Outputs: 0.999991 
+Targets: 0 
+Net recent average error: 4.8508
+
+Pass 847: Inputs: 0 1 
+Outputs: 0.999815 
+Targets: 10 
+Net recent average error: 4.89188
+
+Pass 848: Inputs: 1 1 
+Outputs: 0.999991 
+Targets: 0 
+Net recent average error: 4.85335
+
+Pass 849: Inputs: 1 1 
+Outputs: 0.999991 
+Targets: 0 
+Net recent average error: 4.8152
+
+Pass 850: Inputs: 0 1 
+Outputs: 0.999803 
+Targets: 10 
+Net recent average error: 4.85663
+
+Pass 851: Inputs: 0 0 
+Outputs: -0.18488 
+Targets: 0 
+Net recent average error: 4.81038
+
+Pass 852: Inputs: 0 0 
+Outputs: 0.0516578 
+Targets: 0 
+Net recent average error: 4.76326
+
+Pass 853: Inputs: 0 1 
+Outputs: 0.999857 
+Targets: 10 
+Net recent average error: 4.80521
+
+Pass 854: Inputs: 0 1 
+Outputs: 0.999861 
+Targets: 10 
+Net recent average error: 4.84675
+
+Pass 855: Inputs: 0 0 
+Outputs: 0.14261 
+Targets: 0 
+Net recent average error: 4.80017
+
+Pass 856: Inputs: 0 0 
+Outputs: -0.0392 
+Targets: 0 
+Net recent average error: 4.75303
+
+Pass 857: Inputs: 0 0 
+Outputs: -0.0772863 
+Targets: 0 
+Net recent average error: 4.70674
+
+Pass 858: Inputs: 1 1 
+Outputs: 0.999991 
+Targets: 0 
+Net recent average error: 4.67004
+
+Pass 859: Inputs: 1 1 
+Outputs: 0.999991 
+Targets: 0 
+Net recent average error: 4.6337
+
+Pass 860: Inputs: 0 1 
+Outputs: 0.999853 
+Targets: 10 
+Net recent average error: 4.67693
+
+Pass 861: Inputs: 0 0 
+Outputs: 0.0828583 
+Targets: 0 
+Net recent average error: 4.63145
+
+Pass 862: Inputs: 0 0 
+Outputs: -0.0224835 
+Targets: 0 
+Net recent average error: 4.58581
+
+Pass 863: Inputs: 1 0 
+Outputs: 0.999858 
+Targets: 10 
+Net recent average error: 4.62952
+
+Pass 864: Inputs: 1 1 
+Outputs: 0.999991 
+Targets: 0 
+Net recent average error: 4.59358
+
+Pass 865: Inputs: 1 1 
+Outputs: 0.999991 
+Targets: 0 
+Net recent average error: 4.558
+
+Pass 866: Inputs: 1 1 
+Outputs: 0.999991 
+Targets: 0 
+Net recent average error: 4.52278
+
+Pass 867: Inputs: 0 0 
+Outputs: -0.0621858 
+Targets: 0 
+Net recent average error: 4.47861
+
+Pass 868: Inputs: 0 1 
+Outputs: 0.999846 
+Targets: 10 
+Net recent average error: 4.52338
+
+Pass 869: Inputs: 0 0 
+Outputs: 0.0643662 
+Targets: 0 
+Net recent average error: 4.47923
+
+Pass 870: Inputs: 0 0 
+Outputs: -0.000818711 
+Targets: 0 
+Net recent average error: 4.43489
+
+Pass 871: Inputs: 0 1 
+Outputs: 0.999838 
+Targets: 10 
+Net recent average error: 4.48009
+
+Pass 872: Inputs: 1 1 
+Outputs: 0.999991 
+Targets: 0 
+Net recent average error: 4.44563
+
+Pass 873: Inputs: 0 0 
+Outputs: -0.0526072 
+Targets: 0 
+Net recent average error: 4.40214
+
+Pass 874: Inputs: 1 1 
+Outputs: 0.999991 
+Targets: 0 
+Net recent average error: 4.36845
+
+Pass 875: Inputs: 1 1 
+Outputs: 0.999991 
+Targets: 0 
+Net recent average error: 4.3351
+
+Pass 876: Inputs: 0 1 
+Outputs: 0.999855 
+Targets: 10 
+Net recent average error: 4.38129
+
+Pass 877: Inputs: 1 1 
+Outputs: 0.999991 
+Targets: 0 
+Net recent average error: 4.34781
+
+Pass 878: Inputs: 0 1 
+Outputs: 0.999858 
+Targets: 10 
+Net recent average error: 4.39388
+
+Pass 879: Inputs: 1 1 
+Outputs: 0.999991 
+Targets: 0 
+Net recent average error: 4.36027
+
+Pass 880: Inputs: 1 1 
+Outputs: 0.999991 
+Targets: 0 
+Net recent average error: 4.327
+
+Pass 881: Inputs: 1 1 
+Outputs: 0.999991 
+Targets: 0 
+Net recent average error: 4.29406
+
+Pass 882: Inputs: 1 1 
+Outputs: 0.999991 
+Targets: 0 
+Net recent average error: 4.26145
+
+Pass 883: Inputs: 1 1 
+Outputs: 0.999991 
+Targets: 0 
+Net recent average error: 4.22916
+
+Pass 884: Inputs: 1 1 
+Outputs: 0.999992 
+Targets: 0 
+Net recent average error: 4.19718
+
+Pass 885: Inputs: 1 1 
+Outputs: 0.999992 
+Targets: 0 
+Net recent average error: 4.16553
+
+Pass 886: Inputs: 0 0 
+Outputs: 0.0897751 
+Targets: 0 
+Net recent average error: 4.12517
+
+Pass 887: Inputs: 1 1 
+Outputs: 0.999991 
+Targets: 0 
+Net recent average error: 4.09423
+
+Pass 888: Inputs: 0 1 
+Outputs: 0.99983 
+Targets: 10 
+Net recent average error: 4.14281
+
+Pass 889: Inputs: 0 1 
+Outputs: 0.999826 
+Targets: 10 
+Net recent average error: 4.1909
+
+Pass 890: Inputs: 0 0 
+Outputs: -0.130518 
+Targets: 0 
+Net recent average error: 4.1507
+
+Pass 891: Inputs: 0 1 
+Outputs: 0.999854 
+Targets: 10 
+Net recent average error: 4.19871
+
+Pass 892: Inputs: 0 0 
+Outputs: 0.121297 
+Targets: 0 
+Net recent average error: 4.15834
+
+Pass 893: Inputs: 1 0 
+Outputs: 0.999868 
+Targets: 10 
+Net recent average error: 4.20628
+
+Pass 894: Inputs: 0 0 
+Outputs: -0.0566023 
+Targets: 0 
+Net recent average error: 4.16519
+
+Pass 895: Inputs: 1 1 
+Outputs: 0.999991 
+Targets: 0 
+Net recent average error: 4.13385
+
+Pass 896: Inputs: 0 1 
+Outputs: 0.999852 
+Targets: 10 
+Net recent average error: 4.18204
+
+Pass 897: Inputs: 0 1 
+Outputs: 0.999854 
+Targets: 10 
+Net recent average error: 4.22974
+
+Pass 898: Inputs: 1 0 
+Outputs: 0.999874 
+Targets: 10 
+Net recent average error: 4.27697
+
+Pass 899: Inputs: 0 0 
+Outputs: 0.0428204 
+Targets: 0 
+Net recent average error: 4.23505
+
+Pass 900: Inputs: 0 0 
+Outputs: -0.0123683 
+Targets: 0 
+Net recent average error: 4.19324
+
+Pass 901: Inputs: 0 0 
+Outputs: -0.0231464 
+Targets: 0 
+Net recent average error: 4.15195
+
+Pass 902: Inputs: 1 1 
+Outputs: 0.999992 
+Targets: 0 
+Net recent average error: 4.12075
+
+Pass 903: Inputs: 0 1 
+Outputs: 0.999855 
+Targets: 10 
+Net recent average error: 4.16906
+
+Pass 904: Inputs: 0 0 
+Outputs: 0.0243371 
+Targets: 0 
+Net recent average error: 4.12802
+
+Pass 905: Inputs: 0 1 
+Outputs: 0.999852 
+Targets: 10 
+Net recent average error: 4.17626
+
+Pass 906: Inputs: 0 1 
+Outputs: 0.999851 
+Targets: 10 
+Net recent average error: 4.22402
+
+Pass 907: Inputs: 1 0 
+Outputs: 0.999869 
+Targets: 10 
+Net recent average error: 4.27131
+
+Pass 908: Inputs: 1 0 
+Outputs: 0.999869 
+Targets: 10 
+Net recent average error: 4.31813
+
+Pass 909: Inputs: 1 1 
+Outputs: 0.999992 
+Targets: 0 
+Net recent average error: 4.28527
+
+Pass 910: Inputs: 1 1 
+Outputs: 0.999992 
+Targets: 0 
+Net recent average error: 4.25275
+
+Pass 911: Inputs: 1 1 
+Outputs: 0.999992 
+Targets: 0 
+Net recent average error: 4.22054
+
+Pass 912: Inputs: 0 0 
+Outputs: -0.0190341 
+Targets: 0 
+Net recent average error: 4.17894
+
+Pass 913: Inputs: 0 1 
+Outputs: 0.999857 
+Targets: 10 
+Net recent average error: 4.22668
+
+Pass 914: Inputs: 1 1 
+Outputs: 0.999992 
+Targets: 0 
+Net recent average error: 4.19473
+
+Pass 915: Inputs: 0 1 
+Outputs: 0.999862 
+Targets: 10 
+Net recent average error: 4.24231
+
+Pass 916: Inputs: 0 0 
+Outputs: 0.0349041 
+Targets: 0 
+Net recent average error: 4.20065
+
+Pass 917: Inputs: 1 1 
+Outputs: 0.999992 
+Targets: 0 
+Net recent average error: 4.16896
+
+Pass 918: Inputs: 0 0 
+Outputs: -0.0324186 
+Targets: 0 
+Net recent average error: 4.12801
+
+Pass 919: Inputs: 0 1 
+Outputs: 0.999858 
+Targets: 10 
+Net recent average error: 4.17624
+
+Pass 920: Inputs: 0 0 
+Outputs: 0.0188761 
+Targets: 0 
+Net recent average error: 4.13508
+
+Pass 921: Inputs: 0 1 
+Outputs: 0.999859 
+Targets: 10 
+Net recent average error: 4.18325
+
+Pass 922: Inputs: 0 0 
+Outputs: -0.00420371 
+Targets: 0 
+Net recent average error: 4.14187
+
+Pass 923: Inputs: 0 1 
+Outputs: 0.99986 
+Targets: 10 
+Net recent average error: 4.18998
+
+Pass 924: Inputs: 0 1 
+Outputs: 0.999861 
+Targets: 10 
+Net recent average error: 4.2376
+
+Pass 925: Inputs: 1 1 
+Outputs: 0.999992 
+Targets: 0 
+Net recent average error: 4.20555
+
+Pass 926: Inputs: 0 1 
+Outputs: 0.999863 
+Targets: 10 
+Net recent average error: 4.25302
+
+Pass 927: Inputs: 0 1 
+Outputs: 0.999864 
+Targets: 10 
+Net recent average error: 4.30002
+
+Pass 928: Inputs: 1 1 
+Outputs: 0.999992 
+Targets: 0 
+Net recent average error: 4.26734
+
+Pass 929: Inputs: 0 0 
+Outputs: 0.0138766 
+Targets: 0 
+Net recent average error: 4.22523
+
+Pass 930: Inputs: 1 1 
+Outputs: 0.999992 
+Targets: 0 
+Net recent average error: 4.1933
+
+Pass 931: Inputs: 0 1 
+Outputs: 0.999862 
+Targets: 10 
+Net recent average error: 4.24089
+
+Pass 932: Inputs: 1 1 
+Outputs: 0.999992 
+Targets: 0 
+Net recent average error: 4.2088
+
+Pass 933: Inputs: 1 1 
+Outputs: 0.999992 
+Targets: 0 
+Net recent average error: 4.17703
+
+Pass 934: Inputs: 0 0 
+Outputs: -0.0182999 
+Targets: 0 
+Net recent average error: 4.13586
+
+Pass 935: Inputs: 0 0 
+Outputs: 0.00643236 
+Targets: 0 
+Net recent average error: 4.09497
+
+Pass 936: Inputs: 1 1 
+Outputs: 0.999992 
+Targets: 0 
+Net recent average error: 4.06433
+
+Pass 937: Inputs: 0 1 
+Outputs: 0.999867 
+Targets: 10 
+Net recent average error: 4.1132
+
+Pass 938: Inputs: 1 0 
+Outputs: 0.99988 
+Targets: 10 
+Net recent average error: 4.16158
+
+Pass 939: Inputs: 0 0 
+Outputs: 0.017268 
+Targets: 0 
+Net recent average error: 4.12055
+
+Pass 940: Inputs: 0 0 
+Outputs: -0.00501503 
+Targets: 0 
+Net recent average error: 4.0798
+
+Pass 941: Inputs: 1 1 
+Outputs: 0.999992 
+Targets: 0 
+Net recent average error: 4.04931
+
+Pass 942: Inputs: 1 0 
+Outputs: 0.999878 
+Targets: 10 
+Net recent average error: 4.09833
+
+Pass 943: Inputs: 0 0 
+Outputs: -0.0108695 
+Targets: 0 
+Net recent average error: 4.05786
+
+Pass 944: Inputs: 1 1 
+Outputs: 0.999992 
+Targets: 0 
+Net recent average error: 4.02758
+
+Pass 945: Inputs: 1 1 
+Outputs: 0.999992 
+Targets: 0 
+Net recent average error: 3.9976
+
+Pass 946: Inputs: 0 1 
+Outputs: 0.999869 
+Targets: 10 
+Net recent average error: 4.04713
+
+Pass 947: Inputs: 1 1 
+Outputs: 0.999992 
+Targets: 0 
+Net recent average error: 4.01696
+
+Pass 948: Inputs: 1 0 
+Outputs: 0.999883 
+Targets: 10 
+Net recent average error: 4.0663
+
+Pass 949: Inputs: 1 1 
+Outputs: 0.999992 
+Targets: 0 
+Net recent average error: 4.03594
+
+Pass 950: Inputs: 0 0 
+Outputs: 0.0247913 
+Targets: 0 
+Net recent average error: 3.99623
+
+Pass 951: Inputs: 0 1 
+Outputs: 0.999867 
+Targets: 10 
+Net recent average error: 4.04577
+
+Pass 952: Inputs: 0 0 
+Outputs: -0.0237074 
+Targets: 0 
+Net recent average error: 4.00595
+
+Pass 953: Inputs: 1 0 
+Outputs: 0.999881 
+Targets: 10 
+Net recent average error: 4.0554
+
+Pass 954: Inputs: 0 1 
+Outputs: 0.999871 
+Targets: 10 
+Net recent average error: 4.10436
+
+Pass 955: Inputs: 0 1 
+Outputs: 0.999873 
+Targets: 10 
+Net recent average error: 4.15283
+
+Pass 956: Inputs: 0 0 
+Outputs: 0.0302668 
+Targets: 0 
+Net recent average error: 4.11201
+
+Pass 957: Inputs: 0 1 
+Outputs: 0.99987 
+Targets: 10 
+Net recent average error: 4.16041
+
+Pass 958: Inputs: 0 0 
+Outputs: -0.0260577 
+Targets: 0 
+Net recent average error: 4.11947
+
+Pass 959: Inputs: 0 0 
+Outputs: 0.00099736 
+Targets: 0 
+Net recent average error: 4.0787
+
+Pass 960: Inputs: 1 0 
+Outputs: 0.999885 
+Targets: 10 
+Net recent average error: 4.12742
+
+Pass 961: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.09646
+
+Pass 962: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.0658
+
+Pass 963: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.03545
+
+Pass 964: Inputs: 1 0 
+Outputs: 0.999887 
+Targets: 10 
+Net recent average error: 4.0846
+
+Pass 965: Inputs: 0 0 
+Outputs: 0.0293114 
+Targets: 0 
+Net recent average error: 4.04445
+
+Pass 966: Inputs: 1 0 
+Outputs: 0.999883 
+Targets: 10 
+Net recent average error: 4.09352
+
+Pass 967: Inputs: 0 0 
+Outputs: -0.0284272 
+Targets: 0 
+Net recent average error: 4.05327
+
+Pass 968: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.02304
+
+Pass 969: Inputs: 0 0 
+Outputs: 0.0166851 
+Targets: 0 
+Net recent average error: 3.98337
+
+Pass 970: Inputs: 1 0 
+Outputs: 0.999885 
+Targets: 10 
+Net recent average error: 4.03304
+
+Pass 971: Inputs: 1 0 
+Outputs: 0.999885 
+Targets: 10 
+Net recent average error: 4.08222
+
+Pass 972: Inputs: 0 1 
+Outputs: 0.999873 
+Targets: 10 
+Net recent average error: 4.13091
+
+Pass 973: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.09991
+
+Pass 974: Inputs: 1 0 
+Outputs: 0.999886 
+Targets: 10 
+Net recent average error: 4.14843
+
+Pass 975: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.11726
+
+Pass 976: Inputs: 0 1 
+Outputs: 0.999875 
+Targets: 10 
+Net recent average error: 4.1656
+
+Pass 977: Inputs: 0 0 
+Outputs: -0.000826059 
+Targets: 0 
+Net recent average error: 4.12437
+
+Pass 978: Inputs: 0 1 
+Outputs: 0.999876 
+Targets: 10 
+Net recent average error: 4.17264
+
+Pass 979: Inputs: 1 0 
+Outputs: 0.999889 
+Targets: 10 
+Net recent average error: 4.22044
+
+Pass 980: Inputs: 0 0 
+Outputs: 0.00693429 
+Targets: 0 
+Net recent average error: 4.17872
+
+Pass 981: Inputs: 1 0 
+Outputs: 0.999889 
+Targets: 10 
+Net recent average error: 4.22646
+
+Pass 982: Inputs: 0 1 
+Outputs: 0.999877 
+Targets: 10 
+Net recent average error: 4.27372
+
+Pass 983: Inputs: 0 0 
+Outputs: -0.00360494 
+Targets: 0 
+Net recent average error: 4.23144
+
+Pass 984: Inputs: 1 0 
+Outputs: 0.99989 
+Targets: 10 
+Net recent average error: 4.27866
+
+Pass 985: Inputs: 0 1 
+Outputs: 0.999879 
+Targets: 10 
+Net recent average error: 4.3254
+
+Pass 986: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.29248
+
+Pass 987: Inputs: 1 0 
+Outputs: 0.999892 
+Targets: 10 
+Net recent average error: 4.33909
+
+Pass 988: Inputs: 0 1 
+Outputs: 0.999881 
+Targets: 10 
+Net recent average error: 4.38524
+
+Pass 989: Inputs: 1 0 
+Outputs: 0.999893 
+Targets: 10 
+Net recent average error: 4.43093
+
+Pass 990: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.39696
+
+Pass 991: Inputs: 1 0 
+Outputs: 0.999894 
+Targets: 10 
+Net recent average error: 4.44254
+
+Pass 992: Inputs: 0 1 
+Outputs: 0.999884 
+Targets: 10 
+Net recent average error: 4.48766
+
+Pass 993: Inputs: 0 0 
+Outputs: 0.0248395 
+Targets: 0 
+Net recent average error: 4.44347
+
+Pass 994: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.40938
+
+Pass 995: Inputs: 1 0 
+Outputs: 0.99989 
+Targets: 10 
+Net recent average error: 4.45483
+
+Pass 996: Inputs: 1 0 
+Outputs: 0.99989 
+Targets: 10 
+Net recent average error: 4.49984
+
+Pass 997: Inputs: 0 0 
+Outputs: -0.0340409 
+Targets: 0 
+Net recent average error: 4.45562
+
+Pass 998: Inputs: 0 0 
+Outputs: 0.012299 
+Targets: 0 
+Net recent average error: 4.41163
+
+Pass 999: Inputs: 1 0 
+Outputs: 0.999896 
+Targets: 10 
+Net recent average error: 4.45706
+
+Pass 1000: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.42283
+
+Pass 1001: Inputs: 0 0 
+Outputs: 0.024875 
+Targets: 0 
+Net recent average error: 4.37929
+
+Pass 1002: Inputs: 0 0 
+Outputs: -0.00876673 
+Targets: 0 
+Net recent average error: 4.33601
+
+Pass 1003: Inputs: 0 1 
+Outputs: 0.999881 
+Targets: 10 
+Net recent average error: 4.38219
+
+Pass 1004: Inputs: 1 0 
+Outputs: 0.999894 
+Targets: 10 
+Net recent average error: 4.42791
+
+Pass 1005: Inputs: 0 1 
+Outputs: 0.999882 
+Targets: 10 
+Net recent average error: 4.47318
+
+Pass 1006: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.4388
+
+Pass 1007: Inputs: 0 1 
+Outputs: 0.999883 
+Targets: 10 
+Net recent average error: 4.48396
+
+Pass 1008: Inputs: 1 0 
+Outputs: 0.999896 
+Targets: 10 
+Net recent average error: 4.52867
+
+Pass 1009: Inputs: 0 1 
+Outputs: 0.999885 
+Targets: 10 
+Net recent average error: 4.57294
+
+Pass 1010: Inputs: 0 1 
+Outputs: 0.999886 
+Targets: 10 
+Net recent average error: 4.61678
+
+Pass 1011: Inputs: 1 0 
+Outputs: 0.999897 
+Targets: 10 
+Net recent average error: 4.66018
+
+Pass 1012: Inputs: 0 1 
+Outputs: 0.999887 
+Targets: 10 
+Net recent average error: 4.70315
+
+Pass 1013: Inputs: 1 0 
+Outputs: 0.999899 
+Targets: 10 
+Net recent average error: 4.74569
+
+Pass 1014: Inputs: 0 0 
+Outputs: 0.00874935 
+Targets: 0 
+Net recent average error: 4.69879
+
+Pass 1015: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.66217
+
+Pass 1016: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.62591
+
+Pass 1017: Inputs: 1 0 
+Outputs: 0.999898 
+Targets: 10 
+Net recent average error: 4.66922
+
+Pass 1018: Inputs: 1 0 
+Outputs: 0.999898 
+Targets: 10 
+Net recent average error: 4.7121
+
+Pass 1019: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.67534
+
+Pass 1020: Inputs: 0 0 
+Outputs: -0.00834549 
+Targets: 0 
+Net recent average error: 4.62914
+
+Pass 1021: Inputs: 0 1 
+Outputs: 0.999889 
+Targets: 10 
+Net recent average error: 4.67241
+
+Pass 1022: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.63605
+
+Pass 1023: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.60005
+
+Pass 1024: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.56441
+
+Pass 1025: Inputs: 0 0 
+Outputs: 0.0177601 
+Targets: 0 
+Net recent average error: 4.51939
+
+Pass 1026: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.48455
+
+Pass 1027: Inputs: 0 1 
+Outputs: 0.999887 
+Targets: 10 
+Net recent average error: 4.52925
+
+Pass 1028: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.49431
+
+Pass 1029: Inputs: 0 1 
+Outputs: 0.999887 
+Targets: 10 
+Net recent average error: 4.53892
+
+Pass 1030: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.50388
+
+Pass 1031: Inputs: 0 0 
+Outputs: -0.0253616 
+Targets: 0 
+Net recent average error: 4.45954
+
+Pass 1032: Inputs: 0 0 
+Outputs: 0.0103258 
+Targets: 0 
+Net recent average error: 4.41549
+
+Pass 1033: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.38167
+
+Pass 1034: Inputs: 0 1 
+Outputs: 0.999893 
+Targets: 10 
+Net recent average error: 4.4274
+
+Pass 1035: Inputs: 1 0 
+Outputs: 0.999903 
+Targets: 10 
+Net recent average error: 4.47267
+
+Pass 1036: Inputs: 1 0 
+Outputs: 0.999904 
+Targets: 10 
+Net recent average error: 4.5175
+
+Pass 1037: Inputs: 0 0 
+Outputs: 0.0224518 
+Targets: 0 
+Net recent average error: 4.473
+
+Pass 1038: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.43861
+
+Pass 1039: Inputs: 1 0 
+Outputs: 0.9999 
+Targets: 10 
+Net recent average error: 4.48377
+
+Pass 1040: Inputs: 0 0 
+Outputs: -0.0293944 
+Targets: 0 
+Net recent average error: 4.43967
+
+Pass 1041: Inputs: 0 1 
+Outputs: 0.999893 
+Targets: 10 
+Net recent average error: 4.48482
+
+Pass 1042: Inputs: 1 0 
+Outputs: 0.999906 
+Targets: 10 
+Net recent average error: 4.52953
+
+Pass 1043: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.49458
+
+Pass 1044: Inputs: 0 1 
+Outputs: 0.999898 
+Targets: 10 
+Net recent average error: 4.53919
+
+Pass 1045: Inputs: 0 1 
+Outputs: 0.999899 
+Targets: 10 
+Net recent average error: 4.58336
+
+Pass 1046: Inputs: 0 1 
+Outputs: 0.9999 
+Targets: 10 
+Net recent average error: 4.62709
+
+Pass 1047: Inputs: 0 1 
+Outputs: 0.999901 
+Targets: 10 
+Net recent average error: 4.67039
+
+Pass 1048: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.63405
+
+Pass 1049: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.59806
+
+Pass 1050: Inputs: 0 0 
+Outputs: 0.0622926 
+Targets: 0 
+Net recent average error: 4.55316
+
+Pass 1051: Inputs: 0 0 
+Outputs: -0.0251668 
+Targets: 0 
+Net recent average error: 4.50832
+
+Pass 1052: Inputs: 0 0 
+Outputs: -0.0333955 
+Targets: 0 
+Net recent average error: 4.46402
+
+Pass 1053: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.42972
+
+Pass 1054: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.39576
+
+Pass 1055: Inputs: 0 0 
+Outputs: 0.0417247 
+Targets: 0 
+Net recent average error: 4.35265
+
+Pass 1056: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.31946
+
+Pass 1057: Inputs: 0 1 
+Outputs: 0.999891 
+Targets: 10 
+Net recent average error: 4.3658
+
+Pass 1058: Inputs: 0 1 
+Outputs: 0.99989 
+Targets: 10 
+Net recent average error: 4.41169
+
+Pass 1059: Inputs: 0 0 
+Outputs: -0.0548954 
+Targets: 0 
+Net recent average error: 4.36855
+
+Pass 1060: Inputs: 1 0 
+Outputs: 0.999907 
+Targets: 10 
+Net recent average error: 4.41441
+
+Pass 1061: Inputs: 0 0 
+Outputs: 0.0586621 
+Targets: 0 
+Net recent average error: 4.37128
+
+Pass 1062: Inputs: 0 0 
+Outputs: -0.00478166 
+Targets: 0 
+Net recent average error: 4.32805
+
+Pass 1063: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.2951
+
+Pass 1064: Inputs: 0 0 
+Outputs: -0.0421813 
+Targets: 0 
+Net recent average error: 4.25299
+
+Pass 1065: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.22078
+
+Pass 1066: Inputs: 1 0 
+Outputs: 0.999909 
+Targets: 10 
+Net recent average error: 4.2681
+
+Pass 1067: Inputs: 1 0 
+Outputs: 0.99991 
+Targets: 10 
+Net recent average error: 4.31495
+
+Pass 1068: Inputs: 0 0 
+Outputs: 0.0604628 
+Targets: 0 
+Net recent average error: 4.27283
+
+Pass 1069: Inputs: 1 0 
+Outputs: 0.999904 
+Targets: 10 
+Net recent average error: 4.31963
+
+Pass 1070: Inputs: 1 0 
+Outputs: 0.9999 
+Targets: 10 
+Net recent average error: 4.36597
+
+Pass 1071: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.33265
+
+Pass 1072: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.29965
+
+Pass 1073: Inputs: 0 1 
+Outputs: 0.999887 
+Targets: 10 
+Net recent average error: 4.34619
+
+Pass 1074: Inputs: 1 0 
+Outputs: 0.999898 
+Targets: 10 
+Net recent average error: 4.39227
+
+Pass 1075: Inputs: 1 0 
+Outputs: 0.999898 
+Targets: 10 
+Net recent average error: 4.43789
+
+Pass 1076: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.40385
+
+Pass 1077: Inputs: 0 1 
+Outputs: 0.999888 
+Targets: 10 
+Net recent average error: 4.44936
+
+Pass 1078: Inputs: 0 1 
+Outputs: 0.999889 
+Targets: 10 
+Net recent average error: 4.49442
+
+Pass 1079: Inputs: 1 0 
+Outputs: 0.9999 
+Targets: 10 
+Net recent average error: 4.53903
+
+Pass 1080: Inputs: 0 1 
+Outputs: 0.999891 
+Targets: 10 
+Net recent average error: 4.5832
+
+Pass 1081: Inputs: 0 0 
+Outputs: -0.079023 
+Targets: 0 
+Net recent average error: 4.5386
+
+Pass 1082: Inputs: 1 0 
+Outputs: 0.999912 
+Targets: 10 
+Net recent average error: 4.58277
+
+Pass 1083: Inputs: 0 0 
+Outputs: 0.090647 
+Targets: 0 
+Net recent average error: 4.5383
+
+Pass 1084: Inputs: 1 0 
+Outputs: 0.999909 
+Targets: 10 
+Net recent average error: 4.58247
+
+Pass 1085: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.547
+
+Pass 1086: Inputs: 0 0 
+Outputs: -0.0810195 
+Targets: 0 
+Net recent average error: 4.50279
+
+Pass 1087: Inputs: 0 1 
+Outputs: 0.999903 
+Targets: 10 
+Net recent average error: 4.54731
+
+Pass 1088: Inputs: 1 0 
+Outputs: 0.999916 
+Targets: 10 
+Net recent average error: 4.5914
+
+Pass 1089: Inputs: 0 0 
+Outputs: 0.0998748 
+Targets: 0 
+Net recent average error: 4.54693
+
+Pass 1090: Inputs: 1 0 
+Outputs: 0.999908 
+Targets: 10 
+Net recent average error: 4.59102
+
+Pass 1091: Inputs: 1 0 
+Outputs: 0.999902 
+Targets: 10 
+Net recent average error: 4.63468
+
+Pass 1092: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.59869
+
+Pass 1093: Inputs: 0 0 
+Outputs: -0.133537 
+Targets: 0 
+Net recent average error: 4.55448
+
+Pass 1094: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.51929
+
+Pass 1095: Inputs: 0 1 
+Outputs: 0.999914 
+Targets: 10 
+Net recent average error: 4.56365
+
+Pass 1096: Inputs: 0 1 
+Outputs: 0.999918 
+Targets: 10 
+Net recent average error: 4.60758
+
+Pass 1097: Inputs: 0 1 
+Outputs: 0.99992 
+Targets: 10 
+Net recent average error: 4.65107
+
+Pass 1098: Inputs: 1 0 
+Outputs: 0.999928 
+Targets: 10 
+Net recent average error: 4.69413
+
+Pass 1099: Inputs: 0 1 
+Outputs: 0.999922 
+Targets: 10 
+Net recent average error: 4.73676
+
+Pass 1100: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.69976
+
+Pass 1101: Inputs: 0 1 
+Outputs: 0.999923 
+Targets: 10 
+Net recent average error: 4.74234
+
+Pass 1102: Inputs: 1 0 
+Outputs: 0.99993 
+Targets: 10 
+Net recent average error: 4.78449
+
+Pass 1103: Inputs: 0 1 
+Outputs: 0.999924 
+Targets: 10 
+Net recent average error: 4.82623
+
+Pass 1104: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.78835
+
+Pass 1105: Inputs: 0 0 
+Outputs: 0.233048 
+Targets: 0 
+Net recent average error: 4.74325
+
+Pass 1106: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.70618
+
+Pass 1107: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.66949
+
+Pass 1108: Inputs: 0 1 
+Outputs: 0.999863 
+Targets: 10 
+Net recent average error: 4.71237
+
+Pass 1109: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.67561
+
+Pass 1110: Inputs: 0 0 
+Outputs: -0.352973 
+Targets: 0 
+Net recent average error: 4.63281
+
+Pass 1111: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.59684
+
+Pass 1112: Inputs: 1 0 
+Outputs: 0.999931 
+Targets: 10 
+Net recent average error: 4.64044
+
+Pass 1113: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.6044
+
+Pass 1114: Inputs: 0 1 
+Outputs: 0.999935 
+Targets: 10 
+Net recent average error: 4.64792
+
+Pass 1115: Inputs: 0 0 
+Outputs: 0.423043 
+Targets: 0 
+Net recent average error: 4.60609
+
+Pass 1116: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.57038
+
+Pass 1117: Inputs: 1 0 
+Outputs: 0.999875 
+Targets: 10 
+Net recent average error: 4.61424
+
+Pass 1118: Inputs: 0 0 
+Outputs: -0.370808 
+Targets: 0 
+Net recent average error: 4.57223
+
+Pass 1119: Inputs: 0 1 
+Outputs: 0.999895 
+Targets: 10 
+Net recent average error: 4.61607
+
+Pass 1120: Inputs: 1 0 
+Outputs: 0.99992 
+Targets: 10 
+Net recent average error: 4.65947
+
+Pass 1121: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.62324
+
+Pass 1122: Inputs: 1 0 
+Outputs: 0.999931 
+Targets: 10 
+Net recent average error: 4.66658
+
+Pass 1123: Inputs: 0 0 
+Outputs: 0.338712 
+Targets: 0 
+Net recent average error: 4.62373
+
+Pass 1124: Inputs: 0 1 
+Outputs: 0.999887 
+Targets: 10 
+Net recent average error: 4.66706
+
+Pass 1125: Inputs: 0 1 
+Outputs: 0.999858 
+Targets: 10 
+Net recent average error: 4.70996
+
+Pass 1126: Inputs: 1 0 
+Outputs: 0.999856 
+Targets: 10 
+Net recent average error: 4.75244
+
+Pass 1127: Inputs: 0 1 
+Outputs: 0.999834 
+Targets: 10 
+Net recent average error: 4.79449
+
+Pass 1128: Inputs: 0 1 
+Outputs: 0.99983 
+Targets: 10 
+Net recent average error: 4.83613
+
+Pass 1129: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.79815
+
+Pass 1130: Inputs: 1 0 
+Outputs: 0.999844 
+Targets: 10 
+Net recent average error: 4.83976
+
+Pass 1131: Inputs: 1 0 
+Outputs: 0.999845 
+Targets: 10 
+Net recent average error: 4.88095
+
+Pass 1132: Inputs: 1 0 
+Outputs: 0.999846 
+Targets: 10 
+Net recent average error: 4.92173
+
+Pass 1133: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.8829
+
+Pass 1134: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.84446
+
+Pass 1135: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.80639
+
+Pass 1136: Inputs: 0 1 
+Outputs: 0.999834 
+Targets: 10 
+Net recent average error: 4.84792
+
+Pass 1137: Inputs: 0 0 
+Outputs: -0.403016 
+Targets: 0 
+Net recent average error: 4.80391
+
+Pass 1138: Inputs: 0 0 
+Outputs: 0.0309765 
+Targets: 0 
+Net recent average error: 4.75665
+
+Pass 1139: Inputs: 1 0 
+Outputs: 0.999923 
+Targets: 10 
+Net recent average error: 4.79867
+
+Pass 1140: Inputs: 0 1 
+Outputs: 0.999923 
+Targets: 10 
+Net recent average error: 4.84026
+
+Pass 1141: Inputs: 1 0 
+Outputs: 0.999933 
+Targets: 10 
+Net recent average error: 4.88145
+
+Pass 1142: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.84302
+
+Pass 1143: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.80497
+
+Pass 1144: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.7673
+
+Pass 1145: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.73
+
+Pass 1146: Inputs: 1 0 
+Outputs: 0.999936 
+Targets: 10 
+Net recent average error: 4.77227
+
+Pass 1147: Inputs: 1 0 
+Outputs: 0.999936 
+Targets: 10 
+Net recent average error: 4.81413
+
+Pass 1148: Inputs: 0 1 
+Outputs: 0.999931 
+Targets: 10 
+Net recent average error: 4.85558
+
+Pass 1149: Inputs: 0 0 
+Outputs: 0.394203 
+Targets: 0 
+Net recent average error: 4.81141
+
+Pass 1150: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.77367
+
+Pass 1151: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.73631
+
+Pass 1152: Inputs: 0 1 
+Outputs: 0.999833 
+Targets: 10 
+Net recent average error: 4.77852
+
+Pass 1153: Inputs: 0 0 
+Outputs: -0.420815 
+Targets: 0 
+Net recent average error: 4.73538
+
+Pass 1154: Inputs: 0 1 
+Outputs: 0.999889 
+Targets: 10 
+Net recent average error: 4.7776
+
+Pass 1155: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.7402
+
+Pass 1156: Inputs: 0 0 
+Outputs: 0.30599 
+Targets: 0 
+Net recent average error: 4.6963
+
+Pass 1157: Inputs: 1 0 
+Outputs: 0.999895 
+Targets: 10 
+Net recent average error: 4.73891
+
+Pass 1158: Inputs: 0 1 
+Outputs: 0.999864 
+Targets: 10 
+Net recent average error: 4.7811
+
+Pass 1159: Inputs: 0 1 
+Outputs: 0.999852 
+Targets: 10 
+Net recent average error: 4.82287
+
+Pass 1160: Inputs: 0 1 
+Outputs: 0.999846 
+Targets: 10 
+Net recent average error: 4.86423
+
+Pass 1161: Inputs: 0 1 
+Outputs: 0.999845 
+Targets: 10 
+Net recent average error: 4.90518
+
+Pass 1162: Inputs: 1 0 
+Outputs: 0.999856 
+Targets: 10 
+Net recent average error: 4.94573
+
+Pass 1163: Inputs: 0 0 
+Outputs: -0.302226 
+Targets: 0 
+Net recent average error: 4.89975
+
+Pass 1164: Inputs: 0 1 
+Outputs: 0.999895 
+Targets: 10 
+Net recent average error: 4.94035
+
+Pass 1165: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.90133
+
+Pass 1166: Inputs: 1 0 
+Outputs: 0.999925 
+Targets: 10 
+Net recent average error: 4.94192
+
+Pass 1167: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.90289
+
+Pass 1168: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.86424
+
+Pass 1169: Inputs: 0 0 
+Outputs: 0.393168 
+Targets: 0 
+Net recent average error: 4.81998
+
+Pass 1170: Inputs: 0 1 
+Outputs: 0.999882 
+Targets: 10 
+Net recent average error: 4.86136
+
+Pass 1171: Inputs: 1 1 
+Outputs: 0.999992 
+Targets: 0 
+Net recent average error: 4.82313
+
+Pass 1172: Inputs: 0 0 
+Outputs: -0.350867 
+Targets: 0 
+Net recent average error: 4.77885
+
+Pass 1173: Inputs: 0 0 
+Outputs: -0.0178173 
+Targets: 0 
+Net recent average error: 4.73171
+
+Pass 1174: Inputs: 0 1 
+Outputs: 0.999903 
+Targets: 10 
+Net recent average error: 4.77398
+
+Pass 1175: Inputs: 0 0 
+Outputs: 0.275736 
+Targets: 0 
+Net recent average error: 4.72944
+
+Pass 1176: Inputs: 0 0 
+Outputs: -0.0110513 
+Targets: 0 
+Net recent average error: 4.68272
+
+Pass 1177: Inputs: 0 0 
+Outputs: -0.14115 
+Targets: 0 
+Net recent average error: 4.63776
+
+Pass 1178: Inputs: 1 1 
+Outputs: 0.999992 
+Targets: 0 
+Net recent average error: 4.60174
+
+Pass 1179: Inputs: 1 1 
+Outputs: 0.999992 
+Targets: 0 
+Net recent average error: 4.56608
+
+Pass 1180: Inputs: 0 0 
+Outputs: 0.0627742 
+Targets: 0 
+Net recent average error: 4.52149
+
+Pass 1181: Inputs: 0 1 
+Outputs: 0.999879 
+Targets: 10 
+Net recent average error: 4.56583
+
+Pass 1182: Inputs: 1 1 
+Outputs: 0.999992 
+Targets: 0 
+Net recent average error: 4.53053
+
+Pass 1183: Inputs: 1 0 
+Outputs: 0.999881 
+Targets: 10 
+Net recent average error: 4.57478
+
+Pass 1184: Inputs: 1 0 
+Outputs: 0.99988 
+Targets: 10 
+Net recent average error: 4.6186
+
+Pass 1185: Inputs: 0 0 
+Outputs: -0.0632971 
+Targets: 0 
+Net recent average error: 4.57349
+
+Pass 1186: Inputs: 0 0 
+Outputs: 0.0192064 
+Targets: 0 
+Net recent average error: 4.5284
+
+Pass 1187: Inputs: 1 0 
+Outputs: 0.999892 
+Targets: 10 
+Net recent average error: 4.57268
+
+Pass 1188: Inputs: 1 0 
+Outputs: 0.999894 
+Targets: 10 
+Net recent average error: 4.61651
+
+Pass 1189: Inputs: 0 1 
+Outputs: 0.999887 
+Targets: 10 
+Net recent average error: 4.65991
+
+Pass 1190: Inputs: 1 0 
+Outputs: 0.999896 
+Targets: 10 
+Net recent average error: 4.70289
+
+Pass 1191: Inputs: 0 0 
+Outputs: 0.0580118 
+Targets: 0 
+Net recent average error: 4.6569
+
+Pass 1192: Inputs: 1 1 
+Outputs: 0.999992 
+Targets: 0 
+Net recent average error: 4.62069
+
+Pass 1193: Inputs: 1 0 
+Outputs: 0.999884 
+Targets: 10 
+Net recent average error: 4.66405
+
+Pass 1194: Inputs: 0 0 
+Outputs: -0.0722561 
+Targets: 0 
+Net recent average error: 4.61859
+
+Pass 1195: Inputs: 0 1 
+Outputs: 0.999885 
+Targets: 10 
+Net recent average error: 4.66197
+
+Pass 1196: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.62571
+
+Pass 1197: Inputs: 1 0 
+Outputs: 0.9999 
+Targets: 10 
+Net recent average error: 4.66902
+
+Pass 1198: Inputs: 1 0 
+Outputs: 0.999902 
+Targets: 10 
+Net recent average error: 4.71191
+
+Pass 1199: Inputs: 1 0 
+Outputs: 0.999903 
+Targets: 10 
+Net recent average error: 4.75436
+
+Pass 1200: Inputs: 1 0 
+Outputs: 0.999904 
+Targets: 10 
+Net recent average error: 4.7964
+
+Pass 1201: Inputs: 0 1 
+Outputs: 0.999897 
+Targets: 10 
+Net recent average error: 4.83802
+
+Pass 1202: Inputs: 0 0 
+Outputs: 0.112855 
+Targets: 0 
+Net recent average error: 4.79124
+
+Pass 1203: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.7537
+
+Pass 1204: Inputs: 0 1 
+Outputs: 0.999871 
+Targets: 10 
+Net recent average error: 4.79574
+
+Pass 1205: Inputs: 1 0 
+Outputs: 0.999876 
+Targets: 10 
+Net recent average error: 4.83737
+
+Pass 1206: Inputs: 0 1 
+Outputs: 0.999864 
+Targets: 10 
+Net recent average error: 4.87859
+
+Pass 1207: Inputs: 0 1 
+Outputs: 0.999864 
+Targets: 10 
+Net recent average error: 4.91939
+
+Pass 1208: Inputs: 0 1 
+Outputs: 0.999865 
+Targets: 10 
+Net recent average error: 4.9598
+
+Pass 1209: Inputs: 0 0 
+Outputs: -0.164577 
+Targets: 0 
+Net recent average error: 4.91232
+
+Pass 1210: Inputs: 0 1 
+Outputs: 0.999893 
+Targets: 10 
+Net recent average error: 4.95279
+
+Pass 1211: Inputs: 0 0 
+Outputs: 0.153915 
+Targets: 0 
+Net recent average error: 4.90528
+
+Pass 1212: Inputs: 0 1 
+Outputs: 0.999889 
+Targets: 10 
+Net recent average error: 4.94582
+
+Pass 1213: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.90675
+
+Pass 1214: Inputs: 0 0 
+Outputs: -0.101595 
+Targets: 0 
+Net recent average error: 4.85918
+
+Pass 1215: Inputs: 0 1 
+Outputs: 0.99989 
+Targets: 10 
+Net recent average error: 4.90018
+
+Pass 1216: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.86156
+
+Pass 1217: Inputs: 0 1 
+Outputs: 0.9999 
+Targets: 10 
+Net recent average error: 4.90254
+
+Pass 1218: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.8639
+
+Pass 1219: Inputs: 1 0 
+Outputs: 0.999908 
+Targets: 10 
+Net recent average error: 4.90485
+
+Pass 1220: Inputs: 1 0 
+Outputs: 0.999909 
+Targets: 10 
+Net recent average error: 4.9454
+
+Pass 1221: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.90633
+
+Pass 1222: Inputs: 0 1 
+Outputs: 0.999904 
+Targets: 10 
+Net recent average error: 4.94687
+
+Pass 1223: Inputs: 1 0 
+Outputs: 0.99991 
+Targets: 10 
+Net recent average error: 4.987
+
+Pass 1224: Inputs: 1 0 
+Outputs: 0.999911 
+Targets: 10 
+Net recent average error: 5.02673
+
+Pass 1225: Inputs: 1 0 
+Outputs: 0.999911 
+Targets: 10 
+Net recent average error: 5.06607
+
+Pass 1226: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 5.02581
+
+Pass 1227: Inputs: 1 0 
+Outputs: 0.999912 
+Targets: 10 
+Net recent average error: 5.06516
+
+Pass 1228: Inputs: 0 0 
+Outputs: 0.147774 
+Targets: 0 
+Net recent average error: 5.01648
+
+Pass 1229: Inputs: 0 0 
+Outputs: -0.0453638 
+Targets: 0 
+Net recent average error: 4.96726
+
+Pass 1230: Inputs: 1 0 
+Outputs: 0.999889 
+Targets: 10 
+Net recent average error: 5.00719
+
+Pass 1231: Inputs: 1 0 
+Outputs: 0.999887 
+Targets: 10 
+Net recent average error: 5.04672
+
+Pass 1232: Inputs: 0 0 
+Outputs: -0.10496 
+Targets: 0 
+Net recent average error: 4.99779
+
+Pass 1233: Inputs: 0 1 
+Outputs: 0.999894 
+Targets: 10 
+Net recent average error: 5.03742
+
+Pass 1234: Inputs: 1 0 
+Outputs: 0.999908 
+Targets: 10 
+Net recent average error: 5.07665
+
+Pass 1235: Inputs: 0 1 
+Outputs: 0.999906 
+Targets: 10 
+Net recent average error: 5.1155
+
+Pass 1236: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 5.07475
+
+Pass 1237: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 5.03441
+
+Pass 1238: Inputs: 1 0 
+Outputs: 0.999915 
+Targets: 10 
+Net recent average error: 5.07367
+
+Pass 1239: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 5.03334
+
+Pass 1240: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.9934
+
+Pass 1241: Inputs: 0 1 
+Outputs: 0.99991 
+Targets: 10 
+Net recent average error: 5.03307
+
+Pass 1242: Inputs: 0 1 
+Outputs: 0.99991 
+Targets: 10 
+Net recent average error: 5.07235
+
+Pass 1243: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 5.03203
+
+Pass 1244: Inputs: 0 0 
+Outputs: 0.176065 
+Targets: 0 
+Net recent average error: 4.98395
+
+Pass 1245: Inputs: 0 1 
+Outputs: 0.999887 
+Targets: 10 
+Net recent average error: 5.02372
+
+Pass 1246: Inputs: 0 0 
+Outputs: -0.164043 
+Targets: 0 
+Net recent average error: 4.9756
+
+Pass 1247: Inputs: 0 1 
+Outputs: 0.999892 
+Targets: 10 
+Net recent average error: 5.01545
+
+Pass 1248: Inputs: 0 1 
+Outputs: 0.9999 
+Targets: 10 
+Net recent average error: 5.0549
+
+Pass 1249: Inputs: 0 1 
+Outputs: 0.999905 
+Targets: 10 
+Net recent average error: 5.09396
+
+Pass 1250: Inputs: 0 1 
+Outputs: 0.999907 
+Targets: 10 
+Net recent average error: 5.13264
+
+Pass 1251: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 5.09172
+
+Pass 1252: Inputs: 1 0 
+Outputs: 0.999914 
+Targets: 10 
+Net recent average error: 5.13041
+
+Pass 1253: Inputs: 0 0 
+Outputs: 0.15295 
+Targets: 0 
+Net recent average error: 5.08113
+
+Pass 1254: Inputs: 1 0 
+Outputs: 0.999896 
+Targets: 10 
+Net recent average error: 5.11993
+
+Pass 1255: Inputs: 0 0 
+Outputs: -0.142721 
+Targets: 0 
+Net recent average error: 5.07066
+
+Pass 1256: Inputs: 1 0 
+Outputs: 0.9999 
+Targets: 10 
+Net recent average error: 5.10956
+
+Pass 1257: Inputs: 1 0 
+Outputs: 0.999907 
+Targets: 10 
+Net recent average error: 5.14808
+
+Pass 1258: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 5.10701
+
+Pass 1259: Inputs: 1 0 
+Outputs: 0.999912 
+Targets: 10 
+Net recent average error: 5.14556
+
+Pass 1260: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 5.10451
+
+Pass 1261: Inputs: 1 0 
+Outputs: 0.999914 
+Targets: 10 
+Net recent average error: 5.14308
+
+Pass 1262: Inputs: 1 0 
+Outputs: 0.999914 
+Targets: 10 
+Net recent average error: 5.18127
+
+Pass 1263: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 5.13987
+
+Pass 1264: Inputs: 0 0 
+Outputs: 0.13952 
+Targets: 0 
+Net recent average error: 5.09036
+
+Pass 1265: Inputs: 1 0 
+Outputs: 0.999898 
+Targets: 10 
+Net recent average error: 5.12907
+
+Pass 1266: Inputs: 0 0 
+Outputs: -0.133137 
+Targets: 0 
+Net recent average error: 5.07961
+
+Pass 1267: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 5.03921
+
+Pass 1268: Inputs: 1 0 
+Outputs: 0.999908 
+Targets: 10 
+Net recent average error: 5.07843
+
+Pass 1269: Inputs: 0 0 
+Outputs: 0.0928384 
+Targets: 0 
+Net recent average error: 5.02907
+
+Pass 1270: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.98918
+
+Pass 1271: Inputs: 0 1 
+Outputs: 0.999887 
+Targets: 10 
+Net recent average error: 5.02889
+
+Pass 1272: Inputs: 1 0 
+Outputs: 0.999892 
+Targets: 10 
+Net recent average error: 5.06821
+
+Pass 1273: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 5.02793
+
+Pass 1274: Inputs: 0 0 
+Outputs: -0.109316 
+Targets: 0 
+Net recent average error: 4.97923
+
+Pass 1275: Inputs: 1 0 
+Outputs: 0.999906 
+Targets: 10 
+Net recent average error: 5.01904
+
+Pass 1276: Inputs: 0 1 
+Outputs: 0.999906 
+Targets: 10 
+Net recent average error: 5.05846
+
+Pass 1277: Inputs: 1 0 
+Outputs: 0.999916 
+Targets: 10 
+Net recent average error: 5.09748
+
+Pass 1278: Inputs: 0 1 
+Outputs: 0.999912 
+Targets: 10 
+Net recent average error: 5.13612
+
+Pass 1279: Inputs: 1 0 
+Outputs: 0.999919 
+Targets: 10 
+Net recent average error: 5.17438
+
+Pass 1280: Inputs: 0 1 
+Outputs: 0.999914 
+Targets: 10 
+Net recent average error: 5.21226
+
+Pass 1281: Inputs: 0 0 
+Outputs: 0.180143 
+Targets: 0 
+Net recent average error: 5.16244
+
+Pass 1282: Inputs: 0 0 
+Outputs: -0.0517547 
+Targets: 0 
+Net recent average error: 5.11183
+
+Pass 1283: Inputs: 0 1 
+Outputs: 0.999885 
+Targets: 10 
+Net recent average error: 5.15033
+
+Pass 1284: Inputs: 1 0 
+Outputs: 0.999891 
+Targets: 10 
+Net recent average error: 5.18845
+
+Pass 1285: Inputs: 1 0 
+Outputs: 0.99989 
+Targets: 10 
+Net recent average error: 5.22619
+
+Pass 1286: Inputs: 1 0 
+Outputs: 0.99989 
+Targets: 10 
+Net recent average error: 5.26355
+
+Pass 1287: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 5.22134
+
+Pass 1288: Inputs: 1 0 
+Outputs: 0.999891 
+Targets: 10 
+Net recent average error: 5.25875
+
+Pass 1289: Inputs: 0 1 
+Outputs: 0.999883 
+Targets: 10 
+Net recent average error: 5.2958
+
+Pass 1290: Inputs: 1 0 
+Outputs: 0.999892 
+Targets: 10 
+Net recent average error: 5.33247
+
+Pass 1291: Inputs: 0 1 
+Outputs: 0.999884 
+Targets: 10 
+Net recent average error: 5.36879
+
+Pass 1292: Inputs: 0 1 
+Outputs: 0.999885 
+Targets: 10 
+Net recent average error: 5.40474
+
+Pass 1293: Inputs: 0 0 
+Outputs: -0.123177 
+Targets: 0 
+Net recent average error: 5.35245
+
+Pass 1294: Inputs: 1 0 
+Outputs: 0.999911 
+Targets: 10 
+Net recent average error: 5.38856
+
+Pass 1295: Inputs: 0 1 
+Outputs: 0.999912 
+Targets: 10 
+Net recent average error: 5.42432
+
+Pass 1296: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 5.38052
+
+Pass 1297: Inputs: 0 0 
+Outputs: 0.185418 
+Targets: 0 
+Net recent average error: 5.32908
+
+Pass 1298: Inputs: 1 0 
+Outputs: 0.999903 
+Targets: 10 
+Net recent average error: 5.36543
+
+Pass 1299: Inputs: 1 0 
+Outputs: 0.999891 
+Targets: 10 
+Net recent average error: 5.40141
+
+Pass 1300: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 5.35783
+
+Pass 1301: Inputs: 1 0 
+Outputs: 0.999881 
+Targets: 10 
+Net recent average error: 5.3939
+
+Pass 1302: Inputs: 0 0 
+Outputs: -0.249548 
+Targets: 0 
+Net recent average error: 5.34296
+
+Pass 1303: Inputs: 0 1 
+Outputs: 0.999905 
+Targets: 10 
+Net recent average error: 5.37917
+
+Pass 1304: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 5.33581
+
+Pass 1305: Inputs: 1 0 
+Outputs: 0.99993 
+Targets: 10 
+Net recent average error: 5.37209
+
+Pass 1306: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 5.3288
+
+Pass 1307: Inputs: 0 0 
+Outputs: 0.327808 
+Targets: 0 
+Net recent average error: 5.27929
+
+Pass 1308: Inputs: 1 0 
+Outputs: 0.999902 
+Targets: 10 
+Net recent average error: 5.31613
+
+Pass 1309: Inputs: 0 1 
+Outputs: 0.999868 
+Targets: 10 
+Net recent average error: 5.3526
+
+Pass 1310: Inputs: 0 0 
+Outputs: -0.320502 
+Targets: 0 
+Net recent average error: 5.30278
+
+Pass 1311: Inputs: 0 0 
+Outputs: -0.0028633 
+Targets: 0 
+Net recent average error: 5.25031
+
+Pass 1312: Inputs: 0 0 
+Outputs: 0.165371 
+Targets: 0 
+Net recent average error: 5.19996
+
+Pass 1313: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 5.15838
+
+Pass 1314: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 5.11721
+
+Pass 1315: Inputs: 0 0 
+Outputs: -0.0619506 
+Targets: 0 
+Net recent average error: 5.06715
+
+Pass 1316: Inputs: 0 1 
+Outputs: 0.999895 
+Targets: 10 
+Net recent average error: 5.10609
+
+Pass 1317: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 5.06544
+
+Pass 1318: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 5.02519
+
+Pass 1319: Inputs: 0 1 
+Outputs: 0.999902 
+Targets: 10 
+Net recent average error: 5.06454
+
+Pass 1320: Inputs: 0 0 
+Outputs: 0.0682277 
+Targets: 0 
+Net recent average error: 5.01507
+
+Pass 1321: Inputs: 0 0 
+Outputs: -0.019379 
+Targets: 0 
+Net recent average error: 4.96561
+
+Pass 1322: Inputs: 0 0 
+Outputs: -0.0374682 
+Targets: 0 
+Net recent average error: 4.91682
+
+Pass 1323: Inputs: 0 0 
+Outputs: 0.00301696 
+Targets: 0 
+Net recent average error: 4.86817
+
+Pass 1324: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.82987
+
+Pass 1325: Inputs: 1 0 
+Outputs: 0.999906 
+Targets: 10 
+Net recent average error: 4.87116
+
+Pass 1326: Inputs: 0 0 
+Outputs: 0.032626 
+Targets: 0 
+Net recent average error: 4.82325
+
+Pass 1327: Inputs: 1 0 
+Outputs: 0.999903 
+Targets: 10 
+Net recent average error: 4.86461
+
+Pass 1328: Inputs: 1 0 
+Outputs: 0.999901 
+Targets: 10 
+Net recent average error: 4.90555
+
+Pass 1329: Inputs: 1 0 
+Outputs: 0.999901 
+Targets: 10 
+Net recent average error: 4.94609
+
+Pass 1330: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.90702
+
+Pass 1331: Inputs: 0 0 
+Outputs: -0.0400162 
+Targets: 0 
+Net recent average error: 4.85883
+
+Pass 1332: Inputs: 1 0 
+Outputs: 0.999906 
+Targets: 10 
+Net recent average error: 4.89984
+
+Pass 1333: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.86122
+
+Pass 1334: Inputs: 1 0 
+Outputs: 0.99991 
+Targets: 10 
+Net recent average error: 4.9022
+
+Pass 1335: Inputs: 0 0 
+Outputs: 0.0610809 
+Targets: 0 
+Net recent average error: 4.85427
+
+Pass 1336: Inputs: 0 0 
+Outputs: -0.01608 
+Targets: 0 
+Net recent average error: 4.80637
+
+Pass 1337: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.76868
+
+Pass 1338: Inputs: 1 0 
+Outputs: 0.999902 
+Targets: 10 
+Net recent average error: 4.81058
+
+Pass 1339: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.77285
+
+Pass 1340: Inputs: 1 0 
+Outputs: 0.999901 
+Targets: 10 
+Net recent average error: 4.8147
+
+Pass 1341: Inputs: 0 1 
+Outputs: 0.999893 
+Targets: 10 
+Net recent average error: 4.85614
+
+Pass 1342: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.81796
+
+Pass 1343: Inputs: 1 0 
+Outputs: 0.999903 
+Targets: 10 
+Net recent average error: 4.85937
+
+Pass 1344: Inputs: 0 1 
+Outputs: 0.999894 
+Targets: 10 
+Net recent average error: 4.90037
+
+Pass 1345: Inputs: 0 0 
+Outputs: -0.0399939 
+Targets: 0 
+Net recent average error: 4.85224
+
+Pass 1346: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.8141
+
+Pass 1347: Inputs: 0 0 
+Outputs: 0.0412856 
+Targets: 0 
+Net recent average error: 4.76685
+
+Pass 1348: Inputs: 0 0 
+Outputs: -0.000206085 
+Targets: 0 
+Net recent average error: 4.71965
+
+Pass 1349: Inputs: 1 1 
+Outputs: 0.999993 
+Targets: 0 
+Net recent average error: 4.68282
+
+Pass 1350: Inputs: 0 0 
+Outputs: -0.0308808 
+Targets: 0 
+Net recent average error: 4.63677
+
+Pass 1351: Inputs: 0 1 
+Outputs: 0.9999 
+Targets: 10 
+Net recent average error: 4.67997
+
+Pass 1352: Inputs: 0 0 
+Outputs: 0.0243019 
+Targets: 0 
+Net recent average error: 4.63387
+
+Pass 1353: Inputs: 0 1 
+Outputs: 0.9999 
+Targets: 10 
+Net recent average error: 4.6771
+
+Pass 1354: Inputs: 0 0 
+Outputs: -0.00865544 
+Targets: 0 
+Net recent average error: 4.63088
+
+Pass 1355: Inputs: 0 0 
+Outputs: -0.0021907 
+Targets: 0 
+Net recent average error: 4.58505
+
+Pass 1356: Inputs: 0 0 
+Outputs: 0.00396582 
+Targets: 0 
+Net recent average error: 4.53969
+
+Pass 1357: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.50465
+
+Pass 1358: Inputs: 0 1 
+Outputs: 0.9999 
+Targets: 10 
+Net recent average error: 4.54916
+
+Pass 1359: Inputs: 0 0 
+Outputs: 0.00133104 
+Targets: 0 
+Net recent average error: 4.50413
+
+Pass 1360: Inputs: 1 0 
+Outputs: 0.999908 
+Targets: 10 
+Net recent average error: 4.54864
+
+Pass 1361: Inputs: 0 1 
+Outputs: 0.999901 
+Targets: 10 
+Net recent average error: 4.59272
+
+Pass 1362: Inputs: 0 1 
+Outputs: 0.999901 
+Targets: 10 
+Net recent average error: 4.63635
+
+Pass 1363: Inputs: 0 0 
+Outputs: 0.00370647 
+Targets: 0 
+Net recent average error: 4.59049
+
+Pass 1364: Inputs: 1 0 
+Outputs: 0.999909 
+Targets: 10 
+Net recent average error: 4.63415
+
+Pass 1365: Inputs: 0 0 
+Outputs: -0.00114308 
+Targets: 0 
+Net recent average error: 4.58827
+
+Pass 1366: Inputs: 0 1 
+Outputs: 0.999902 
+Targets: 10 
+Net recent average error: 4.63196
+
+Pass 1367: Inputs: 1 0 
+Outputs: 0.99991 
+Targets: 10 
+Net recent average error: 4.6752
+
+Pass 1368: Inputs: 1 0 
+Outputs: 0.99991 
+Targets: 10 
+Net recent average error: 4.71802
+
+Pass 1369: Inputs: 0 0 
+Outputs: 0.0058096 
+Targets: 0 
+Net recent average error: 4.67137
+
+Pass 1370: Inputs: 0 1 
+Outputs: 0.999903 
+Targets: 10 
+Net recent average error: 4.71423
+
+Pass 1371: Inputs: 0 1 
+Outputs: 0.999903 
+Targets: 10 
+Net recent average error: 4.75666
+
+Pass 1372: Inputs: 1 0 
+Outputs: 0.999911 
+Targets: 10 
+Net recent average error: 4.79868
+
+Pass 1373: Inputs: 1 0 
+Outputs: 0.999911 
+Targets: 10 
+Net recent average error: 4.84027
+
+Pass 1374: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.80225
+
+Pass 1375: Inputs: 0 1 
+Outputs: 0.999905 
+Targets: 10 
+Net recent average error: 4.84381
+
+Pass 1376: Inputs: 0 1 
+Outputs: 0.999905 
+Targets: 10 
+Net recent average error: 4.88497
+
+Pass 1377: Inputs: 0 1 
+Outputs: 0.999906 
+Targets: 10 
+Net recent average error: 4.92571
+
+Pass 1378: Inputs: 0 0 
+Outputs: 0.00652051 
+Targets: 0 
+Net recent average error: 4.87701
+
+Pass 1379: Inputs: 1 0 
+Outputs: 0.999913 
+Targets: 10 
+Net recent average error: 4.91783
+
+Pass 1380: Inputs: 0 0 
+Outputs: -0.00390923 
+Targets: 0 
+Net recent average error: 4.86918
+
+Pass 1381: Inputs: 0 1 
+Outputs: 0.999906 
+Targets: 10 
+Net recent average error: 4.91008
+
+Pass 1382: Inputs: 0 0 
+Outputs: 0.00307457 
+Targets: 0 
+Net recent average error: 4.86149
+
+Pass 1383: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.82326
+
+Pass 1384: Inputs: 1 0 
+Outputs: 0.999913 
+Targets: 10 
+Net recent average error: 4.86461
+
+Pass 1385: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.82635
+
+Pass 1386: Inputs: 1 0 
+Outputs: 0.999914 
+Targets: 10 
+Net recent average error: 4.86767
+
+Pass 1387: Inputs: 1 0 
+Outputs: 0.999914 
+Targets: 10 
+Net recent average error: 4.90859
+
+Pass 1388: Inputs: 0 0 
+Outputs: 0.00265598 
+Targets: 0 
+Net recent average error: 4.86002
+
+Pass 1389: Inputs: 0 0 
+Outputs: -9.61887e-05 
+Targets: 0 
+Net recent average error: 4.8119
+
+Pass 1390: Inputs: 0 1 
+Outputs: 0.999907 
+Targets: 10 
+Net recent average error: 4.85336
+
+Pass 1391: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.81521
+
+Pass 1392: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.77744
+
+Pass 1393: Inputs: 0 0 
+Outputs: -0.000405557 
+Targets: 0 
+Net recent average error: 4.73014
+
+Pass 1394: Inputs: 0 0 
+Outputs: 0.000206432 
+Targets: 0 
+Net recent average error: 4.68331
+
+Pass 1395: Inputs: 0 1 
+Outputs: 0.999908 
+Targets: 10 
+Net recent average error: 4.72605
+
+Pass 1396: Inputs: 0 1 
+Outputs: 0.999908 
+Targets: 10 
+Net recent average error: 4.76837
+
+Pass 1397: Inputs: 0 0 
+Outputs: 0.00313688 
+Targets: 0 
+Net recent average error: 4.72119
+
+Pass 1398: Inputs: 0 1 
+Outputs: 0.999908 
+Targets: 10 
+Net recent average error: 4.76355
+
+Pass 1399: Inputs: 0 1 
+Outputs: 0.999909 
+Targets: 10 
+Net recent average error: 4.8055
+
+Pass 1400: Inputs: 1 0 
+Outputs: 0.999915 
+Targets: 10 
+Net recent average error: 4.84703
+
+Pass 1401: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.80894
+
+Pass 1402: Inputs: 0 1 
+Outputs: 0.99991 
+Targets: 10 
+Net recent average error: 4.85044
+
+Pass 1403: Inputs: 1 0 
+Outputs: 0.999916 
+Targets: 10 
+Net recent average error: 4.89152
+
+Pass 1404: Inputs: 0 0 
+Outputs: 0.00562109 
+Targets: 0 
+Net recent average error: 4.84315
+
+Pass 1405: Inputs: 0 0 
+Outputs: -0.00108105 
+Targets: 0 
+Net recent average error: 4.7952
+
+Pass 1406: Inputs: 0 0 
+Outputs: -0.00297187 
+Targets: 0 
+Net recent average error: 4.74776
+
+Pass 1407: Inputs: 0 1 
+Outputs: 0.99991 
+Targets: 10 
+Net recent average error: 4.78986
+
+Pass 1408: Inputs: 0 0 
+Outputs: 0.00275485 
+Targets: 0 
+Net recent average error: 4.74246
+
+Pass 1409: Inputs: 0 0 
+Outputs: 0.000360703 
+Targets: 0 
+Net recent average error: 4.69551
+
+Pass 1410: Inputs: 0 0 
+Outputs: -0.00132388 
+Targets: 0 
+Net recent average error: 4.64903
+
+Pass 1411: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.6129
+
+Pass 1412: Inputs: 0 0 
+Outputs: 9.4307e-05 
+Targets: 0 
+Net recent average error: 4.56723
+
+Pass 1413: Inputs: 0 1 
+Outputs: 0.999911 
+Targets: 10 
+Net recent average error: 4.61112
+
+Pass 1414: Inputs: 0 1 
+Outputs: 0.999911 
+Targets: 10 
+Net recent average error: 4.65458
+
+Pass 1415: Inputs: 1 0 
+Outputs: 0.999917 
+Targets: 10 
+Net recent average error: 4.6976
+
+Pass 1416: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.66099
+
+Pass 1417: Inputs: 1 0 
+Outputs: 0.999918 
+Targets: 10 
+Net recent average error: 4.70395
+
+Pass 1418: Inputs: 0 0 
+Outputs: 0.00736721 
+Targets: 0 
+Net recent average error: 4.65745
+
+Pass 1419: Inputs: 1 0 
+Outputs: 0.999918 
+Targets: 10 
+Net recent average error: 4.70045
+
+Pass 1420: Inputs: 1 0 
+Outputs: 0.999918 
+Targets: 10 
+Net recent average error: 4.74302
+
+Pass 1421: Inputs: 1 0 
+Outputs: 0.999918 
+Targets: 10 
+Net recent average error: 4.78517
+
+Pass 1422: Inputs: 0 1 
+Outputs: 0.999912 
+Targets: 10 
+Net recent average error: 4.8269
+
+Pass 1423: Inputs: 0 0 
+Outputs: -0.00418707 
+Targets: 0 
+Net recent average error: 4.77915
+
+Pass 1424: Inputs: 0 0 
+Outputs: 0.00219873 
+Targets: 0 
+Net recent average error: 4.73185
+
+Pass 1425: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.69491
+
+Pass 1426: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.65832
+
+Pass 1427: Inputs: 0 1 
+Outputs: 0.999913 
+Targets: 10 
+Net recent average error: 4.70131
+
+Pass 1428: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.66466
+
+Pass 1429: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.62838
+
+Pass 1430: Inputs: 0 0 
+Outputs: 0.00450964 
+Targets: 0 
+Net recent average error: 4.5826
+
+Pass 1431: Inputs: 1 0 
+Outputs: 0.999919 
+Targets: 10 
+Net recent average error: 4.62634
+
+Pass 1432: Inputs: 1 0 
+Outputs: 0.999919 
+Targets: 10 
+Net recent average error: 4.66964
+
+Pass 1433: Inputs: 0 0 
+Outputs: -0.00345237 
+Targets: 0 
+Net recent average error: 4.62344
+
+Pass 1434: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.58757
+
+Pass 1435: Inputs: 0 0 
+Outputs: 0.00357942 
+Targets: 0 
+Net recent average error: 4.54218
+
+Pass 1436: Inputs: 1 0 
+Outputs: 0.99992 
+Targets: 10 
+Net recent average error: 4.58632
+
+Pass 1437: Inputs: 0 1 
+Outputs: 0.999914 
+Targets: 10 
+Net recent average error: 4.63002
+
+Pass 1438: Inputs: 0 1 
+Outputs: 0.999914 
+Targets: 10 
+Net recent average error: 4.67329
+
+Pass 1439: Inputs: 0 0 
+Outputs: 0.00110401 
+Targets: 0 
+Net recent average error: 4.62703
+
+Pass 1440: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.59111
+
+Pass 1441: Inputs: 1 0 
+Outputs: 0.999921 
+Targets: 10 
+Net recent average error: 4.63477
+
+Pass 1442: Inputs: 0 0 
+Outputs: 0.000692211 
+Targets: 0 
+Net recent average error: 4.58889
+
+Pass 1443: Inputs: 0 1 
+Outputs: 0.999915 
+Targets: 10 
+Net recent average error: 4.63256
+
+Pass 1444: Inputs: 1 1 
+Outputs: 0.999994 
+Targets: 0 
+Net recent average error: 4.5966
+
+Pass 1445: Inputs: 0 0 
+Outputs: 0.00133451 
+Targets: 0 
+Net recent average error: 4.5511
+
+Pass 1446: Inputs: 1 0 
+Outputs: 0.999921 
+Targets: 10 
+Net recent average error: 4.59515
+
+Pass 1447: Inputs: 0 1 
+Outputs: 0.999915 
+Targets: 10 
+Net recent average error: 4.63876
+
+Pass 1448: Inputs: 0 0 
+Outputs: 0.00103588 
+Targets: 0 
+Net recent average error: 4.59284
+
+Pass 1449: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.55727
+
+Pass 1450: Inputs: 0 0 
+Outputs: -0.000219154 
+Targets: 0 
+Net recent average error: 4.51215
+
+Pass 1451: Inputs: 0 0 
+Outputs: -0.000130672 
+Targets: 0 
+Net recent average error: 4.46748
+
+Pass 1452: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.43315
+
+Pass 1453: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.39915
+
+Pass 1454: Inputs: 0 0 
+Outputs: 0.000253153 
+Targets: 0 
+Net recent average error: 4.3556
+
+Pass 1455: Inputs: 0 1 
+Outputs: 0.999916 
+Targets: 10 
+Net recent average error: 4.40159
+
+Pass 1456: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.36791
+
+Pass 1457: Inputs: 1 0 
+Outputs: 0.999922 
+Targets: 10 
+Net recent average error: 4.41377
+
+Pass 1458: Inputs: 0 1 
+Outputs: 0.999916 
+Targets: 10 
+Net recent average error: 4.45918
+
+Pass 1459: Inputs: 0 0 
+Outputs: 0.00412129 
+Targets: 0 
+Net recent average error: 4.41507
+
+Pass 1460: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.38126
+
+Pass 1461: Inputs: 0 1 
+Outputs: 0.999916 
+Targets: 10 
+Net recent average error: 4.42699
+
+Pass 1462: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.39306
+
+Pass 1463: Inputs: 0 1 
+Outputs: 0.999917 
+Targets: 10 
+Net recent average error: 4.43867
+
+Pass 1464: Inputs: 0 0 
+Outputs: -0.00228515 
+Targets: 0 
+Net recent average error: 4.39475
+
+Pass 1465: Inputs: 1 0 
+Outputs: 0.999923 
+Targets: 10 
+Net recent average error: 4.44034
+
+Pass 1466: Inputs: 0 1 
+Outputs: 0.999918 
+Targets: 10 
+Net recent average error: 4.48549
+
+Pass 1467: Inputs: 0 1 
+Outputs: 0.999918 
+Targets: 10 
+Net recent average error: 4.53019
+
+Pass 1468: Inputs: 0 0 
+Outputs: 0.00876318 
+Targets: 0 
+Net recent average error: 4.48542
+
+Pass 1469: Inputs: 1 0 
+Outputs: 0.999923 
+Targets: 10 
+Net recent average error: 4.53012
+
+Pass 1470: Inputs: 0 1 
+Outputs: 0.999918 
+Targets: 10 
+Net recent average error: 4.57438
+
+Pass 1471: Inputs: 1 0 
+Outputs: 0.999923 
+Targets: 10 
+Net recent average error: 4.6182
+
+Pass 1472: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.58237
+
+Pass 1473: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.5469
+
+Pass 1474: Inputs: 1 0 
+Outputs: 0.999924 
+Targets: 10 
+Net recent average error: 4.59099
+
+Pass 1475: Inputs: 0 0 
+Outputs: -0.00613882 
+Targets: 0 
+Net recent average error: 4.5456
+
+Pass 1476: Inputs: 1 0 
+Outputs: 0.999925 
+Targets: 10 
+Net recent average error: 4.5897
+
+Pass 1477: Inputs: 0 0 
+Outputs: 0.00813509 
+Targets: 0 
+Net recent average error: 4.54434
+
+Pass 1478: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.50925
+
+Pass 1479: Inputs: 0 0 
+Outputs: -0.0045255 
+Targets: 0 
+Net recent average error: 4.46465
+
+Pass 1480: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.43034
+
+Pass 1481: Inputs: 0 0 
+Outputs: 0.00159123 
+Targets: 0 
+Net recent average error: 4.3865
+
+Pass 1482: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.35297
+
+Pass 1483: Inputs: 0 1 
+Outputs: 0.999919 
+Targets: 10 
+Net recent average error: 4.39898
+
+Pass 1484: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.36532
+
+Pass 1485: Inputs: 0 0 
+Outputs: 0.000938109 
+Targets: 0 
+Net recent average error: 4.32211
+
+Pass 1486: Inputs: 0 0 
+Outputs: -0.000165389 
+Targets: 0 
+Net recent average error: 4.27932
+
+Pass 1487: Inputs: 1 0 
+Outputs: 0.999925 
+Targets: 10 
+Net recent average error: 4.32606
+
+Pass 1488: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.29313
+
+Pass 1489: Inputs: 0 1 
+Outputs: 0.99992 
+Targets: 10 
+Net recent average error: 4.33973
+
+Pass 1490: Inputs: 1 0 
+Outputs: 0.999925 
+Targets: 10 
+Net recent average error: 4.38587
+
+Pass 1491: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.35235
+
+Pass 1492: Inputs: 1 0 
+Outputs: 0.999926 
+Targets: 10 
+Net recent average error: 4.39837
+
+Pass 1493: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.36472
+
+Pass 1494: Inputs: 1 0 
+Outputs: 0.999926 
+Targets: 10 
+Net recent average error: 4.41062
+
+Pass 1495: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.37685
+
+Pass 1496: Inputs: 0 1 
+Outputs: 0.999921 
+Targets: 10 
+Net recent average error: 4.42262
+
+Pass 1497: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.38873
+
+Pass 1498: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.35518
+
+Pass 1499: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.32196
+
+Pass 1500: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.28907
+
+Pass 1501: Inputs: 0 0 
+Outputs: 0.0104889 
+Targets: 0 
+Net recent average error: 4.24671
+
+Pass 1502: Inputs: 1 0 
+Outputs: 0.999926 
+Targets: 10 
+Net recent average error: 4.29377
+
+Pass 1503: Inputs: 0 0 
+Outputs: -0.0101179 
+Targets: 0 
+Net recent average error: 4.25136
+
+Pass 1504: Inputs: 1 0 
+Outputs: 0.999927 
+Targets: 10 
+Net recent average error: 4.29838
+
+Pass 1505: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.26572
+
+Pass 1506: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.23339
+
+Pass 1507: Inputs: 0 0 
+Outputs: 0.011628 
+Targets: 0 
+Net recent average error: 4.19159
+
+Pass 1508: Inputs: 0 0 
+Outputs: -0.00355357 
+Targets: 0 
+Net recent average error: 4.15012
+
+Pass 1509: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.11893
+
+Pass 1510: Inputs: 0 0 
+Outputs: -0.00762434 
+Targets: 0 
+Net recent average error: 4.07823
+
+Pass 1511: Inputs: 0 1 
+Outputs: 0.999922 
+Targets: 10 
+Net recent average error: 4.12696
+
+Pass 1512: Inputs: 0 0 
+Outputs: 0.00803923 
+Targets: 0 
+Net recent average error: 4.08618
+
+Pass 1513: Inputs: 0 1 
+Outputs: 0.999922 
+Targets: 10 
+Net recent average error: 4.13483
+
+Pass 1514: Inputs: 1 0 
+Outputs: 0.999927 
+Targets: 10 
+Net recent average error: 4.183
+
+Pass 1515: Inputs: 0 0 
+Outputs: -0.00373893 
+Targets: 0 
+Net recent average error: 4.14162
+
+Pass 1516: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.11051
+
+Pass 1517: Inputs: 0 0 
+Outputs: 0.00349842 
+Targets: 0 
+Net recent average error: 4.06985
+
+Pass 1518: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.03946
+
+Pass 1519: Inputs: 1 0 
+Outputs: 0.999927 
+Targets: 10 
+Net recent average error: 4.08857
+
+Pass 1520: Inputs: 0 1 
+Outputs: 0.999922 
+Targets: 10 
+Net recent average error: 4.1372
+
+Pass 1521: Inputs: 0 1 
+Outputs: 0.999922 
+Targets: 10 
+Net recent average error: 4.18535
+
+Pass 1522: Inputs: 0 0 
+Outputs: 0.000559058 
+Targets: 0 
+Net recent average error: 4.14391
+
+Pass 1523: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.11279
+
+Pass 1524: Inputs: 0 1 
+Outputs: 0.999923 
+Targets: 10 
+Net recent average error: 4.16117
+
+Pass 1525: Inputs: 0 1 
+Outputs: 0.999923 
+Targets: 10 
+Net recent average error: 4.20908
+
+Pass 1526: Inputs: 0 1 
+Outputs: 0.999924 
+Targets: 10 
+Net recent average error: 4.25652
+
+Pass 1527: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.22428
+
+Pass 1528: Inputs: 1 0 
+Outputs: 0.999929 
+Targets: 10 
+Net recent average error: 4.27156
+
+Pass 1529: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.23917
+
+Pass 1530: Inputs: 0 0 
+Outputs: 0.0074283 
+Targets: 0 
+Net recent average error: 4.19727
+
+Pass 1531: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.16562
+
+Pass 1532: Inputs: 1 0 
+Outputs: 0.999928 
+Targets: 10 
+Net recent average error: 4.21348
+
+Pass 1533: Inputs: 1 0 
+Outputs: 0.999928 
+Targets: 10 
+Net recent average error: 4.26087
+
+Pass 1534: Inputs: 0 1 
+Outputs: 0.999923 
+Targets: 10 
+Net recent average error: 4.3078
+
+Pass 1535: Inputs: 1 0 
+Outputs: 0.999929 
+Targets: 10 
+Net recent average error: 4.35426
+
+Pass 1536: Inputs: 0 1 
+Outputs: 0.999924 
+Targets: 10 
+Net recent average error: 4.40025
+
+Pass 1537: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.36659
+
+Pass 1538: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.33325
+
+Pass 1539: Inputs: 0 0 
+Outputs: -0.00358613 
+Targets: 0 
+Net recent average error: 4.29039
+
+Pass 1540: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.25781
+
+Pass 1541: Inputs: 0 1 
+Outputs: 0.999925 
+Targets: 10 
+Net recent average error: 4.30476
+
+Pass 1542: Inputs: 0 1 
+Outputs: 0.999926 
+Targets: 10 
+Net recent average error: 4.35125
+
+Pass 1543: Inputs: 0 0 
+Outputs: 0.00843089 
+Targets: 0 
+Net recent average error: 4.30825
+
+Pass 1544: Inputs: 1 0 
+Outputs: 0.99993 
+Targets: 10 
+Net recent average error: 4.35471
+
+Pass 1545: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.32149
+
+Pass 1546: Inputs: 0 1 
+Outputs: 0.999925 
+Targets: 10 
+Net recent average error: 4.36781
+
+Pass 1547: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.33447
+
+Pass 1548: Inputs: 0 1 
+Outputs: 0.999925 
+Targets: 10 
+Net recent average error: 4.38066
+
+Pass 1549: Inputs: 1 0 
+Outputs: 0.99993 
+Targets: 10 
+Net recent average error: 4.4264
+
+Pass 1550: Inputs: 0 0 
+Outputs: -0.00684405 
+Targets: 0 
+Net recent average error: 4.38264
+
+Pass 1551: Inputs: 0 1 
+Outputs: 0.999927 
+Targets: 10 
+Net recent average error: 4.42836
+
+Pass 1552: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.39441
+
+Pass 1553: Inputs: 0 1 
+Outputs: 0.999928 
+Targets: 10 
+Net recent average error: 4.44001
+
+Pass 1554: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.40596
+
+Pass 1555: Inputs: 1 0 
+Outputs: 0.999932 
+Targets: 10 
+Net recent average error: 4.45144
+
+Pass 1556: Inputs: 0 0 
+Outputs: 0.0173315 
+Targets: 0 
+Net recent average error: 4.40754
+
+Pass 1557: Inputs: 0 1 
+Outputs: 0.999927 
+Targets: 10 
+Net recent average error: 4.45301
+
+Pass 1558: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.41882
+
+Pass 1559: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.38497
+
+Pass 1560: Inputs: 1 0 
+Outputs: 0.99993 
+Targets: 10 
+Net recent average error: 4.43067
+
+Pass 1561: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.3967
+
+Pass 1562: Inputs: 1 0 
+Outputs: 0.99993 
+Targets: 10 
+Net recent average error: 4.44228
+
+Pass 1563: Inputs: 0 1 
+Outputs: 0.999926 
+Targets: 10 
+Net recent average error: 4.4874
+
+Pass 1564: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.45287
+
+Pass 1565: Inputs: 1 0 
+Outputs: 0.999931 
+Targets: 10 
+Net recent average error: 4.4979
+
+Pass 1566: Inputs: 0 0 
+Outputs: -0.0214201 
+Targets: 0 
+Net recent average error: 4.45358
+
+Pass 1567: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.41938
+
+Pass 1568: Inputs: 1 0 
+Outputs: 0.999934 
+Targets: 10 
+Net recent average error: 4.46473
+
+Pass 1569: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.43043
+
+Pass 1570: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.39647
+
+Pass 1571: Inputs: 1 0 
+Outputs: 0.999935 
+Targets: 10 
+Net recent average error: 4.44205
+
+Pass 1572: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.40797
+
+Pass 1573: Inputs: 1 0 
+Outputs: 0.999936 
+Targets: 10 
+Net recent average error: 4.45343
+
+Pass 1574: Inputs: 1 0 
+Outputs: 0.999936 
+Targets: 10 
+Net recent average error: 4.49845
+
+Pass 1575: Inputs: 0 0 
+Outputs: 0.044114 
+Targets: 0 
+Net recent average error: 4.45435
+
+Pass 1576: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.42014
+
+Pass 1577: Inputs: 1 0 
+Outputs: 0.99993 
+Targets: 10 
+Net recent average error: 4.46549
+
+Pass 1578: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.43118
+
+Pass 1579: Inputs: 0 1 
+Outputs: 0.999924 
+Targets: 10 
+Net recent average error: 4.47642
+
+Pass 1580: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.442
+
+Pass 1581: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.40792
+
+Pass 1582: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.37417
+
+Pass 1583: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.34077
+
+Pass 1584: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.30769
+
+Pass 1585: Inputs: 0 1 
+Outputs: 0.999924 
+Targets: 10 
+Net recent average error: 4.35415
+
+Pass 1586: Inputs: 0 0 
+Outputs: -0.0719474 
+Targets: 0 
+Net recent average error: 4.31175
+
+Pass 1587: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.27896
+
+Pass 1588: Inputs: 0 1 
+Outputs: 0.999935 
+Targets: 10 
+Net recent average error: 4.3257
+
+Pass 1589: Inputs: 0 1 
+Outputs: 0.999936 
+Targets: 10 
+Net recent average error: 4.37199
+
+Pass 1590: Inputs: 1 0 
+Outputs: 0.999941 
+Targets: 10 
+Net recent average error: 4.41781
+
+Pass 1591: Inputs: 1 0 
+Outputs: 0.999942 
+Targets: 10 
+Net recent average error: 4.46318
+
+Pass 1592: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.42889
+
+Pass 1593: Inputs: 1 0 
+Outputs: 0.999942 
+Targets: 10 
+Net recent average error: 4.47415
+
+Pass 1594: Inputs: 0 1 
+Outputs: 0.999939 
+Targets: 10 
+Net recent average error: 4.51896
+
+Pass 1595: Inputs: 0 0 
+Outputs: 0.133993 
+Targets: 0 
+Net recent average error: 4.47554
+
+Pass 1596: Inputs: 1 0 
+Outputs: 0.999931 
+Targets: 10 
+Net recent average error: 4.52034
+
+Pass 1597: Inputs: 0 1 
+Outputs: 0.999919 
+Targets: 10 
+Net recent average error: 4.56469
+
+Pass 1598: Inputs: 1 0 
+Outputs: 0.999921 
+Targets: 10 
+Net recent average error: 4.60861
+
+Pass 1599: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.57288
+
+Pass 1600: Inputs: 1 0 
+Outputs: 0.999919 
+Targets: 10 
+Net recent average error: 4.61671
+
+Pass 1601: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.5809
+
+Pass 1602: Inputs: 0 0 
+Outputs: -0.217098 
+Targets: 0 
+Net recent average error: 4.5377
+
+Pass 1603: Inputs: 0 1 
+Outputs: 0.999935 
+Targets: 10 
+Net recent average error: 4.58188
+
+Pass 1604: Inputs: 0 1 
+Outputs: 0.999943 
+Targets: 10 
+Net recent average error: 4.62562
+
+Pass 1605: Inputs: 0 1 
+Outputs: 0.999947 
+Targets: 10 
+Net recent average error: 4.66894
+
+Pass 1606: Inputs: 1 0 
+Outputs: 0.999952 
+Targets: 10 
+Net recent average error: 4.71182
+
+Pass 1607: Inputs: 0 0 
+Outputs: 0.322792 
+Targets: 0 
+Net recent average error: 4.66836
+
+Pass 1608: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.63204
+
+Pass 1609: Inputs: 1 0 
+Outputs: 0.999913 
+Targets: 10 
+Net recent average error: 4.67529
+
+Pass 1610: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.6389
+
+Pass 1611: Inputs: 1 0 
+Outputs: 0.999898 
+Targets: 10 
+Net recent average error: 4.68208
+
+Pass 1612: Inputs: 0 1 
+Outputs: 0.999888 
+Targets: 10 
+Net recent average error: 4.72483
+
+Pass 1613: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.68795
+
+Pass 1614: Inputs: 0 1 
+Outputs: 0.999887 
+Targets: 10 
+Net recent average error: 4.73065
+
+Pass 1615: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.69371
+
+Pass 1616: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.65714
+
+Pass 1617: Inputs: 1 0 
+Outputs: 0.999895 
+Targets: 10 
+Net recent average error: 4.70014
+
+Pass 1618: Inputs: 0 0 
+Outputs: -0.4153 
+Targets: 0 
+Net recent average error: 4.65772
+
+Pass 1619: Inputs: 1 0 
+Outputs: 0.999935 
+Targets: 10 
+Net recent average error: 4.70071
+
+Pass 1620: Inputs: 1 0 
+Outputs: 0.999948 
+Targets: 10 
+Net recent average error: 4.74328
+
+Pass 1621: Inputs: 1 0 
+Outputs: 0.999953 
+Targets: 10 
+Net recent average error: 4.78542
+
+Pass 1622: Inputs: 0 1 
+Outputs: 0.999952 
+Targets: 10 
+Net recent average error: 4.82715
+
+Pass 1623: Inputs: 0 0 
+Outputs: 0.432555 
+Targets: 0 
+Net recent average error: 4.78364
+
+Pass 1624: Inputs: 1 0 
+Outputs: 0.99993 
+Targets: 10 
+Net recent average error: 4.82539
+
+Pass 1625: Inputs: 1 0 
+Outputs: 0.99991 
+Targets: 10 
+Net recent average error: 4.86672
+
+Pass 1626: Inputs: 0 0 
+Outputs: -0.348478 
+Targets: 0 
+Net recent average error: 4.82199
+
+Pass 1627: Inputs: 1 0 
+Outputs: 0.999928 
+Targets: 10 
+Net recent average error: 4.86335
+
+Pass 1628: Inputs: 0 0 
+Outputs: 0.160951 
+Targets: 0 
+Net recent average error: 4.8168
+
+Pass 1629: Inputs: 0 0 
+Outputs: 0.03632 
+Targets: 0 
+Net recent average error: 4.76946
+
+Pass 1630: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.73214
+
+Pass 1631: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.69519
+
+Pass 1632: Inputs: 1 0 
+Outputs: 0.999915 
+Targets: 10 
+Net recent average error: 4.73781
+
+Pass 1633: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.70081
+
+Pass 1634: Inputs: 1 0 
+Outputs: 0.999914 
+Targets: 10 
+Net recent average error: 4.74337
+
+Pass 1635: Inputs: 1 0 
+Outputs: 0.999914 
+Targets: 10 
+Net recent average error: 4.78552
+
+Pass 1636: Inputs: 0 0 
+Outputs: -0.178286 
+Targets: 0 
+Net recent average error: 4.7399
+
+Pass 1637: Inputs: 0 1 
+Outputs: 0.999926 
+Targets: 10 
+Net recent average error: 4.78208
+
+Pass 1638: Inputs: 0 1 
+Outputs: 0.999935 
+Targets: 10 
+Net recent average error: 4.82384
+
+Pass 1639: Inputs: 1 0 
+Outputs: 0.999943 
+Targets: 10 
+Net recent average error: 4.86519
+
+Pass 1640: Inputs: 1 0 
+Outputs: 0.999944 
+Targets: 10 
+Net recent average error: 4.90613
+
+Pass 1641: Inputs: 0 1 
+Outputs: 0.999941 
+Targets: 10 
+Net recent average error: 4.94667
+
+Pass 1642: Inputs: 0 1 
+Outputs: 0.999942 
+Targets: 10 
+Net recent average error: 4.9868
+
+Pass 1643: Inputs: 1 0 
+Outputs: 0.999946 
+Targets: 10 
+Net recent average error: 5.02653
+
+Pass 1644: Inputs: 0 0 
+Outputs: 0.282867 
+Targets: 0 
+Net recent average error: 4.97957
+
+Pass 1645: Inputs: 1 0 
+Outputs: 0.999924 
+Targets: 10 
+Net recent average error: 5.01937
+
+Pass 1646: Inputs: 0 0 
+Outputs: -0.23438 
+Targets: 0 
+Net recent average error: 4.972
+
+Pass 1647: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.93267
+
+Pass 1648: Inputs: 1 0 
+Outputs: 0.999932 
+Targets: 10 
+Net recent average error: 4.97294
+
+Pass 1649: Inputs: 0 0 
+Outputs: 0.123779 
+Targets: 0 
+Net recent average error: 4.92493
+
+Pass 1650: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.88607
+
+Pass 1651: Inputs: 0 0 
+Outputs: -0.0828433 
+Targets: 0 
+Net recent average error: 4.83851
+
+Pass 1652: Inputs: 0 1 
+Outputs: 0.99992 
+Targets: 10 
+Net recent average error: 4.87972
+
+Pass 1653: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.8413
+
+Pass 1654: Inputs: 0 0 
+Outputs: 0.0505324 
+Targets: 0 
+Net recent average error: 4.79387
+
+Pass 1655: Inputs: 1 0 
+Outputs: 0.999926 
+Targets: 10 
+Net recent average error: 4.83552
+
+Pass 1656: Inputs: 1 0 
+Outputs: 0.999925 
+Targets: 10 
+Net recent average error: 4.87675
+
+Pass 1657: Inputs: 0 0 
+Outputs: -0.0488047 
+Targets: 0 
+Net recent average error: 4.82895
+
+Pass 1658: Inputs: 0 1 
+Outputs: 0.999922 
+Targets: 10 
+Net recent average error: 4.87025
+
+Pass 1659: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.83193
+
+Pass 1660: Inputs: 0 0 
+Outputs: 0.0552275 
+Targets: 0 
+Net recent average error: 4.78463
+
+Pass 1661: Inputs: 0 0 
+Outputs: -0.0113115 
+Targets: 0 
+Net recent average error: 4.73737
+
+Pass 1662: Inputs: 0 1 
+Outputs: 0.999919 
+Targets: 10 
+Net recent average error: 4.77958
+
+Pass 1663: Inputs: 1 0 
+Outputs: 0.999925 
+Targets: 10 
+Net recent average error: 4.82136
+
+Pass 1664: Inputs: 0 1 
+Outputs: 0.999919 
+Targets: 10 
+Net recent average error: 4.86274
+
+Pass 1665: Inputs: 1 0 
+Outputs: 0.999925 
+Targets: 10 
+Net recent average error: 4.9037
+
+Pass 1666: Inputs: 0 0 
+Outputs: -0.0404067 
+Targets: 0 
+Net recent average error: 4.85555
+
+Pass 1667: Inputs: 0 1 
+Outputs: 0.999924 
+Targets: 10 
+Net recent average error: 4.89658
+
+Pass 1668: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.858
+
+Pass 1669: Inputs: 0 0 
+Outputs: 0.0563033 
+Targets: 0 
+Net recent average error: 4.81046
+
+Pass 1670: Inputs: 0 1 
+Outputs: 0.999922 
+Targets: 10 
+Net recent average error: 4.85194
+
+Pass 1671: Inputs: 0 1 
+Outputs: 0.999919 
+Targets: 10 
+Net recent average error: 4.89301
+
+Pass 1672: Inputs: 0 0 
+Outputs: -0.0612014 
+Targets: 0 
+Net recent average error: 4.84518
+
+Pass 1673: Inputs: 1 0 
+Outputs: 0.99993 
+Targets: 10 
+Net recent average error: 4.88631
+
+Pass 1674: Inputs: 0 1 
+Outputs: 0.999927 
+Targets: 10 
+Net recent average error: 4.92704
+
+Pass 1675: Inputs: 0 0 
+Outputs: 0.0703477 
+Targets: 0 
+Net recent average error: 4.87896
+
+Pass 1676: Inputs: 1 0 
+Outputs: 0.999928 
+Targets: 10 
+Net recent average error: 4.91976
+
+Pass 1677: Inputs: 0 0 
+Outputs: -0.0555351 
+Targets: 0 
+Net recent average error: 4.8716
+
+Pass 1678: Inputs: 0 0 
+Outputs: -0.00197012 
+Targets: 0 
+Net recent average error: 4.82339
+
+Pass 1679: Inputs: 0 0 
+Outputs: 0.0275323 
+Targets: 0 
+Net recent average error: 4.7759
+
+Pass 1680: Inputs: 1 0 
+Outputs: 0.99993 
+Targets: 10 
+Net recent average error: 4.81773
+
+Pass 1681: Inputs: 1 0 
+Outputs: 0.999929 
+Targets: 10 
+Net recent average error: 4.85913
+
+Pass 1682: Inputs: 0 1 
+Outputs: 0.999923 
+Targets: 10 
+Net recent average error: 4.90013
+
+Pass 1683: Inputs: 1 0 
+Outputs: 0.999929 
+Targets: 10 
+Net recent average error: 4.94073
+
+Pass 1684: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.90171
+
+Pass 1685: Inputs: 0 1 
+Outputs: 0.999924 
+Targets: 10 
+Net recent average error: 4.94229
+
+Pass 1686: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.90326
+
+Pass 1687: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.86461
+
+Pass 1688: Inputs: 0 1 
+Outputs: 0.999924 
+Targets: 10 
+Net recent average error: 4.90555
+
+Pass 1689: Inputs: 0 1 
+Outputs: 0.999925 
+Targets: 10 
+Net recent average error: 4.94609
+
+Pass 1690: Inputs: 0 0 
+Outputs: -0.00597052 
+Targets: 0 
+Net recent average error: 4.89718
+
+Pass 1691: Inputs: 0 1 
+Outputs: 0.999926 
+Targets: 10 
+Net recent average error: 4.9378
+
+Pass 1692: Inputs: 0 1 
+Outputs: 0.999926 
+Targets: 10 
+Net recent average error: 4.97803
+
+Pass 1693: Inputs: 1 0 
+Outputs: 0.999932 
+Targets: 10 
+Net recent average error: 5.01785
+
+Pass 1694: Inputs: 1 0 
+Outputs: 0.999932 
+Targets: 10 
+Net recent average error: 5.05728
+
+Pass 1695: Inputs: 1 0 
+Outputs: 0.999932 
+Targets: 10 
+Net recent average error: 5.09631
+
+Pass 1696: Inputs: 0 0 
+Outputs: 0.0183346 
+Targets: 0 
+Net recent average error: 5.04604
+
+Pass 1697: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 5.00598
+
+Pass 1698: Inputs: 0 0 
+Outputs: -0.0174454 
+Targets: 0 
+Net recent average error: 4.95658
+
+Pass 1699: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.91741
+
+Pass 1700: Inputs: 1 0 
+Outputs: 0.999932 
+Targets: 10 
+Net recent average error: 4.95783
+
+Pass 1701: Inputs: 0 1 
+Outputs: 0.999928 
+Targets: 10 
+Net recent average error: 4.99786
+
+Pass 1702: Inputs: 0 1 
+Outputs: 0.999928 
+Targets: 10 
+Net recent average error: 5.03748
+
+Pass 1703: Inputs: 0 0 
+Outputs: 0.0203206 
+Targets: 0 
+Net recent average error: 4.98781
+
+Pass 1704: Inputs: 0 0 
+Outputs: -0.00587569 
+Targets: 0 
+Net recent average error: 4.93848
+
+Pass 1705: Inputs: 0 1 
+Outputs: 0.999926 
+Targets: 10 
+Net recent average error: 4.97869
+
+Pass 1706: Inputs: 1 0 
+Outputs: 0.999931 
+Targets: 10 
+Net recent average error: 5.01851
+
+Pass 1707: Inputs: 0 1 
+Outputs: 0.999927 
+Targets: 10 
+Net recent average error: 5.05793
+
+Pass 1708: Inputs: 1 0 
+Outputs: 0.999932 
+Targets: 10 
+Net recent average error: 5.09696
+
+Pass 1709: Inputs: 0 1 
+Outputs: 0.999927 
+Targets: 10 
+Net recent average error: 5.13561
+
+Pass 1710: Inputs: 0 0 
+Outputs: -0.00893066 
+Targets: 0 
+Net recent average error: 5.08485
+
+Pass 1711: Inputs: 0 1 
+Outputs: 0.999928 
+Targets: 10 
+Net recent average error: 5.12361
+
+Pass 1712: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 5.08278
+
+Pass 1713: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 5.04236
+
+Pass 1714: Inputs: 0 0 
+Outputs: 0.0167574 
+Targets: 0 
+Net recent average error: 4.9926
+
+Pass 1715: Inputs: 0 0 
+Outputs: -0.00506923 
+Targets: 0 
+Net recent average error: 4.94322
+
+Pass 1716: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.90418
+
+Pass 1717: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.86552
+
+Pass 1718: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.82725
+
+Pass 1719: Inputs: 0 0 
+Outputs: -0.0126433 
+Targets: 0 
+Net recent average error: 4.77958
+
+Pass 1720: Inputs: 0 1 
+Outputs: 0.999929 
+Targets: 10 
+Net recent average error: 4.82137
+
+Pass 1721: Inputs: 1 0 
+Outputs: 0.999934 
+Targets: 10 
+Net recent average error: 4.86274
+
+Pass 1722: Inputs: 1 0 
+Outputs: 0.999935 
+Targets: 10 
+Net recent average error: 4.90371
+
+Pass 1723: Inputs: 0 1 
+Outputs: 0.999931 
+Targets: 10 
+Net recent average error: 4.94426
+
+Pass 1724: Inputs: 0 0 
+Outputs: 0.0251766 
+Targets: 0 
+Net recent average error: 4.89556
+
+Pass 1725: Inputs: 1 0 
+Outputs: 0.999933 
+Targets: 10 
+Net recent average error: 4.9362
+
+Pass 1726: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.89723
+
+Pass 1727: Inputs: 0 0 
+Outputs: -0.0311396 
+Targets: 0 
+Net recent average error: 4.84905
+
+Pass 1728: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.81094
+
+Pass 1729: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.77321
+
+Pass 1730: Inputs: 0 0 
+Outputs: 0.0358583 
+Targets: 0 
+Net recent average error: 4.7263
+
+Pass 1731: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.68941
+
+Pass 1732: Inputs: 0 0 
+Outputs: -0.0300205 
+Targets: 0 
+Net recent average error: 4.64327
+
+Pass 1733: Inputs: 1 0 
+Outputs: 0.999934 
+Targets: 10 
+Net recent average error: 4.68641
+
+Pass 1734: Inputs: 0 0 
+Outputs: 0.0153277 
+Targets: 0 
+Net recent average error: 4.64016
+
+Pass 1735: Inputs: 0 1 
+Outputs: 0.99993 
+Targets: 10 
+Net recent average error: 4.68333
+
+Pass 1736: Inputs: 1 0 
+Outputs: 0.999934 
+Targets: 10 
+Net recent average error: 4.72607
+
+Pass 1737: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.68918
+
+Pass 1738: Inputs: 0 0 
+Outputs: -0.006326 
+Targets: 0 
+Net recent average error: 4.64281
+
+Pass 1739: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.60675
+
+Pass 1740: Inputs: 0 0 
+Outputs: 0.0058126 
+Targets: 0 
+Net recent average error: 4.56119
+
+Pass 1741: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.52593
+
+Pass 1742: Inputs: 0 0 
+Outputs: -0.0030115 
+Targets: 0 
+Net recent average error: 4.48115
+
+Pass 1743: Inputs: 0 1 
+Outputs: 0.99993 
+Targets: 10 
+Net recent average error: 4.52589
+
+Pass 1744: Inputs: 1 0 
+Outputs: 0.999935 
+Targets: 10 
+Net recent average error: 4.57019
+
+Pass 1745: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.53484
+
+Pass 1746: Inputs: 0 0 
+Outputs: 0.00461657 
+Targets: 0 
+Net recent average error: 4.48999
+
+Pass 1747: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.45544
+
+Pass 1748: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.42122
+
+Pass 1749: Inputs: 1 0 
+Outputs: 0.999935 
+Targets: 10 
+Net recent average error: 4.46656
+
+Pass 1750: Inputs: 1 0 
+Outputs: 0.999935 
+Targets: 10 
+Net recent average error: 4.51144
+
+Pass 1751: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.47668
+
+Pass 1752: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.44225
+
+Pass 1753: Inputs: 1 0 
+Outputs: 0.999935 
+Targets: 10 
+Net recent average error: 4.48738
+
+Pass 1754: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.45285
+
+Pass 1755: Inputs: 1 0 
+Outputs: 0.999935 
+Targets: 10 
+Net recent average error: 4.49787
+
+Pass 1756: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.46324
+
+Pass 1757: Inputs: 0 0 
+Outputs: -0.00117301 
+Targets: 0 
+Net recent average error: 4.41906
+
+Pass 1758: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.38521
+
+Pass 1759: Inputs: 0 0 
+Outputs: 0.00160039 
+Targets: 0 
+Net recent average error: 4.34181
+
+Pass 1760: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.30872
+
+Pass 1761: Inputs: 0 0 
+Outputs: -0.000978783 
+Targets: 0 
+Net recent average error: 4.26607
+
+Pass 1762: Inputs: 0 0 
+Outputs: -7.59896e-05 
+Targets: 0 
+Net recent average error: 4.22383
+
+Pass 1763: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.19191
+
+Pass 1764: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.16031
+
+Pass 1765: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.12902
+
+Pass 1766: Inputs: 0 1 
+Outputs: 0.999931 
+Targets: 10 
+Net recent average error: 4.17725
+
+Pass 1767: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.14579
+
+Pass 1768: Inputs: 1 0 
+Outputs: 0.999936 
+Targets: 10 
+Net recent average error: 4.19385
+
+Pass 1769: Inputs: 0 1 
+Outputs: 0.999931 
+Targets: 10 
+Net recent average error: 4.24144
+
+Pass 1770: Inputs: 0 1 
+Outputs: 0.999932 
+Targets: 10 
+Net recent average error: 4.28855
+
+Pass 1771: Inputs: 0 0 
+Outputs: 0.00616877 
+Targets: 0 
+Net recent average error: 4.24615
+
+Pass 1772: Inputs: 0 1 
+Outputs: 0.999931 
+Targets: 10 
+Net recent average error: 4.29322
+
+Pass 1773: Inputs: 0 0 
+Outputs: -0.00446001 
+Targets: 0 
+Net recent average error: 4.25076
+
+Pass 1774: Inputs: 0 0 
+Outputs: 0.000133609 
+Targets: 0 
+Net recent average error: 4.20867
+
+Pass 1775: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.17691
+
+Pass 1776: Inputs: 0 0 
+Outputs: 0.00330471 
+Targets: 0 
+Net recent average error: 4.13558
+
+Pass 1777: Inputs: 1 0 
+Outputs: 0.999937 
+Targets: 10 
+Net recent average error: 4.18375
+
+Pass 1778: Inputs: 0 1 
+Outputs: 0.999932 
+Targets: 10 
+Net recent average error: 4.23143
+
+Pass 1779: Inputs: 0 0 
+Outputs: -0.00165352 
+Targets: 0 
+Net recent average error: 4.18955
+
+Pass 1780: Inputs: 0 0 
+Outputs: 0.000722173 
+Targets: 0 
+Net recent average error: 4.14808
+
+Pass 1781: Inputs: 1 1 
+Outputs: 0.999995 
+Targets: 0 
+Net recent average error: 4.11691
+
+Pass 1782: Inputs: 0 1 
+Outputs: 0.999932 
+Targets: 10 
+Net recent average error: 4.16526
+
+Pass 1783: Inputs: 0 1 
+Outputs: 0.999933 
+Targets: 10 
+Net recent average error: 4.21313
+
+Pass 1784: Inputs: 0 1 
+Outputs: 0.999933 
+Targets: 10 
+Net recent average error: 4.26052
+
+Pass 1785: Inputs: 1 0 
+Outputs: 0.999937 
+Targets: 10 
+Net recent average error: 4.30745
+
+Pass 1786: Inputs: 0 0 
+Outputs: 0.00616988 
+Targets: 0 
+Net recent average error: 4.26486
+
+Pass 1787: Inputs: 0 1 
+Outputs: 0.999933 
+Targets: 10 
+Net recent average error: 4.31175
+
+Pass 1788: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.27896
+
+Pass 1789: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.24649
+
+Pass 1790: Inputs: 1 0 
+Outputs: 0.999937 
+Targets: 10 
+Net recent average error: 4.29356
+
+Pass 1791: Inputs: 1 0 
+Outputs: 0.999937 
+Targets: 10 
+Net recent average error: 4.34016
+
+Pass 1792: Inputs: 0 1 
+Outputs: 0.999933 
+Targets: 10 
+Net recent average error: 4.38629
+
+Pass 1793: Inputs: 0 1 
+Outputs: 0.999933 
+Targets: 10 
+Net recent average error: 4.43197
+
+Pass 1794: Inputs: 0 0 
+Outputs: -0.00263004 
+Targets: 0 
+Net recent average error: 4.38812
+
+Pass 1795: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.35457
+
+Pass 1796: Inputs: 0 1 
+Outputs: 0.999934 
+Targets: 10 
+Net recent average error: 4.40057
+
+Pass 1797: Inputs: 0 1 
+Outputs: 0.999934 
+Targets: 10 
+Net recent average error: 4.44611
+
+Pass 1798: Inputs: 0 1 
+Outputs: 0.999935 
+Targets: 10 
+Net recent average error: 4.4912
+
+Pass 1799: Inputs: 0 1 
+Outputs: 0.999935 
+Targets: 10 
+Net recent average error: 4.53584
+
+Pass 1800: Inputs: 0 0 
+Outputs: 0.0108861 
+Targets: 0 
+Net recent average error: 4.49104
+
+Pass 1801: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.45647
+
+Pass 1802: Inputs: 0 0 
+Outputs: -0.010264 
+Targets: 0 
+Net recent average error: 4.41245
+
+Pass 1803: Inputs: 0 0 
+Outputs: 0.000269358 
+Targets: 0 
+Net recent average error: 4.36877
+
+Pass 1804: Inputs: 1 0 
+Outputs: 0.999939 
+Targets: 10 
+Net recent average error: 4.41462
+
+Pass 1805: Inputs: 0 1 
+Outputs: 0.999935 
+Targets: 10 
+Net recent average error: 4.46002
+
+Pass 1806: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.42576
+
+Pass 1807: Inputs: 1 0 
+Outputs: 0.99994 
+Targets: 10 
+Net recent average error: 4.47105
+
+Pass 1808: Inputs: 0 0 
+Outputs: 0.0133029 
+Targets: 0 
+Net recent average error: 4.42692
+
+Pass 1809: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.39299
+
+Pass 1810: Inputs: 0 1 
+Outputs: 0.999934 
+Targets: 10 
+Net recent average error: 4.4386
+
+Pass 1811: Inputs: 0 1 
+Outputs: 0.999934 
+Targets: 10 
+Net recent average error: 4.48376
+
+Pass 1812: Inputs: 0 0 
+Outputs: -0.0176312 
+Targets: 0 
+Net recent average error: 4.43955
+
+Pass 1813: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.40549
+
+Pass 1814: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.37177
+
+Pass 1815: Inputs: 0 0 
+Outputs: 0.0238201 
+Targets: 0 
+Net recent average error: 4.32872
+
+Pass 1816: Inputs: 0 0 
+Outputs: -0.00593693 
+Targets: 0 
+Net recent average error: 4.28592
+
+Pass 1817: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.25339
+
+Pass 1818: Inputs: 0 1 
+Outputs: 0.999935 
+Targets: 10 
+Net recent average error: 4.30039
+
+Pass 1819: Inputs: 1 0 
+Outputs: 0.999938 
+Targets: 10 
+Net recent average error: 4.34692
+
+Pass 1820: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.31378
+
+Pass 1821: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.28097
+
+Pass 1822: Inputs: 0 0 
+Outputs: -0.0163348 
+Targets: 0 
+Net recent average error: 4.23875
+
+Pass 1823: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.20668
+
+Pass 1824: Inputs: 0 0 
+Outputs: 0.017344 
+Targets: 0 
+Net recent average error: 4.1652
+
+Pass 1825: Inputs: 0 1 
+Outputs: 0.999936 
+Targets: 10 
+Net recent average error: 4.21307
+
+Pass 1826: Inputs: 1 0 
+Outputs: 0.999939 
+Targets: 10 
+Net recent average error: 4.26047
+
+Pass 1827: Inputs: 1 0 
+Outputs: 0.999939 
+Targets: 10 
+Net recent average error: 4.30739
+
+Pass 1828: Inputs: 1 0 
+Outputs: 0.999939 
+Targets: 10 
+Net recent average error: 4.35386
+
+Pass 1829: Inputs: 0 1 
+Outputs: 0.999936 
+Targets: 10 
+Net recent average error: 4.39986
+
+Pass 1830: Inputs: 0 1 
+Outputs: 0.999936 
+Targets: 10 
+Net recent average error: 4.4454
+
+Pass 1831: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.41129
+
+Pass 1832: Inputs: 1 0 
+Outputs: 0.99994 
+Targets: 10 
+Net recent average error: 4.45672
+
+Pass 1833: Inputs: 0 0 
+Outputs: -0.00940342 
+Targets: 0 
+Net recent average error: 4.41269
+
+Pass 1834: Inputs: 0 1 
+Outputs: 0.999937 
+Targets: 10 
+Net recent average error: 4.45811
+
+Pass 1835: Inputs: 0 0 
+Outputs: 0.01157 
+Targets: 0 
+Net recent average error: 4.41409
+
+Pass 1836: Inputs: 1 0 
+Outputs: 0.999941 
+Targets: 10 
+Net recent average error: 4.45949
+
+Pass 1837: Inputs: 1 0 
+Outputs: 0.999941 
+Targets: 10 
+Net recent average error: 4.50445
+
+Pass 1838: Inputs: 0 0 
+Outputs: -0.00791964 
+Targets: 0 
+Net recent average error: 4.45993
+
+Pass 1839: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.42567
+
+Pass 1840: Inputs: 1 0 
+Outputs: 0.999942 
+Targets: 10 
+Net recent average error: 4.47096
+
+Pass 1841: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.4366
+
+Pass 1842: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.40257
+
+Pass 1843: Inputs: 1 0 
+Outputs: 0.999942 
+Targets: 10 
+Net recent average error: 4.44809
+
+Pass 1844: Inputs: 0 1 
+Outputs: 0.999939 
+Targets: 10 
+Net recent average error: 4.49316
+
+Pass 1845: Inputs: 0 0 
+Outputs: 0.014997 
+Targets: 0 
+Net recent average error: 4.44882
+
+Pass 1846: Inputs: 0 1 
+Outputs: 0.999938 
+Targets: 10 
+Net recent average error: 4.49388
+
+Pass 1847: Inputs: 0 0 
+Outputs: -0.0142597 
+Targets: 0 
+Net recent average error: 4.44953
+
+Pass 1848: Inputs: 0 0 
+Outputs: 0.000765239 
+Targets: 0 
+Net recent average error: 4.40548
+
+Pass 1849: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.37177
+
+Pass 1850: Inputs: 0 1 
+Outputs: 0.999939 
+Targets: 10 
+Net recent average error: 4.41759
+
+Pass 1851: Inputs: 1 0 
+Outputs: 0.999943 
+Targets: 10 
+Net recent average error: 4.46296
+
+Pass 1852: Inputs: 1 0 
+Outputs: 0.999943 
+Targets: 10 
+Net recent average error: 4.50788
+
+Pass 1853: Inputs: 0 0 
+Outputs: 0.0163755 
+Targets: 0 
+Net recent average error: 4.46341
+
+Pass 1854: Inputs: 1 0 
+Outputs: 0.999942 
+Targets: 10 
+Net recent average error: 4.50833
+
+Pass 1855: Inputs: 0 0 
+Outputs: -0.0155823 
+Targets: 0 
+Net recent average error: 4.46385
+
+Pass 1856: Inputs: 0 1 
+Outputs: 0.999939 
+Targets: 10 
+Net recent average error: 4.50876
+
+Pass 1857: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.47402
+
+Pass 1858: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.43962
+
+Pass 1859: Inputs: 0 1 
+Outputs: 0.99994 
+Targets: 10 
+Net recent average error: 4.48478
+
+Pass 1860: Inputs: 1 0 
+Outputs: 0.999944 
+Targets: 10 
+Net recent average error: 4.52948
+
+Pass 1861: Inputs: 0 0 
+Outputs: 0.0200034 
+Targets: 0 
+Net recent average error: 4.48483
+
+Pass 1862: Inputs: 0 0 
+Outputs: -0.00683464 
+Targets: 0 
+Net recent average error: 4.4405
+
+Pass 1863: Inputs: 0 1 
+Outputs: 0.999938 
+Targets: 10 
+Net recent average error: 4.48564
+
+Pass 1864: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.45113
+
+Pass 1865: Inputs: 0 0 
+Outputs: -0.0126428 
+Targets: 0 
+Net recent average error: 4.40718
+
+Pass 1866: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.37345
+
+Pass 1867: Inputs: 0 1 
+Outputs: 0.99994 
+Targets: 10 
+Net recent average error: 4.41926
+
+Pass 1868: Inputs: 0 0 
+Outputs: 0.0181247 
+Targets: 0 
+Net recent average error: 4.37568
+
+Pass 1869: Inputs: 0 0 
+Outputs: -0.00442796 
+Targets: 0 
+Net recent average error: 4.3324
+
+Pass 1870: Inputs: 0 0 
+Outputs: -0.00958067 
+Targets: 0 
+Net recent average error: 4.2896
+
+Pass 1871: Inputs: 0 0 
+Outputs: 0.00107933 
+Targets: 0 
+Net recent average error: 4.24714
+
+Pass 1872: Inputs: 0 0 
+Outputs: 0.00491855 
+Targets: 0 
+Net recent average error: 4.20514
+
+Pass 1873: Inputs: 0 0 
+Outputs: 3.62273e-05 
+Targets: 0 
+Net recent average error: 4.1635
+
+Pass 1874: Inputs: 0 1 
+Outputs: 0.999939 
+Targets: 10 
+Net recent average error: 4.21139
+
+Pass 1875: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.1796
+
+Pass 1876: Inputs: 0 1 
+Outputs: 0.999939 
+Targets: 10 
+Net recent average error: 4.22732
+
+Pass 1877: Inputs: 0 0 
+Outputs: -0.00256035 
+Targets: 0 
+Net recent average error: 4.18549
+
+Pass 1878: Inputs: 0 0 
+Outputs: 0.00129611 
+Targets: 0 
+Net recent average error: 4.14407
+
+Pass 1879: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.11294
+
+Pass 1880: Inputs: 0 1 
+Outputs: 0.99994 
+Targets: 10 
+Net recent average error: 4.16132
+
+Pass 1881: Inputs: 1 0 
+Outputs: 0.999943 
+Targets: 10 
+Net recent average error: 4.20923
+
+Pass 1882: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.17746
+
+Pass 1883: Inputs: 0 1 
+Outputs: 0.99994 
+Targets: 10 
+Net recent average error: 4.22521
+
+Pass 1884: Inputs: 0 0 
+Outputs: 0.00492497 
+Targets: 0 
+Net recent average error: 4.18342
+
+Pass 1885: Inputs: 1 0 
+Outputs: 0.999943 
+Targets: 10 
+Net recent average error: 4.23111
+
+Pass 1886: Inputs: 1 0 
+Outputs: 0.999943 
+Targets: 10 
+Net recent average error: 4.27833
+
+Pass 1887: Inputs: 1 0 
+Outputs: 0.999944 
+Targets: 10 
+Net recent average error: 4.32508
+
+Pass 1888: Inputs: 1 0 
+Outputs: 0.999944 
+Targets: 10 
+Net recent average error: 4.37136
+
+Pass 1889: Inputs: 0 0 
+Outputs: -0.00303331 
+Targets: 0 
+Net recent average error: 4.32811
+
+Pass 1890: Inputs: 1 0 
+Outputs: 0.999944 
+Targets: 10 
+Net recent average error: 4.37437
+
+Pass 1891: Inputs: 0 1 
+Outputs: 0.999941 
+Targets: 10 
+Net recent average error: 4.42017
+
+Pass 1892: Inputs: 0 0 
+Outputs: 0.0068876 
+Targets: 0 
+Net recent average error: 4.37647
+
+Pass 1893: Inputs: 0 0 
+Outputs: -0.00154312 
+Targets: 0 
+Net recent average error: 4.33316
+
+Pass 1894: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.30016
+
+Pass 1895: Inputs: 0 0 
+Outputs: -0.00465764 
+Targets: 0 
+Net recent average error: 4.25763
+
+Pass 1896: Inputs: 1 0 
+Outputs: 0.999945 
+Targets: 10 
+Net recent average error: 4.30458
+
+Pass 1897: Inputs: 0 0 
+Outputs: 0.00493417 
+Targets: 0 
+Net recent average error: 4.26201
+
+Pass 1898: Inputs: 0 0 
+Outputs: -8.41257e-05 
+Targets: 0 
+Net recent average error: 4.21981
+
+Pass 1899: Inputs: 0 0 
+Outputs: -0.00247637 
+Targets: 0 
+Net recent average error: 4.17806
+
+Pass 1900: Inputs: 1 0 
+Outputs: 0.999945 
+Targets: 10 
+Net recent average error: 4.2258
+
+Pass 1901: Inputs: 1 0 
+Outputs: 0.999945 
+Targets: 10 
+Net recent average error: 4.27307
+
+Pass 1902: Inputs: 1 0 
+Outputs: 0.999945 
+Targets: 10 
+Net recent average error: 4.31987
+
+Pass 1903: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.287
+
+Pass 1904: Inputs: 0 1 
+Outputs: 0.999942 
+Targets: 10 
+Net recent average error: 4.33367
+
+Pass 1905: Inputs: 1 0 
+Outputs: 0.999945 
+Targets: 10 
+Net recent average error: 4.37987
+
+Pass 1906: Inputs: 1 0 
+Outputs: 0.999946 
+Targets: 10 
+Net recent average error: 4.42561
+
+Pass 1907: Inputs: 0 1 
+Outputs: 0.999942 
+Targets: 10 
+Net recent average error: 4.4709
+
+Pass 1908: Inputs: 0 0 
+Outputs: 0.0103117 
+Targets: 0 
+Net recent average error: 4.42674
+
+Pass 1909: Inputs: 0 1 
+Outputs: 0.999942 
+Targets: 10 
+Net recent average error: 4.47202
+
+Pass 1910: Inputs: 1 0 
+Outputs: 0.999945 
+Targets: 10 
+Net recent average error: 4.51685
+
+Pass 1911: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.48203
+
+Pass 1912: Inputs: 0 0 
+Outputs: -0.0129933 
+Targets: 0 
+Net recent average error: 4.43778
+
+Pass 1913: Inputs: 0 0 
+Outputs: 0.00446296 
+Targets: 0 
+Net recent average error: 4.39389
+
+Pass 1914: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.36029
+
+Pass 1915: Inputs: 1 0 
+Outputs: 0.999946 
+Targets: 10 
+Net recent average error: 4.40622
+
+Pass 1916: Inputs: 1 0 
+Outputs: 0.999946 
+Targets: 10 
+Net recent average error: 4.45171
+
+Pass 1917: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.41753
+
+Pass 1918: Inputs: 1 0 
+Outputs: 0.999947 
+Targets: 10 
+Net recent average error: 4.4629
+
+Pass 1919: Inputs: 1 0 
+Outputs: 0.999947 
+Targets: 10 
+Net recent average error: 4.50783
+
+Pass 1920: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.47309
+
+Pass 1921: Inputs: 0 1 
+Outputs: 0.999943 
+Targets: 10 
+Net recent average error: 4.51792
+
+Pass 1922: Inputs: 1 0 
+Outputs: 0.999947 
+Targets: 10 
+Net recent average error: 4.56229
+
+Pass 1923: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.52702
+
+Pass 1924: Inputs: 0 1 
+Outputs: 0.999944 
+Targets: 10 
+Net recent average error: 4.57131
+
+Pass 1925: Inputs: 1 0 
+Outputs: 0.999948 
+Targets: 10 
+Net recent average error: 4.61516
+
+Pass 1926: Inputs: 1 0 
+Outputs: 0.999948 
+Targets: 10 
+Net recent average error: 4.65857
+
+Pass 1927: Inputs: 0 0 
+Outputs: 0.0202698 
+Targets: 0 
+Net recent average error: 4.61265
+
+Pass 1928: Inputs: 1 0 
+Outputs: 0.999947 
+Targets: 10 
+Net recent average error: 4.65609
+
+Pass 1929: Inputs: 1 0 
+Outputs: 0.999946 
+Targets: 10 
+Net recent average error: 4.6991
+
+Pass 1930: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.66248
+
+Pass 1931: Inputs: 0 1 
+Outputs: 0.999942 
+Targets: 10 
+Net recent average error: 4.70542
+
+Pass 1932: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.66873
+
+Pass 1933: Inputs: 1 0 
+Outputs: 0.999946 
+Targets: 10 
+Net recent average error: 4.71162
+
+Pass 1934: Inputs: 1 0 
+Outputs: 0.999946 
+Targets: 10 
+Net recent average error: 4.75408
+
+Pass 1935: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.71691
+
+Pass 1936: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.68011
+
+Pass 1937: Inputs: 0 0 
+Outputs: -0.0284378 
+Targets: 0 
+Net recent average error: 4.63405
+
+Pass 1938: Inputs: 0 1 
+Outputs: 0.999944 
+Targets: 10 
+Net recent average error: 4.67728
+
+Pass 1939: Inputs: 0 1 
+Outputs: 0.999946 
+Targets: 10 
+Net recent average error: 4.72008
+
+Pass 1940: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.68325
+
+Pass 1941: Inputs: 0 1 
+Outputs: 0.999947 
+Targets: 10 
+Net recent average error: 4.72599
+
+Pass 1942: Inputs: 0 0 
+Outputs: 0.0516692 
+Targets: 0 
+Net recent average error: 4.67971
+
+Pass 1943: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.64327
+
+Pass 1944: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.6072
+
+Pass 1945: Inputs: 0 1 
+Outputs: 0.99994 
+Targets: 10 
+Net recent average error: 4.6507
+
+Pass 1946: Inputs: 0 0 
+Outputs: -0.0792806 
+Targets: 0 
+Net recent average error: 4.60543
+
+Pass 1947: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.56974
+
+Pass 1948: Inputs: 0 0 
+Outputs: 0.0788369 
+Targets: 0 
+Net recent average error: 4.52527
+
+Pass 1949: Inputs: 0 0 
+Outputs: -0.00443213 
+Targets: 0 
+Net recent average error: 4.48051
+
+Pass 1950: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.44605
+
+Pass 1951: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.41193
+
+Pass 1952: Inputs: 1 0 
+Outputs: 0.999944 
+Targets: 10 
+Net recent average error: 4.45736
+
+Pass 1953: Inputs: 0 0 
+Outputs: -0.0700202 
+Targets: 0 
+Net recent average error: 4.41392
+
+Pass 1954: Inputs: 0 0 
+Outputs: 0.0248861 
+Targets: 0 
+Net recent average error: 4.37046
+
+Pass 1955: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.33709
+
+Pass 1956: Inputs: 0 0 
+Outputs: 0.0440965 
+Targets: 0 
+Net recent average error: 4.29459
+
+Pass 1957: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.26197
+
+Pass 1958: Inputs: 0 0 
+Outputs: -0.0433378 
+Targets: 0 
+Net recent average error: 4.2202
+
+Pass 1959: Inputs: 1 0 
+Outputs: 0.999948 
+Targets: 10 
+Net recent average error: 4.26753
+
+Pass 1960: Inputs: 0 1 
+Outputs: 0.999946 
+Targets: 10 
+Net recent average error: 4.31438
+
+Pass 1961: Inputs: 0 0 
+Outputs: 0.0381876 
+Targets: 0 
+Net recent average error: 4.27204
+
+Pass 1962: Inputs: 0 1 
+Outputs: 0.999944 
+Targets: 10 
+Net recent average error: 4.31886
+
+Pass 1963: Inputs: 0 1 
+Outputs: 0.999943 
+Targets: 10 
+Net recent average error: 4.3652
+
+Pass 1964: Inputs: 0 1 
+Outputs: 0.999942 
+Targets: 10 
+Net recent average error: 4.41109
+
+Pass 1965: Inputs: 1 0 
+Outputs: 0.999946 
+Targets: 10 
+Net recent average error: 4.45653
+
+Pass 1966: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.42231
+
+Pass 1967: Inputs: 1 0 
+Outputs: 0.999946 
+Targets: 10 
+Net recent average error: 4.46763
+
+Pass 1968: Inputs: 0 0 
+Outputs: -0.0491869 
+Targets: 0 
+Net recent average error: 4.42388
+
+Pass 1969: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.38998
+
+Pass 1970: Inputs: 0 1 
+Outputs: 0.999948 
+Targets: 10 
+Net recent average error: 4.43563
+
+Pass 1971: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.40161
+
+Pass 1972: Inputs: 1 0 
+Outputs: 0.999952 
+Targets: 10 
+Net recent average error: 4.44714
+
+Pass 1973: Inputs: 0 0 
+Outputs: 0.0852315 
+Targets: 0 
+Net recent average error: 4.40395
+
+Pass 1974: Inputs: 0 1 
+Outputs: 0.999943 
+Targets: 10 
+Net recent average error: 4.44946
+
+Pass 1975: Inputs: 0 0 
+Outputs: -0.087835 
+Targets: 0 
+Net recent average error: 4.40627
+
+Pass 1976: Inputs: 0 0 
+Outputs: 0.00449147 
+Targets: 0 
+Net recent average error: 4.36269
+
+Pass 1977: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.3294
+
+Pass 1978: Inputs: 0 1 
+Outputs: 0.999948 
+Targets: 10 
+Net recent average error: 4.37564
+
+Pass 1979: Inputs: 0 0 
+Outputs: 0.075218 
+Targets: 0 
+Net recent average error: 4.33306
+
+Pass 1980: Inputs: 0 1 
+Outputs: 0.999944 
+Targets: 10 
+Net recent average error: 4.37927
+
+Pass 1981: Inputs: 0 1 
+Outputs: 0.999941 
+Targets: 10 
+Net recent average error: 4.42502
+
+Pass 1982: Inputs: 1 0 
+Outputs: 0.999944 
+Targets: 10 
+Net recent average error: 4.47032
+
+Pass 1983: Inputs: 0 1 
+Outputs: 0.999939 
+Targets: 10 
+Net recent average error: 4.51517
+
+Pass 1984: Inputs: 0 1 
+Outputs: 0.999939 
+Targets: 10 
+Net recent average error: 4.55957
+
+Pass 1985: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.52433
+
+Pass 1986: Inputs: 0 0 
+Outputs: -0.114755 
+Targets: 0 
+Net recent average error: 4.48067
+
+Pass 1987: Inputs: 0 1 
+Outputs: 0.999948 
+Targets: 10 
+Net recent average error: 4.52542
+
+Pass 1988: Inputs: 0 0 
+Outputs: 0.120654 
+Targets: 0 
+Net recent average error: 4.48181
+
+Pass 1989: Inputs: 0 1 
+Outputs: 0.999945 
+Targets: 10 
+Net recent average error: 4.52654
+
+Pass 1990: Inputs: 0 0 
+Outputs: -0.0692157 
+Targets: 0 
+Net recent average error: 4.48241
+
+Pass 1991: Inputs: 0 1 
+Outputs: 0.999945 
+Targets: 10 
+Net recent average error: 4.52714
+
+Pass 1992: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.49222
+
+Pass 1993: Inputs: 0 1 
+Outputs: 0.999948 
+Targets: 10 
+Net recent average error: 4.53685
+
+Pass 1994: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.50183
+
+Pass 1995: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.46716
+
+Pass 1996: Inputs: 1 0 
+Outputs: 0.999952 
+Targets: 10 
+Net recent average error: 4.51204
+
+Pass 1997: Inputs: 1 0 
+Outputs: 0.999952 
+Targets: 10 
+Net recent average error: 4.55647
+
+Pass 1998: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.52126
+
+Pass 1999: Inputs: 0 1 
+Outputs: 0.999949 
+Targets: 10 
+Net recent average error: 4.56561
+
+Pass 2000: Inputs: 1 1 
+Outputs: 0.999996 
+Targets: 0 
+Net recent average error: 4.5303
+
+Pass 2001: Inputs: 0 0 
+Outputs: 0.0653466 
+Targets: 0 
+Net recent average error: 4.4861
+
+Pass 2002
