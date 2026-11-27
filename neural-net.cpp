@@ -13,6 +13,7 @@ class TrainingData
 {
 public:
     TrainingData(const string filename);
+    bool isOpen(void) const { return m_trainingDataFile.is_open(); }
     bool isEof(void) { return m_trainingDataFile.eof(); }
     void getTopology(vector<unsigned> &topology);
 
@@ -378,9 +379,16 @@ void showVectorVals(string label, vector<double> &v)
     cout << endl;
 }
 
-int main()
+int main(int argc, char *argv[])
 {
-    TrainingData trainData("/tmp/trainingData.txt");
+    const string dataFile = (argc > 1) ? argv[1] : "trainingData.txt";
+    TrainingData trainData(dataFile);
+    if (!trainData.isOpen())
+    {
+        cerr << "Error: could not open training data file '" << dataFile << "'" << endl;
+        cerr << "Usage: " << argv[0] << " [training_data_file]" << endl;
+        return 1;
+    }
 
     // e.g., {3, 2, 1}
     vector<unsigned> topology;
